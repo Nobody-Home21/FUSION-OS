@@ -1,0 +1,140 @@
+{
+  "base_archive": "DefenderOS_v062_DEFENDER_BASIC_STUDIO_COMPLETE_PORTABLE_CASE_NAMESPACE_FIXED.zip",
+  "base_archive_sha256": "d3cbbdf0ea3bbf3374394b92591fbb5eaf6df2488bd2f594a0150a6d6a622168",
+  "files": [
+    {
+      "bytes": 18865,
+      "path": "BUILD-EVERYTHING.md",
+      "sha256": "059389a9a7f95ea000bb0b4145c1c85f027c287cd162b8d437eb856e4282b194"
+    },
+    {
+      "bytes": 8547,
+      "path": "DEFENDEROS-0.61-DEFINITIVE-RUNTIME-COMPOSITION.md",
+      "sha256": "5f7c37938ff2d2b08bc87c8edb4a66dbe19048a5da263152a9291b9b15eb7adf"
+    },
+    {
+      "bytes": 9225,
+      "path": "RUNTIME-COMPOSITION-CUMULATIVE-CHANGE-MANIFEST.md",
+      "sha256": "725c9ad08951088f79834e5b89f599602354e6fc60adbf636fb74cb948592513"
+    },
+    {
+      "bytes": 2504,
+      "path": "UNIVERSAL-RUNTIME-PORTABLE-CASE-NAMESPACE-HOTFIX.md",
+      "sha256": "9e6028dfb3662c68be04aa6c900e3840499dd0d30dd6e78a9a5251143f2dd83d"
+    },
+    {
+      "bytes": 10775,
+      "path": "UNIVERSAL-RUNTIME-PORTABLE-CASE-NAMESPACE-VALIDATION.txt",
+      "sha256": "1353be4914ac024ff995e6d609f324c232c46966c5eae25f00346857a8b3c9d2"
+    },
+    {
+      "bytes": 2609,
+      "path": "UNIVERSAL-RUNTIME-PORTABLE-DIRECTORY-NAMESPACE-HOTFIX.md",
+      "sha256": "fcc268c3a19a0943c09f99cdb3980dfff61afc1b67be6e0984b5414591fa9bc0"
+    },
+    {
+      "bytes": 12071,
+      "path": "UNIVERSAL-RUNTIME-PORTABLE-DIRECTORY-NAMESPACE-VALIDATION.txt",
+      "sha256": "303ff093d344708734274a96fd8b8840ff80160ec3c9bcbb4d20e30a2f44ce7a"
+    },
+    {
+      "bytes": 29116,
+      "path": "build/Build-Everything.ps1",
+      "sha256": "fb7dbd264ad3c586ae569264d39cf9f6cc9087240cbe4410a39a96ce34d9d552"
+    },
+    {
+      "bytes": 2536,
+      "path": "build/Preflight-UniversalRuntimeComposition.sh",
+      "sha256": "32099515e94cfb3f2537bdb1759a5318c8bcb1874629c821b7ec88242446c605"
+    },
+    {
+      "bytes": 96272,
+      "path": "build/RuntimeComposition.py",
+      "sha256": "7af5cb928636684e03d70a6a15319124bd45f926d000b619fa609086859bcaa6"
+    },
+    {
+      "bytes": 28148,
+      "path": "build/Stage-UniversalRuntimeRoot.py",
+      "sha256": "829e300ceff52de5c3898dc6e0c96dc12bdbfbd2e48baf28c97e8b3dc0835f42"
+    },
+    {
+      "bytes": 27983,
+      "path": "build/Test-CompatibilityExpansionSource.py",
+      "sha256": "2e47fb83fd76055a5b9283a8c67488fa1f89c5f8ffc88ab5274606b87d845c28"
+    },
+    {
+      "bytes": 16180,
+      "path": "build/Test-DefinitiveRuntimeCompositionSource.py",
+      "sha256": "9218fbedea872988f8dac34c936ce7dcd7f13a4bd053eb55aeda9cb83414d281"
+    },
+    {
+      "bytes": 6972,
+      "path": "build/Test-PortableCaseVariantVault.py",
+      "sha256": "cf902dbacf8f35af86a010c7f10e188a7ba56be1efcbd22c14315381dcefc625"
+    },
+    {
+      "bytes": 6093,
+      "path": "build/Test-PortableDirectoryNamespace.py",
+      "sha256": "87615ff64f0e45d6a9c58c8e2240229425d2b5bf7235b734ceef7254d2c11eb1"
+    },
+    {
+      "bytes": 35554,
+      "path": "build/Test-RuntimeComposition.py",
+      "sha256": "5d3eaa486e587766646f1cea268ebfc0e9e50fd686d063738133182d0a86afd7"
+    },
+    {
+      "bytes": 20950,
+      "path": "build/Transfer-UniversalRuntimeImage.py",
+      "sha256": "c72d5eabc776252f03955756daa5d8107fb0ecba72c36c6407140bdbe63105ff"
+    },
+    {
+      "bytes": 7684,
+      "path": "ports/universal-runtime/vendor.lock.json",
+      "sha256": "2f584ce90eb652e1ea91ac333da9d659683335ff9a0043c1f306e30a5d72c003"
+    }
+  ],
+  "hash_scope": "current cumulative source snapshot",
+  "purpose": "Permanently project case-sensitive runtime files and directories into a lossless Windows-safe DefenderOS namespace.",
+  "reported_failure": "case-insensitive duplicate universal runtime directory path: SYSTEM/RUNTIME/LINUX/usr/share/fonts/cmap",
+  "schema": "defenderos-portable-case-namespace-patch-v3",
+  "security_model": {
+    "aggregate_preflight": true,
+    "android_root_ownership_required": true,
+    "approved_tree": "Android audio trees including /system/product/media/audio",
+    "byte_identical_non_elf_deduplication": true,
+    "case_key": "Unicode NFC plus component-wise casefold",
+    "content_addressed_variant_vault": true,
+    "differing_child_payload_vault": true,
+    "differing_payload_allowlist": "valid non-ELF Android Ogg resources only",
+    "directory_component_trie": "Unicode NFC plus component-wise casefold",
+    "executable_library_configuration_collisions": "fail-closed",
+    "final_casefold_namespace_unique": true,
+    "normalization_order": "plan, verify, preserve, then commit",
+    "static_resource_directory_merge": true,
+    "transfer_duplicate_rejection_retained": true,
+    "unsafe_directory_collisions": "fail-closed",
+    "variant_integrity": "length and SHA-256 recorded in runtime descriptor and manifest"
+  },
+  "validation": {
+    "android_symlink_policy": true,
+    "cmap_directory_case_merge": true,
+    "compatibility_components": 14,
+    "darling_symlink_policy": true,
+    "definitive_source_checks": 30,
+    "differing_child_variant_vaulted": true,
+    "exact_seven_collision_corpus": true,
+    "full_windows_wsl2_qemu_build_executed_here": false,
+    "kernel_source_contracts": 15,
+    "launcher_aliases": 26,
+    "portable_directory_namespace_policy": true,
+    "portable_variant_count": 7,
+    "process_roles": 27,
+    "python_modules_compiled": 30,
+    "runtime_composition_regression": true,
+    "shell_scripts_parsed": 17,
+    "staged_namespace_casefold_unique": true,
+    "transactional_runtime_export_regressions": true,
+    "unsafe_configuration_collision_rejected": true,
+    "variant_payloads_preserved": true
+  }
+}

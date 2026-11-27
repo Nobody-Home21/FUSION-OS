@@ -1,0 +1,10 @@
+Option Explicit On
+Option Safe On
+
+Sub MainForm_Load()
+    Print "My app is ready."
+End Sub
+
+Sub HelloButton_Click()
+    MessageBox "Hello from Fusion OS!"
+End Sub

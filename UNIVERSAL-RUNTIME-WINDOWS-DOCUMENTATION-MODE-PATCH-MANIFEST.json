@@ -1,0 +1,103 @@
+{
+  "base_archive": "DefenderOS_v062_DEFENDER_BASIC_STUDIO_COMPLETE_WINDOWS_PATH_NAMESPACE_FIXED.zip",
+  "base_archive_sha256": "37c47320903a42f67ff7d451d08caf5304032ce44d787e0b49b628212207deda",
+  "files": [
+    {
+      "bytes": 18865,
+      "path": "BUILD-EVERYTHING.md",
+      "sha256": "059389a9a7f95ea000bb0b4145c1c85f027c287cd162b8d437eb856e4282b194"
+    },
+    {
+      "bytes": 6568,
+      "path": "BUILD_ALL_CHANGE_MANIFEST.md",
+      "sha256": "2d742504d67f5fc01df581d8ffc9c7b469ec4053b88555c3bfd8b366c5e29833"
+    },
+    {
+      "bytes": 8547,
+      "path": "DEFENDEROS-0.61-DEFINITIVE-RUNTIME-COMPOSITION.md",
+      "sha256": "5f7c37938ff2d2b08bc87c8edb4a66dbe19048a5da263152a9291b9b15eb7adf"
+    },
+    {
+      "bytes": 9225,
+      "path": "RUNTIME-COMPOSITION-CUMULATIVE-CHANGE-MANIFEST.md",
+      "sha256": "725c9ad08951088f79834e5b89f599602354e6fc60adbf636fb74cb948592513"
+    },
+    {
+      "bytes": 1993,
+      "path": "UNIVERSAL-RUNTIME-WINDOWS-DOCUMENTATION-MODE-HOTFIX.md",
+      "sha256": "a8c205fcc230a7f4d490b80b996bc6617eba8b5cf07246ccb3b8e10bb2392aaf"
+    },
+    {
+      "bytes": 1352,
+      "path": "UNIVERSAL-RUNTIME-WINDOWS-DOCUMENTATION-MODE-VALIDATION.txt",
+      "sha256": "809792d5fce2211a8e4ce8c5b780711306254b5ca46c83cd591fd4e316f58aea"
+    },
+    {
+      "bytes": 2964,
+      "path": "UNIVERSAL-RUNTIME-WINDOWS-PATH-NAMESPACE-HOTFIX.md",
+      "sha256": "733b833be27d7fc5bb5a8b0229bc0efbf6e2d18d02cea3a9aa5836eae4d3d787"
+    },
+    {
+      "bytes": 1868,
+      "path": "UNIVERSAL-RUNTIME-WINDOWS-PATH-NAMESPACE-VALIDATION.txt",
+      "sha256": "29a804d66d01a92d9a5d344dd3259d0d8c867a9ab52c7664da067b12e46e0c0b"
+    },
+    {
+      "bytes": 96272,
+      "path": "build/RuntimeComposition.py",
+      "sha256": "7af5cb928636684e03d70a6a15319124bd45f926d000b619fa609086859bcaa6"
+    },
+    {
+      "bytes": 27983,
+      "path": "build/Test-CompatibilityExpansionSource.py",
+      "sha256": "2e47fb83fd76055a5b9283a8c67488fa1f89c5f8ffc88ab5274606b87d845c28"
+    },
+    {
+      "bytes": 16180,
+      "path": "build/Test-DefinitiveRuntimeCompositionSource.py",
+      "sha256": "9218fbedea872988f8dac34c936ce7dcd7f13a4bd053eb55aeda9cb83414d281"
+    },
+    {
+      "bytes": 12254,
+      "path": "build/Test-WindowsPortablePathNamespace.py",
+      "sha256": "a6f559ff1ffa94ec68e4c5528ff9979048e22b55b2a1232aa1d21b25079a4c87"
+    },
+    {
+      "bytes": 7684,
+      "path": "ports/universal-runtime/vendor.lock.json",
+      "sha256": "2f584ce90eb652e1ea91ac333da9d659683335ff9a0043c1f306e30a5d72c003"
+    }
+  ],
+  "production_failure": {
+    "cause": "inert documentation carried executable permission bits and was rejected before reversible Win32 encoding",
+    "reported_defects": 3234,
+    "root": "/usr/libexec/darling/usr/share/man/man3",
+    "unique_darling_manpage_paths": 1617
+  },
+  "schema": "defenderos-windows-documentation-mode-patch-v1",
+  "security_controls": [
+    "documentation-path-and-signature-classification",
+    "elf-pe-macho-and-shebang-fail-closed",
+    "normalized-documentation-execute-bits-removed",
+    "original-and-normalized-mode-provenance",
+    "aggregate-corpus-normalization",
+    "duplicate-diagnostic-suppression"
+  ],
+  "validation": {
+    "all_corpus_paths_normalized": true,
+    "all_execute_bits_removed": true,
+    "all_payloads_preserved": true,
+    "compatibility_components": 14,
+    "definitive_source_checks": 32,
+    "exact_uploaded_corpus_paths": 1617,
+    "full_windows_wsl2_qemu_build_executed_here": false,
+    "kernel_source_contracts": 15,
+    "launcher_aliases": 26,
+    "macho_in_documentation_rejected": true,
+    "normalized_manifest_transfer_verification": true,
+    "pe_in_documentation_rejected": true,
+    "process_roles": 27,
+    "reported_duplicate_defects": 3234,
+    "shebang_in_documentation_rejected": true
+  }
+}

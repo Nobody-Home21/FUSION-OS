@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "name": "HelloApp",
+  "id": "com.fusionos.helloapp",
+  "version": "1.0.0",
+  "description": "A friendly first Fusion OS application",
+  "startupForm": "MainForm",
+  "outputName": "HelloApp",
+  "iconPath": "",
+  "optionExplicit": true,
+  "optionSafe": true,
+  "capabilities": ["notifications"],
+  "forms": [
+    {
+      "name": "MainForm",
+      "text": "My First Fusion OS App",
+      "width": 640,
+      "height": 420,
+      "resizable": true,
+      "controls": [
+        {
+          "name": "WelcomeLabel",
+          "kind": "label",
+          "text": "Hello! Click the button below.",
+          "left": 40,
+          "top": 60,
+          "width": 280,
+          "height": 24,
+          "visible": true,
+          "enabled": true,
+          "checked": false,
+          "value": 0,
+          "minimum": 0,
+          "maximum": 100,
+          "anchor": "Top,Left",
+          "tabIndex": 0,
+          "events": {}
+        },
+        {
+          "name": "HelloButton",
+          "kind": "button",
+          "text": "Say Hello",
+          "left": 40,
+          "top": 104,
+          "width": 120,
+          "height": 32,
+          "visible": true,
+          "enabled": true,
+          "checked": false,
+          "value": 0,
+          "minimum": 0,
+          "maximum": 100,
+          "anchor": "Top,Left",
+          "tabIndex": 1,
+          "events": { "Click": "HelloButton_Click" }
+        }
+      ]
+    }
+  ],
+  "sources": [ { "path": "MainForm.dbas", "kind": "form-code" } ]
+}

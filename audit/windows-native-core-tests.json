@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "checks": 22,
+  "kernel_compiled": false,
+  "guest_executed": false,
+  "native_fixtures": [
+    "WINCORE.EXE",
+    "WINCORE.DLL"
+  ],
+  "contracts": [
+    "fixture compiler available: clang-cl",
+    "fixture compiler available: lld-link",
+    "fixture compiler available: llvm-objdump",
+    "Win64 nonvolatile RDI/RSI preserved across system-call thunks",
+    "fifth/sixth Win64 stack args rebased after register preservation",
+    "native entry has aligned stack and ExitProcess return target",
+    "PE delay-import range and termination validation present",
+    "loaded DLL attach and static dependency order tracked",
+    "first-party HMODULE and DLL-scoped exports",
+    "initial Win64 TEB/PEB/loader metadata initialized",
+    "Windows user GS base installed and LastError synchronized",
+    "heap tracks allocations, validates frees, and bounds realloc copy",
+    "core process/startup APIs available",
+    "real PE image: WINCORE.EXE",
+    "PE32+ image: WINCORE.EXE",
+    "real PE image: WINCORE.DLL",
+    "PE32+ image: WINCORE.DLL",
+    "EXE base agrees with Fusion OS initial address space",
+    "real Windows core import directory",
+    "new core API imports are present in actual binary",
+    "DLL named export for GetProcAddress",
+    "runtime-loadable DLL has PE relocation metadata"
+  ]
+}

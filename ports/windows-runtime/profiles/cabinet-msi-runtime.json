@@ -1,0 +1,1 @@
+{"abi":4,"service_abi":1,"providers":["libmspack","wine-msi"],"capabilities":["cab-quantum","cab-lzx","wine-msi"],"isolation":"disposable transaction namespace","rollback":"CONFIG/MSI.JRN","policy":"opaque actions execute only in a signed isolated service"}

@@ -1,0 +1,7 @@
+{
+  "app_id": "com.example.editor",
+  "api_version": 1,
+  "version": "1.0.0",
+  "entrypoint": "app.bin",
+  "requested_capabilities": ["filesystem.read", "clipboard"]
+}

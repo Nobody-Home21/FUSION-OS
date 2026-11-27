@@ -1,0 +1,119 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <AssemblyName>DefenderBoot</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoStdLib>true</NoStdLib>
+    <NoConfig>true</NoConfig>
+    <RuntimeMetadataVersion>v4.0.30319</RuntimeMetadataVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+
+    <IlcSystemModule>DefenderBoot</IlcSystemModule>
+    <EntryPointSymbol>EfiMain</EntryPointSymbol>
+    <LinkerSubsystem>EFI_APPLICATION</LinkerSubsystem>
+    <PublishAot>true</PublishAot>
+    <SelfContained>true</SelfContained>
+    <StripSymbols>false</StripSymbols>
+
+    <!-- Use the Visual Studio environment loaded by the build script.
+         .NET 7's internal locator excludes Visual Studio 18. -->
+    <IlcUseEnvironmentalTools>true</IlcUseEnvironmentalTools>
+  </PropertyGroup>
+
+  <Target Name="RequireWindows"
+          Condition="'$(OS)' != 'Windows_NT'"
+          BeforeTargets="Compile">
+    <Error Text="Defender.Boot EFI compilation currently requires Windows and the Microsoft x64 linker." />
+  </Target>
+
+  <Target Name="CustomizeReferences"
+          BeforeTargets="BeforeCompile"
+          AfterTargets="FindReferenceAssembliesForReferences">
+    <ItemGroup>
+      <ReferencePathWithRefAssemblies Remove="@(ReferencePathWithRefAssemblies)" />
+      <ReferencePath Remove="@(ReferencePath)" />
+    </ItemGroup>
+  </Target>
+
+  <Target Name="RemoveHostConfigurationOptions"
+          BeforeTargets="WriteIlcRspFileForCompilation"
+          DependsOnTargets="PrepareForILLink">
+    <ItemGroup>
+      <RuntimeHostConfigurationOption Remove="@(RuntimeHostConfigurationOption)" />
+    </ItemGroup>
+  </Target>
+
+  <!--
+    Defender.Boot is a UEFI image, not a Windows process. NativeAOT/RyuJIT can
+    still emit MSVC ABI references such as memcpy, memset, and stack-cookie
+    helpers. Reuse the CRT-free object compiled by Build-FirstBoot.ps1 so the
+    linker never satisfies those references through UCRT/Kernel32 imports.
+  -->
+  <PropertyGroup>
+    <FreestandingNativeRuntimeObject>$(MSBuildProjectDirectory)\..\Defender.Kernel\obj\native\KernelNativeRuntime.obj</FreestandingNativeRuntimeObject>
+    <FreestandingStackProbeObject>$(MSBuildProjectDirectory)\..\Defender.Kernel\obj\native\KernelStackProbe.obj</FreestandingStackProbeObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <NativeLibrary Include="$(FreestandingNativeRuntimeObject)">
+      <DefenderFreestandingRuntime>true</DefenderFreestandingRuntime>
+    </NativeLibrary>
+    <NativeLibrary Include="$(FreestandingStackProbeObject)">
+      <DefenderFreestandingRuntime>true</DefenderFreestandingRuntime>
+    </NativeLibrary>
+  </ItemGroup>
+
+  <!-- Defender.Boot is a no-runtime EFI application, not a Windows process. -->
+  <Target Name="ConfigureFreestandingNativeLink"
+          AfterTargets="SetupOSSpecificProps"
+          BeforeTargets="LinkNative">
+    <ItemGroup>
+      <_DefenderHostedNativeLibrary
+          Include="@(NativeLibrary)"
+          Condition="'%(NativeLibrary.DefenderFreestandingRuntime)' != 'true'" />
+      <_DefenderHostedSdkLibrary Include="@(SdkNativeLibrary)" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <LinkerArg Remove="@(_DefenderHostedNativeLibrary->'&quot;%(Identity)&quot;')" />
+      <LinkerArg Remove="@(_DefenderHostedSdkLibrary->'&quot;%(Identity)&quot;')" />
+      <NativeLibrary Remove="@(_DefenderHostedNativeLibrary)" />
+      <SdkNativeLibrary Remove="@(_DefenderHostedSdkLibrary)" />
+      <NetCoreAppNativeLibrary Remove="@(NetCoreAppNativeLibrary)" />
+      <DirectPInvoke Remove="@(DirectPInvoke)" />
+      <DirectPInvokeList Remove="@(DirectPInvokeList)" />
+      <LinkerArg Remove="/NODEFAULTLIB:libucrt.lib" />
+      <LinkerArg Remove="/DEFAULTLIB:ucrt.lib" />
+      <LinkerArg Include="/NODEFAULTLIB" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <_DefenderUnexpectedFreestandingNativeLibrary
+          Include="@(NativeLibrary)"
+          Exclude="$(FreestandingNativeRuntimeObject);$(FreestandingStackProbeObject)" />
+    </ItemGroup>
+
+    <Error Condition="'@(_DefenderUnexpectedFreestandingNativeLibrary)' != ''"
+           Text="The freestanding EFI link contains unexpected NativeAOT runtime libraries." />
+    <Error Condition="'@(SdkNativeLibrary)' != ''"
+           Text="The freestanding EFI link contains unexpected Windows SDK import libraries." />
+    <Error Condition="'@(DirectPInvoke)' != '' or '@(DirectPInvokeList)' != ''"
+           Text="The freestanding EFI compilation contains unexpected hosted OS P/Invoke mappings." />
+    <Error Condition="'@(NativeLibrary)' == ''"
+           Text="The Defender.Boot freestanding native runtime objects were removed from the link." />
+    <Error Condition="$([System.String]::Copy('@(LinkerArg)').Contains('Runtime.WorkstationGC'))"
+           Text="Hosted NativeAOT WorkstationGC remained in the freestanding EFI link." />
+    <Error Condition="$([System.String]::Copy('@(LinkerArg)').Contains('bootstrapper'))"
+           Text="Hosted NativeAOT bootstrapper remained in the freestanding EFI link." />
+  </Target>
+
+  <Target Name="RequireFreestandingNativeRuntimeObjects" BeforeTargets="LinkNative">
+    <Error Condition="!Exists('$(FreestandingNativeRuntimeObject)')"
+           Text="The freestanding NativeAOT ABI shim is missing. Run build\Build-FirstBoot.ps1 instead of publishing Defender.Boot directly." />
+    <Error Condition="!Exists('$(FreestandingStackProbeObject)')"
+           Text="The freestanding x64 NativeAOT stack-probe object is missing. Run build\Build-FirstBoot.ps1 instead of publishing Defender.Boot directly." />
+  </Target>
+</Project>

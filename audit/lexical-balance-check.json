@@ -1,0 +1,17 @@
+{
+  "type": "pygments_lexer_bracket_balance_not_compilation",
+  "results": {
+    "DefenderKernel.cs": {
+      "balanced": true,
+      "unclosed": 0
+    },
+    "StorageMutation.cs": {
+      "balanced": true,
+      "unclosed": 0
+    },
+    "UserProfileRuntime.cs": {
+      "balanced": true,
+      "unclosed": 0
+    }
+  }
+}

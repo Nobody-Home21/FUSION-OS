@@ -1,0 +1,18 @@
+Fusion OS universal runtime cross-filesystem integrity validation
+
+PASS: stale destination Arcturus.ogg with an incorrect length was replaced from the manifest-authorized source
+PASS: source file modified after manifest generation was rejected
+PASS: case-insensitive path collision was rejected before Windows export
+PASS: failed export preserved the previously committed destination
+PASS: transfer report was written transactionally
+PASS: source was reverified immediately before destination commit
+PASS: committed destination was reverified after directory replacement
+PASS: completed staged image is verified before WSL transaction commit
+PASS: WSL export no longer uses generic rsync for the universal-runtime image directory
+PASS: Windows master build requires matching transfer attestation
+PASS: PowerShell runtime integrity reports aggregate length and SHA-256 defects
+PASS: Fusion OS compatibility-expansion source contracts
+PASS: Fusion OS definitive runtime-composition source contracts
+PASS: existing runtime smoke, Android, Darling, i386, and boot-splash controls retained
+
+A complete Windows/WSL2 production build was not executable in this container. The actual cross-filesystem transfer implementation and synthetic stale-file regression were executed successfully.

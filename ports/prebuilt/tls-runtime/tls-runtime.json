@@ -1,0 +1,42 @@
+{
+  "schema": "defenderos-tls-runtime-v3",
+  "abi": 3,
+  "provider": {
+    "name": "tls_fetchd",
+    "file": "tls_fetchd.elf",
+    "role": "TlsService",
+    "sha256": "e341c301ac28194b5513048c4e465a0b58674457db0dc96f9edcd49b6736a0bb",
+    "format": "static-pie",
+    "tls": [
+      "TLSv1.2",
+      "TLSv1.3"
+    ],
+    "verification": [
+      "X.509 chain",
+      "SNI",
+      "RFC 6125 hostname"
+    ],
+    "limits": {
+      "responseBytes": 16777216,
+      "caBytes": 524288,
+      "hostBytes": 253,
+      "pathBytes": 2047
+    },
+    "features": [
+      "verified HTTPS GET/HEAD",
+      "bounded byte ranges",
+      "TLS 1.2/1.3",
+      "SNI",
+      "X.509 chain and hostname validation"
+    ]
+  },
+  "trustStore": {
+    "file": "roots.pem",
+    "manifest": "roots.manifest.json",
+    "sha256": "bf656bd819619c7285dafa956a442940ce04c1fc69ec0efe5b2779bd86a26dfc",
+    "certificateCount": 121,
+    "source": "Mozilla NSS-derived CA bundle via bagder/ca-bundle",
+    "sourceVersion": "mozilla-2026-05-14",
+    "updatePolicy": "administrator-staged, manifest-validated, fail-closed"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "failure_signature": "Cannot bind argument to parameter 'Bytes' because it is an empty array.",
+  "files": [],
+  "generated_utc": "2026-07-28T23:57:30Z",
+  "hash_scope": "current cumulative source snapshot",
+  "metadata_file": "WSL-TRANSPORT-PATCH-MANIFEST.json",
+  "obsolete_paths": [],
+  "payload_files": [
+    {
+      "bytes": 37329,
+      "path": "build\\WSLBuildCommon.ps1",
+      "sha256": "96fe438787fdfc6237709cb9c8581fc59fdff99d34dae38feb3d6ee843ab3f29"
+    },
+    {
+      "bytes": 27873,
+      "path": "build\\Build-Everything.ps1",
+      "sha256": "7360ab321000cdd6173b031cb8e21b3b87f3408680393d622d963372356a452a"
+    },
+    {
+      "bytes": 6005,
+      "path": "build\\Test-WSLScriptTransport.ps1",
+      "sha256": "eb4830215319f57dd967b4314ddb89639a2b057912693cb68eecc39189b55354"
+    },
+    {
+      "bytes": 387,
+      "path": "VERIFY-WSL-EMPTY-STREAM.cmd",
+      "sha256": "3521a0370328100f87af82784b8ba16097f92106ee17960f58971238a9dbc524"
+    },
+    {
+      "bytes": 1169,
+      "path": "WSL-EMPTY-STREAM-HOTFIX.md",
+      "sha256": "58fa4463af6254c4914140aece285ac00b0eb88b125de3c2ca83d4eaa8c2c9f9"
+    },
+    {
+      "bytes": 17278,
+      "path": "BUILD-EVERYTHING.md",
+      "sha256": "83b949cd394bc2af50324c5ecc361a7ef727fd939428981e788fe14baf178028"
+    }
+  ],
+  "schema": "defenderos-wsl-empty-stream-hotfix-v4",
+  "superseded_by": "UNIVERSAL-RUNTIME-CROSS-FILESYSTEM-INTEGRITY-PATCH-MANIFEST.json",
+  "target_root": "C:\\DefenderOS",
+  "transport": {
+    "container_engine": false,
+    "empty_stderr_supported": true,
+    "empty_stdout_supported": true,
+    "execution_stdin_closed": true,
+    "mode": "staged-script-utf8-lf-v4",
+    "native_command_contains_script_source": false,
+    "shell": "/bin/bash --noprofile --norc -- <random-script>",
+    "staging": "/usr/bin/install -m 0600 -- /dev/stdin <random-script>",
+    "version": 4
+  }
+}

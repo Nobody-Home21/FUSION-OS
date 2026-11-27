@@ -1,0 +1,131 @@
+{
+  "project": "FUSION OS",
+  "version": "0.62",
+  "phase": 12,
+  "title": "Automatic PCI NIC binding + Realtek/AMD Ethernet source implementation",
+  "base": "Phase 11 VMXNET3 / direct TLS source",
+  "preserve_existing": [
+    "artifacts",
+    ".dotnet",
+    "bin",
+    "obj",
+    "downloads",
+    "signed credentials",
+    "universal runtime"
+  ],
+  "warnings": [
+    "Source and C ABI tests only; no Windows NativeAOT or live guest NIC verification",
+    "Advanced NIC families and link-change failover remain unimplemented"
+  ],
+  "file_count": 18,
+  "files": [
+    {
+      "path": "FUSION-OS-PHASE12-AUTOMATIC-NIC-DRIVERS.md",
+      "sha256": "5aede058c12bcb0a6ceff8f39514ab67d8109d95fa7ee1edd813ab130b60a34b",
+      "bytes": 6882,
+      "action": "add"
+    },
+    {
+      "path": "build/Create-DefenderVM.py",
+      "sha256": "10f1f51e25e8928c59add50cbb2858242a1729fcb9fab5807b52610a347fa799",
+      "bytes": 12254,
+      "action": "replace"
+    },
+    {
+      "path": "build/Run-Qemu-Installer.ps1",
+      "sha256": "c81d01e8c0de631e05ffbc9a7cd715876ce4d118d1c7652e81f2bdf4364fe257",
+      "bytes": 3022,
+      "action": "replace"
+    },
+    {
+      "path": "build/Test-FusionInstallerStorageBoot.py",
+      "sha256": "6180ff900a75aadb8cca6f80717152d43697752b53940878ee9c34a1d678efd9",
+      "bytes": 5302,
+      "action": "replace"
+    },
+    {
+      "path": "build/Test-FusionNetworkTlsBoot.py",
+      "sha256": "2c91b5a822517bd8cae865f2839ad578b54af8739790c598f524e70afe40c0d2",
+      "bytes": 5031,
+      "action": "replace"
+    },
+    {
+      "path": "build/Test-FusionNicABI.c",
+      "sha256": "02cbb17c270b106ac7d89f27ba514fb554c01c3e0eb4ce9cae423de698a9f987",
+      "bytes": 1580,
+      "action": "add"
+    },
+    {
+      "path": "build/Test-FusionNicAutoBind.py",
+      "sha256": "7fc946125ca71271914cb58f9f41bb1a5b9246e0e90ee4c23e44374fdda8c144",
+      "bytes": 8328,
+      "action": "add"
+    },
+    {
+      "path": "build/Test-FusionVmxnet3DirectTls.py",
+      "sha256": "c1f3b7c1ae7fd5cc070a53299df5310340b0be006fd5453bb992fd399490f9a3",
+      "bytes": 7287,
+      "action": "replace"
+    },
+    {
+      "path": "build/Test-VMwareVirtualBoxProfiles.py",
+      "sha256": "0e649a6c8086b9d31b17c736c5049bc27755e54166a2178222017f1bca199586",
+      "bytes": 6209,
+      "action": "replace"
+    },
+    {
+      "path": "src/Defender.Kernel/AmdPcnetRuntime.cs",
+      "sha256": "51c57b491843ecee163afcb33df222462c99399e6e1fcfda0a9af155df607204",
+      "bytes": 12330,
+      "action": "add"
+    },
+    {
+      "path": "src/Defender.Kernel/BrowserNetworkRuntime.cs",
+      "sha256": "964e0e568f31c2bf6a5ed6cc8013faedab556b0eadc6fcc87c46fc0501e644e7",
+      "bytes": 34340,
+      "action": "replace"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderKernel.cs",
+      "sha256": "eadf618df80023c62734c6e4a2798b41715bfce1c7c97f7ba65c36a394f9535c",
+      "bytes": 1128753,
+      "action": "replace"
+    },
+    {
+      "path": "src/Defender.Kernel/DeviceStorageManagement.cs",
+      "sha256": "1505a28b413a9e507285550eb2c93abed8fd3ae2261f5a193c58b1b24d6e8fb3",
+      "bytes": 112316,
+      "action": "replace"
+    },
+    {
+      "path": "src/Defender.Kernel/LinuxDriverPortFoundation.cs",
+      "sha256": "203e48f2bb28b6af049da40c5c7cddb180a4d4baab3c5c0ff089e0cf166efabd",
+      "bytes": 20053,
+      "action": "replace"
+    },
+    {
+      "path": "src/Defender.Kernel/NetworkStack.cs",
+      "sha256": "7aa43dc7d435aca98fad627fbc3cc9e36630035e7528743e2802f6e9909f4f6a",
+      "bytes": 145354,
+      "action": "replace"
+    },
+    {
+      "path": "src/Defender.Kernel/RealtekNicRuntime.cs",
+      "sha256": "155d4865d3143ffd3c37255139012e65f03f247a03138aa0ad777bc720c31bde",
+      "bytes": 17597,
+      "action": "add"
+    },
+    {
+      "path": "src/Defender.Kernel/SystemHealthReport.cs",
+      "sha256": "b246745924de6fd5861b8aa991920be40e09c1eb82b8d264364575e9d27c0fde",
+      "bytes": 6121,
+      "action": "replace"
+    },
+    {
+      "path": "src/Defender.Kernel/VirtioNetRuntime.cs",
+      "sha256": "bcd82a9d5baee837d8b44b883a8215c2204f7d64a14ac2676cb1e5f487f66dc8",
+      "bytes": 28168,
+      "action": "replace"
+    }
+  ]
+}

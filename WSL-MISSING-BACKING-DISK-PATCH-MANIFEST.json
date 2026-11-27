@@ -1,0 +1,58 @@
+{
+  "dedicated_distribution": "DefenderOS-Build",
+  "expected_backing_store": ".cache\\dependencies\\wsl\\DefenderOS-Build\\ext4.vhdx",
+  "failure_signature": "Wsl/Service/CreateInstance/MountDisk/HCS/ERROR_PATH_NOT_FOUND",
+  "files": [
+    {
+      "bytes": 18865,
+      "path": "BUILD-EVERYTHING.md",
+      "sha256": "059389a9a7f95ea000bb0b4145c1c85f027c287cd162b8d437eb856e4282b194"
+    },
+    {
+      "bytes": 1380,
+      "path": "NO-DOCKER-BUILD.md",
+      "sha256": "2bb395ee28bf08424703807572fe1d5845d9a205e7acd4a29656dfea1bbc93ad"
+    },
+    {
+      "bytes": 449,
+      "path": "REPAIR-WSL-BUILD-ENVIRONMENT.cmd",
+      "sha256": "bd6ee0fe14254aa49990a3cb742ccc6135eb3b1bb1271c1b1c997d6bc34fccbf"
+    },
+    {
+      "bytes": 1262,
+      "path": "WSL-MISSING-BACKING-DISK-HOTFIX.md",
+      "sha256": "50699ba3cbd8a1150dbeedf074e01dec7e3eb93364840d53cc5ecd455db7a9d2"
+    },
+    {
+      "bytes": 29116,
+      "path": "build/Build-Everything.ps1",
+      "sha256": "fb7dbd264ad3c586ae569264d39cf9f6cc9087240cbe4410a39a96ce34d9d552"
+    },
+    {
+      "bytes": 19996,
+      "path": "build/Get-CompatibilityDependencies.ps1",
+      "sha256": "8518f7ddfd591d1e23cf92c5171ffe18350bba80531825d1a0c62572c5cb1e5b"
+    },
+    {
+      "bytes": 1295,
+      "path": "build/Repair-DefenderWslBuildEnvironment.ps1",
+      "sha256": "c84296cd3dbf83cbd557f2047230219ccbcadecf16e784069f73dac7fad7350a"
+    },
+    {
+      "bytes": 6005,
+      "path": "build/Test-WSLScriptTransport.ps1",
+      "sha256": "eb4830215319f57dd967b4314ddb89639a2b057912693cb68eecc39189b55354"
+    },
+    {
+      "bytes": 37329,
+      "path": "build/WSLBuildCommon.ps1",
+      "sha256": "96fe438787fdfc6237709cb9c8581fc59fdff99d34dae38feb3d6ee843ab3f29"
+    }
+  ],
+  "hash_scope": "current cumulative source snapshot",
+  "product": "DefenderOS 0.61 Compatibility Expansion",
+  "schema": "defenderos-wsl-backing-store-hotfix-v1",
+  "superseded_by": "UNIVERSAL-RUNTIME-CROSS-FILESYSTEM-INTEGRITY-PATCH-MANIFEST.json",
+  "transport_mode": "staged-script-utf8-lf-v7-self-healing-distro",
+  "transport_version": 7
+}

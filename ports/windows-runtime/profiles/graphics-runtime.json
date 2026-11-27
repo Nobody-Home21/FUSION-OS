@@ -1,0 +1,1 @@
+{"abi":4,"service_abi":1,"providers":["dxvk","vkd3d","directx-suite"],"capabilities":["d3d8-11","d3d12","dxgi","d2d","dwrite","audio"],"translation":["DXVK to Vulkan","vkd3d-proton to Vulkan","Defender software fallback"],"policy":"complete DirectX and audio are advertised only by an attested combined service"}

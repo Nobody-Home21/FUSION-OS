@@ -1,0 +1,110 @@
+{
+  "name": "DefenderOS v0.62 Windows native execution core - overlay",
+  "base": "DefenderOS v0.62 Phase 6 with incremental ISO patch",
+  "mode": "non-destructive overlay; no cleaning, toolchain overwrite, or dependency deletion",
+  "build_certified": false,
+  "guest_certified": false,
+  "validation": "Phase5/6 source, native PE fixtures and structural checks pass; NativeAOT and in-guest execution not performed",
+  "changes": [
+    {
+      "file": "WINDOWS-NATIVE-EXECUTION-CORE.md",
+      "type": "added",
+      "sha256": "5942d9c8e6d3b6e499e5825dff9fadadf3d415147156566349981c10710b413a"
+    },
+    {
+      "file": "audit/windows-native-core-tests.json",
+      "type": "added",
+      "sha256": "2c1946f08e5a64ee101bfb17a0d0392ae5d7d05f6c8429e4a26d6839ed18d44b"
+    },
+    {
+      "file": "build/Test-ExplorerModernization.py",
+      "type": "modified",
+      "sha256": "7344df87cc8f7b3fa045705ef988c37973d60eeed49713133d90af253bb5774e"
+    },
+    {
+      "file": "build/Test-Phase6Compatibility.py",
+      "type": "modified",
+      "sha256": "b845c0ae2637ba02b3dd11659b79fa74fbf6ac457dbdc367cf9d8c571f404057"
+    },
+    {
+      "file": "build/Test-WindowsNativeCore.py",
+      "type": "added",
+      "sha256": "2b57edec917a8edb863fd92d3644fe09c6b4aef2c7df5b37e6979783481d1921"
+    },
+    {
+      "file": "build/Verify-Phase6.sh",
+      "type": "modified",
+      "sha256": "4157b69a3ddfa8b20cbfe5c278c1990d975c02fceb179469eedc7623c9dfe59d"
+    },
+    {
+      "file": "src/Defender.Kernel/DefenderWin32CoreApiRuntime.cs",
+      "type": "added",
+      "sha256": "b73cbc6d3aed2d6a13b2675d9f500d0a8fe6227f49cf69b873d9f8bdae7828cd"
+    },
+    {
+      "file": "src/Defender.Kernel/DefenderWin32DynamicLibraryRuntime.cs",
+      "type": "modified",
+      "sha256": "bd04d27bda036e83d50d553c13e53a916026afe805d5383ee92da26c0332c5ab"
+    },
+    {
+      "file": "src/Defender.Kernel/DefenderWin32FileApiRuntime.cs",
+      "type": "modified",
+      "sha256": "620a390319a7fcde8ca9667e79f4c0afce522c6edefb9acc61ce7bc2cb76a1bd"
+    },
+    {
+      "file": "src/Defender.Kernel/DefenderWin32PebTebRuntime.cs",
+      "type": "added",
+      "sha256": "508f3bca39a75afb415d398f602ee240b57a7fb8d09760fd239cf0520864602c"
+    },
+    {
+      "file": "src/Defender.Kernel/DefenderWin32Runtime.cs",
+      "type": "modified",
+      "sha256": "6ebba32d73841db0cb920a8c76b23af7823d0b4a269fd19143789a6f6402186d"
+    },
+    {
+      "file": "src/Defender.Kernel/DefenderWin32SystemLibraries.cs",
+      "type": "added",
+      "sha256": "9ff2ee3762459da780af2addc3a1a2419fe36a921c6bb1ebe22ad1e2c967641a"
+    },
+    {
+      "file": "src/Defender.Kernel/DefenderWin32TlsRuntime.cs",
+      "type": "modified",
+      "sha256": "bbe703c35835b5aee05faeaaa6c88184b0df35a53b82c7dca58ea960f773ae74"
+    },
+    {
+      "file": "src/Defender.Kernel/UserModeRuntime.cs",
+      "type": "modified",
+      "sha256": "dd2b080e8b34801e88656a4146431ca7cc601d06c7fb7b1255455622d21bb712"
+    },
+    {
+      "file": "tests/native-compat/WINCORE.DLL",
+      "type": "added",
+      "sha256": "98382fc6a6fa8cb3e3e95dec5e1173f893813af710f90b94218a258c4eb36f73"
+    },
+    {
+      "file": "tests/native-compat/WINCORE.EXE",
+      "type": "added",
+      "sha256": "f0dd7ccf7d3741e67b3a0e0cd17b36d332b83fe1c796f471f7fc52634b25ff19"
+    },
+    {
+      "file": "tests/native-compat/kernel32_native.def",
+      "type": "added",
+      "sha256": "124db77fe2ae9c7c6cdfc9780e7720ba2b9103be6893b4bc427d3dacbfbf7383"
+    },
+    {
+      "file": "tests/native-compat/ntdll_native.def",
+      "type": "added",
+      "sha256": "2b55e893c4b2a09cdcb6d99ee70d57ab0e57d49eda9d3a99f8304a71ebe19f88"
+    },
+    {
+      "file": "tests/native-compat/windows_native_core_smoke.c",
+      "type": "added",
+      "sha256": "e41aeb987b76b5f00f8a9a00426e090fa7f5a1fbdf3784a85bfba21a2592b905"
+    },
+    {
+      "file": "tests/native-compat/windows_native_dll.c",
+      "type": "added",
+      "sha256": "439a924ab9e33a7663241821b56b213b250e35eb1b0ff595a9bc74cee865bacf"
+    }
+  ]
+}

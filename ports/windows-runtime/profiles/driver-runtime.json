@@ -1,0 +1,1 @@
+{"abi":4,"service_abi":1,"providers":["nt-driver","windows-driver-suite"],"capabilities":["nt-driver","umdf","kmdf"],"execution":"ring3 translated or hosted","device_access":"Defender device broker only","forbidden":["Defender ring0","raw MMIO","raw I/O ports","unmediated DMA","interrupt ownership"],"policy":"UMDF and KMDF bits require an integrated isolated provider"}

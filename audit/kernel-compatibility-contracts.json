@@ -1,0 +1,97 @@
+{
+  "contracts": [
+    {
+      "contract": "mmap",
+      "evidence": "case 9: // mmap",
+      "source": "src/Defender.Kernel/UserModeRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "futex",
+      "evidence": "case 202: // futex",
+      "source": "src/Defender.Kernel/UserModeRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "epoll_wait",
+      "evidence": "case 232: // epoll_wait",
+      "source": "src/Defender.Kernel/UserModeRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "epoll_ctl",
+      "evidence": "case 233: // epoll_ctl",
+      "source": "src/Defender.Kernel/UserModeRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "clone",
+      "evidence": "clone",
+      "source": "src/Defender.Kernel/UserModeRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "execve",
+      "evidence": "execve",
+      "source": "src/Defender.Kernel/UserModeRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "unix_sockets",
+      "evidence": "socketpair(AF_UNIX",
+      "source": "src/Defender.Kernel/UserModeRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "shared_memory",
+      "evidence": "Shared",
+      "source": "src/Defender.Kernel/LinuxRuntimeCompatibility.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "binder",
+      "evidence": "Binder",
+      "source": "src/Defender.Kernel/LinuxRuntimeCompatibility.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "ashmem",
+      "evidence": "Ashmem",
+      "source": "src/Defender.Kernel/LinuxRuntimeCompatibility.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "graphics_runtime_role",
+      "evidence": "GraphicsRuntimeService",
+      "source": "src/Defender.Kernel/DefenderUniversalServiceRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "audio_runtime_role",
+      "evidence": "AudioRuntimeService",
+      "source": "src/Defender.Kernel/DefenderUniversalServiceRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "camera_runtime_role",
+      "evidence": "CameraRuntimeService",
+      "source": "src/Defender.Kernel/DefenderUniversalServiceRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "usb_runtime_role",
+      "evidence": "UsbRuntimeService",
+      "source": "src/Defender.Kernel/DefenderUniversalServiceRuntime.cs",
+      "status": "implemented-in-source"
+    },
+    {
+      "contract": "enterprise_identity_role",
+      "evidence": "EnterpriseIdentityService",
+      "source": "src/Defender.Kernel/DefenderUniversalServiceRuntime.cs",
+      "status": "implemented-in-source"
+    }
+  ],
+  "missing": [],
+  "qualification_scope": "source-level; live QEMU certification remains mandatory",
+  "schema": "defenderos-kernel-compatibility-contracts-v1"
+}

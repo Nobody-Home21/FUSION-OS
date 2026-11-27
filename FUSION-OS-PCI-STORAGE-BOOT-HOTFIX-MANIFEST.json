@@ -1,0 +1,42 @@
+{
+  "base": "FusionOS_v062_Phase10_Compact_Complete_Source.zip",
+  "files": [
+    {
+      "path": "src/Defender.Kernel/DefenderKernel.cs",
+      "sha256": "bd4d6ab08196294b0f0f4f30433371d26d6388153e64c935f8a168cc7718f77b",
+      "size": 1122863
+    },
+    {
+      "path": "src/Defender.Kernel/DeviceStorageManagement.cs",
+      "sha256": "6c596109a12a026a6ee0c6b7753c604668e66efbb6c1cd8d453dcfe2efbdf612",
+      "size": 106219
+    },
+    {
+      "path": "build/Test-FusionCSharpTypes.ps1",
+      "sha256": "2f627762671e379b11f6caed18594437470100765f314e49a88ced82cfcc2d8d",
+      "size": 7139
+    },
+    {
+      "path": "build/Test-FusionInstallerStorageBoot.py",
+      "sha256": "403bbbec8b2aaa492760c42777db73a6d4fab04e6602a29c0bf0329763bcb018",
+      "size": 5108
+    },
+    {
+      "path": "FUSION-OS-PCI-STORAGE-BOOT-HOTFIX-20261119.md",
+      "sha256": "869ce5055b596a1e07fe246073a1ef41392b09127bd9123e968caf0731dcdd28",
+      "size": 4957
+    }
+  ],
+  "preserves": [
+    "artifacts",
+    ".dotnet",
+    "bin",
+    "obj",
+    "signing keys",
+    "universal-runtime",
+    "VHDX"
+  ],
+  "project": "FUSION OS v0.62",
+  "purpose": "Boot installer without registered target disk; retain strict installed-system requirements and report storage failures",
+  "validation": "source/fixture tests only; real Windows NativeAOT compile and VM boot not executed"
+}

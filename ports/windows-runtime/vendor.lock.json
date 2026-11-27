@@ -1,0 +1,18 @@
+{
+  "schema": 2,
+  "generated_utc": "2026-07-20T00:00:00Z",
+  "provider_abi": 4,
+  "service_abi": 1,
+  "sources": [
+    {"name":"qemu","version":"11.0.2","source":"https://download.qemu.org/qemu-11.0.2.tar.xz","signature":"https://download.qemu.org/qemu-11.0.2.tar.xz.sig","license":"GPL-2.0-or-later","provider":"qemu-tcg","required":true},
+    {"name":"fex","version":"FEX-2605","revision":"a04b024","source":"https://github.com/FEX-Emu/FEX/archive/refs/tags/FEX-2605.tar.gz","license":"MIT","provider":"fex","required":false,"host_architecture":"aarch64"},
+    {"name":"dotnet-runtime","version":"10.0.10","revision":"8f030f8","source":"https://github.com/dotnet/runtime/archive/refs/tags/v10.0.10.tar.gz","license":"MIT","providers":["coreclr","mono"],"required":true},
+    {"name":"wine-mono","version":"11.2.0","revision":"2973e4af","source":"https://gitlab.winehq.org/mono/wine-mono/-/archive/wine-mono-11.2.0/wine-mono-wine-mono-11.2.0.tar.gz","license":"MIT/LGPL-2.0","provider":"managed-desktop","required":false},
+    {"name":"dotnet-winforms","version":"10.0.8","revision":"89c64d2","source":"https://github.com/dotnet/winforms/archive/refs/tags/v10.0.8.tar.gz","license":"MIT","provider":"managed-desktop","required":false,"host_requirement":"Windows build host until native interop is ported"},
+    {"name":"dotnet-wpf","version":"10.0.10","revision":"174c876","source":"https://github.com/dotnet/wpf/archive/refs/tags/v10.0.10.tar.gz","license":"MIT","provider":"managed-desktop","required":false,"host_requirement":"Windows build host until WPF native stack is ported"},
+    {"name":"dxvk","version":"master-0ff9cd3","revision":"0ff9cd3","source":"https://github.com/doitsujin/dxvk/archive/0ff9cd3.tar.gz","license":"Zlib","provider":"dxvk","required":true},
+    {"name":"vkd3d-proton","version":"3.0","source":"https://github.com/HansKristian-Work/vkd3d-proton/archive/refs/tags/v3.0.tar.gz","license":"LGPL-2.1","provider":"vkd3d","required":true},
+    {"name":"wine","version":"11.13","source":"https://dl.winehq.org/wine/source/11.x/wine-11.13.tar.xz","license":"LGPL-2.1-or-later","provider":"wine-msi","required":true},
+    {"name":"libmspack","version":"1.11","revision":"a0dfb6922d86c3f2aa8e584ff558d3244dd40d66","source":"https://github.com/kyz/libmspack/archive/refs/tags/v1.11.tar.gz","license":"LGPL-2.1-only","provider":"libmspack","required":true}
+  ]
+}

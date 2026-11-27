@@ -1,0 +1,36 @@
+{
+  "input": "DefenderOS_v062.zip",
+  "assessment": "source modernization; NOT compiled or boot tested",
+  "changed_files": [
+    {
+      "file": "src/Defender.Kernel/DefenderKernel.cs",
+      "added_lines": 883,
+      "removed_lines": 330,
+      "sha256": "903b5d62b73a55cfe3c8994a31b56325377cdf0fd88eaf3984bf82911857a3fc"
+    },
+    {
+      "file": "src/Defender.Kernel/StorageMutation.cs",
+      "added_lines": 19,
+      "removed_lines": 7,
+      "sha256": "f70736bc92f1d31edb300aaaba1033fca705f79f1fe399eefbf6a8287b7ee751"
+    },
+    {
+      "file": "src/Defender.Kernel/UserProfileRuntime.cs",
+      "added_lines": 16,
+      "removed_lines": 11,
+      "sha256": "acc1e06a0665bc6491f83cbac5d09212cef6e9e4d43b477af85b63aff840814b"
+    }
+  ],
+  "new_files": [
+    "build/Test-ExplorerModernization.py",
+    "DEFENDEROS_V062_DEEP_AUDIT_AND_MODERNIZATION.md"
+  ],
+  "validation": {
+    "explorer_source_contracts": "21/21 pass",
+    "kernel_contracts": "15 pass",
+    "other_host_source_suites": "6/6 pass",
+    "compiled": false,
+    "booted": false
+  },
+  "patch_sha256": "7fd1cee20ba45641b318d32ba20c474aecbd7b170759ebd47d9bdc1163ee084a"
+}

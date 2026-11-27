@@ -1,0 +1,152 @@
+{
+  "base_archive": "DefenderOS_v062_DEFENDER_BASIC_STUDIO_COMPLETE_BOOT_SPLASH_DARLING_I386_WINE_SMOKE_FIXED.zip",
+  "base_archive_sha256": "78c844b01cf10dd809e0dce51b0895e2f2cc38e077cd4ac6d8616cce51aaac23",
+  "files": [
+    {
+      "bytes": 18865,
+      "path": "BUILD-EVERYTHING.md",
+      "sha256": "059389a9a7f95ea000bb0b4145c1c85f027c287cd162b8d437eb856e4282b194"
+    },
+    {
+      "bytes": 3798,
+      "path": "DARLING-I386-ELF-PATCH-MANIFEST.json",
+      "sha256": "d70d1e9c9b6caf151254cf6ae72b9f760a518b1f35e74d5cc54bcab88733bfd7"
+    },
+    {
+      "bytes": 9225,
+      "path": "RUNTIME-COMPOSITION-CUMULATIVE-CHANGE-MANIFEST.md",
+      "sha256": "725c9ad08951088f79834e5b89f599602354e6fc60adbf636fb74cb948592513"
+    },
+    {
+      "bytes": 10947,
+      "path": "RUNTIME-COMPOSITION-CUMULATIVE-PATCH-MANIFEST.json",
+      "sha256": "7816046f3a82ebfc824bf8ab2694c700442dd431152666202deb83be3998580e"
+    },
+    {
+      "bytes": 2780,
+      "path": "UNIVERSAL-RUNTIME-CROSS-FILESYSTEM-INTEGRITY-HOTFIX.md",
+      "sha256": "51818674c9d129a5419b6471cf9e9721a933db2ab55d4f45e81a3c1812208ebd"
+    },
+    {
+      "bytes": 1284,
+      "path": "UNIVERSAL-RUNTIME-CROSS-FILESYSTEM-INTEGRITY-VALIDATION.txt",
+      "sha256": "d6a0b7adbc31f0719c704d12e009c69719689afe00cd03a4664b1c5dc0ef6e63"
+    },
+    {
+      "bytes": 5867,
+      "path": "WINDOWS-WINE-ISOLATED-SMOKE-PATCH-MANIFEST.json",
+      "sha256": "7d4aedb349f3a2a24d3ea3e38dbe2f1e6f8b38124934691d17df469b0b0ddcfb"
+    },
+    {
+      "bytes": 1712,
+      "path": "WSL-ASYNC-STREAM-PATCH-MANIFEST.json",
+      "sha256": "889294372da25774bb04d36da013b4a9888291f1de238705051a7f78ac152ffd"
+    },
+    {
+      "bytes": 2074,
+      "path": "WSL-MISSING-BACKING-DISK-PATCH-MANIFEST.json",
+      "sha256": "549ba95c74662624367a42703f358a7f15a376b731b35bd2f54f44efefee788d"
+    },
+    {
+      "bytes": 1316,
+      "path": "WSL-PROCESS-RESULT-PATCH-MANIFEST.json",
+      "sha256": "b09e31c0c5c5b30783aeb89fd660243de6ecb23f4e96eb73042c70d7678453f0"
+    },
+    {
+      "bytes": 1870,
+      "path": "WSL-TRANSPORT-PATCH-MANIFEST.json",
+      "sha256": "8b2ba53c5deb959f4c02b7c3a0f8aff3ae31dc27d47df74a21f4de8b8d7c6716"
+    },
+    {
+      "bytes": 29116,
+      "path": "build/Build-Everything.ps1",
+      "sha256": "fb7dbd264ad3c586ae569264d39cf9f6cc9087240cbe4410a39a96ce34d9d552"
+    },
+    {
+      "bytes": 9774,
+      "path": "build/Build-RuntimeEngines-WSL.sh",
+      "sha256": "a3a4a91aac2a9b7a163aa8a0012f5fd0540a0c4a44edbaf4e80f924dcc2e6982"
+    },
+    {
+      "bytes": 2536,
+      "path": "build/Preflight-UniversalRuntimeComposition.sh",
+      "sha256": "32099515e94cfb3f2537bdb1759a5318c8bcb1874629c821b7ec88242446c605"
+    },
+    {
+      "bytes": 28148,
+      "path": "build/Stage-UniversalRuntimeRoot.py",
+      "sha256": "829e300ceff52de5c3898dc6e0c96dc12bdbfbd2e48baf28c97e8b3dc0835f42"
+    },
+    {
+      "bytes": 27983,
+      "path": "build/Test-CompatibilityExpansionSource.py",
+      "sha256": "2e47fb83fd76055a5b9283a8c67488fa1f89c5f8ffc88ab5274606b87d845c28"
+    },
+    {
+      "bytes": 16180,
+      "path": "build/Test-DefinitiveRuntimeCompositionSource.py",
+      "sha256": "9218fbedea872988f8dac34c936ce7dcd7f13a4bd053eb55aeda9cb83414d281"
+    },
+    {
+      "bytes": 5512,
+      "path": "build/Test-UniversalRuntimeTransfer.py",
+      "sha256": "6af8da894295509735e57620535cdcaf15c65ff25e28c05da94f807196445892"
+    },
+    {
+      "bytes": 20950,
+      "path": "build/Transfer-UniversalRuntimeImage.py",
+      "sha256": "c72d5eabc776252f03955756daa5d8107fb0ecba72c36c6407140bdbe63105ff"
+    },
+    {
+      "bytes": 11987,
+      "path": "build/UniversalRuntimeIntegrity.ps1",
+      "sha256": "eede86a5c6a9788e04c83be065a5fde5aaa23cbee9a4ba269171dc4f7acf1e1c"
+    },
+    {
+      "bytes": 7684,
+      "path": "ports/universal-runtime/vendor.lock.json",
+      "sha256": "2f584ce90eb652e1ea91ac333da9d659683335ff9a0043c1f306e30a5d72c003"
+    }
+  ],
+  "hash_scope": "current cumulative source snapshot",
+  "purpose": "Replace generic cross-filesystem runtime export with a manifest-driven transactional transfer and aggregate Windows-side integrity diagnostics.",
+  "reported_failure": "Universal runtime file length mismatch: SYSTEM\\RUNTIME\\LINUX\\product\\media\\audio\\notifications\\Arcturus.ogg",
+  "schema": "defenderos-universal-runtime-cross-filesystem-integrity-patch-v1",
+  "security_model": {
+    "case_insensitive_path_collisions_rejected": true,
+    "damaged_manifest_not_regenerated": true,
+    "destination_built_in_transaction_directory": true,
+    "destination_reverified_before_and_after_commit": true,
+    "individual_file_retry_limit": 3,
+    "manifest_is_source_of_truth": true,
+    "per_file_length_and_sha256_verified": true,
+    "source_full_tree_verified_before_export": true,
+    "source_reverified_before_commit": true,
+    "source_stability_checked_during_copy": true,
+    "symbolic_links_rejected": true,
+    "unmanifested_files_rejected": true
+  },
+  "superseded_by": "UNIVERSAL-RUNTIME-PORTABLE-CASE-NAMESPACE-PATCH-MANIFEST.json",
+  "validation": {
+    "android_symlink_policy": true,
+    "boot_splash_retained": true,
+    "compatibility_components": 14,
+    "darling_symlink_policy": true,
+    "defender_basic_source_contracts": true,
+    "definitive_source_checks": 30,
+    "exact_arcturus_stale_length_regression": true,
+    "failed_transfer_preserves_committed_destination": true,
+    "full_windows_wsl2_qemu_build_executed_here": false,
+    "kernel_compatibility_contracts": 15,
+    "launcher_aliases": 26,
+    "process_roles": 27,
+    "project_json_files_parsed_before_patch_manifest": 26,
+    "python_modules_compiled": 30,
+    "runtime_composition_regression": true,
+    "runtime_smoke_regressions": 13,
+    "shell_scripts_parsed": 17,
+    "source_manifest_drift_rejection": true,
+    "transactional_export_report": true,
+    "windows_casefold_collision_rejection": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "defenderos-media-runtime-v1",
+  "abi": 3,
+  "providers": [
+    {
+      "name": "media_codecd",
+      "file": "media_codecd.elf",
+      "role": "MediaCodecService",
+      "sha256": "1545f6b47a424029a804ba3edd4e7109cb8128174df7cfb4f84fca6dc4010114",
+      "operations": [
+        "decode-image"
+      ],
+      "formats": [
+        "BMP",
+        "PNG",
+        "JPEG",
+        "GIF-first-frame",
+        "WebP"
+      ],
+      "limits": {
+        "inputBytes": 4194304,
+        "outputBytes": 16777216,
+        "maxWidth": 2048,
+        "maxHeight": 2048
+      }
+    }
+  ]
+}

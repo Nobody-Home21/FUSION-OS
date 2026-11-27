@@ -1,0 +1,158 @@
+{
+  "base_archive": "DefenderOS_v062_DEFENDER_BASIC_STUDIO_COMPLETE_BOOT_SPLASH_DARLING_I386_FIXED.zip",
+  "base_archive_sha256": "5235f277290e821185b4fea94eeab1548d7e0f36077efe4817fd7a0cfefe8180",
+  "files": [
+    {
+      "bytes": 18865,
+      "path": "BUILD-EVERYTHING.md",
+      "sha256": "059389a9a7f95ea000bb0b4145c1c85f027c287cd162b8d437eb856e4282b194"
+    },
+    {
+      "bytes": 3798,
+      "path": "DARLING-I386-ELF-PATCH-MANIFEST.json",
+      "sha256": "d70d1e9c9b6caf151254cf6ae72b9f760a518b1f35e74d5cc54bcab88733bfd7"
+    },
+    {
+      "bytes": 8547,
+      "path": "DEFENDEROS-0.61-DEFINITIVE-RUNTIME-COMPOSITION.md",
+      "sha256": "5f7c37938ff2d2b08bc87c8edb4a66dbe19048a5da263152a9291b9b15eb7adf"
+    },
+    {
+      "bytes": 9225,
+      "path": "RUNTIME-COMPOSITION-CUMULATIVE-CHANGE-MANIFEST.md",
+      "sha256": "725c9ad08951088f79834e5b89f599602354e6fc60adbf636fb74cb948592513"
+    },
+    {
+      "bytes": 10947,
+      "path": "RUNTIME-COMPOSITION-CUMULATIVE-PATCH-MANIFEST.json",
+      "sha256": "7816046f3a82ebfc824bf8ab2694c700442dd431152666202deb83be3998580e"
+    },
+    {
+      "bytes": 2946,
+      "path": "WINDOWS-WINE-ISOLATED-SMOKE-HOTFIX.md",
+      "sha256": "aaf82a52803cff392d621ed718ee00eb1b156ed9ec6322a399366547b476362f"
+    },
+    {
+      "bytes": 2304,
+      "path": "WINDOWS-WINE-ISOLATED-SMOKE-VALIDATION.txt",
+      "sha256": "f056489ac27ca38d11d6a88da2970c2757abde53101457df7887bdecb75711ec"
+    },
+    {
+      "bytes": 1712,
+      "path": "WSL-ASYNC-STREAM-PATCH-MANIFEST.json",
+      "sha256": "889294372da25774bb04d36da013b4a9888291f1de238705051a7f78ac152ffd"
+    },
+    {
+      "bytes": 2074,
+      "path": "WSL-MISSING-BACKING-DISK-PATCH-MANIFEST.json",
+      "sha256": "549ba95c74662624367a42703f358a7f15a376b731b35bd2f54f44efefee788d"
+    },
+    {
+      "bytes": 1316,
+      "path": "WSL-PROCESS-RESULT-PATCH-MANIFEST.json",
+      "sha256": "b09e31c0c5c5b30783aeb89fd660243de6ecb23f4e96eb73042c70d7678453f0"
+    },
+    {
+      "bytes": 1870,
+      "path": "WSL-TRANSPORT-PATCH-MANIFEST.json",
+      "sha256": "8b2ba53c5deb959f4c02b7c3a0f8aff3ae31dc27d47df74a21f4de8b8d7c6716"
+    },
+    {
+      "bytes": 9914,
+      "path": "build/Bootstrap-WSLBuildEnvironment.sh",
+      "sha256": "33c9789f4ca13913c97aa51be769584adbf0572518699f8436ba8bfcfaec41eb"
+    },
+    {
+      "bytes": 29116,
+      "path": "build/Build-Everything.ps1",
+      "sha256": "fb7dbd264ad3c586ae569264d39cf9f6cc9087240cbe4410a39a96ce34d9d552"
+    },
+    {
+      "bytes": 9774,
+      "path": "build/Build-RuntimeEngines-WSL.sh",
+      "sha256": "a3a4a91aac2a9b7a163aa8a0012f5fd0540a0c4a44edbaf4e80f924dcc2e6982"
+    },
+    {
+      "bytes": 2536,
+      "path": "build/Preflight-UniversalRuntimeComposition.sh",
+      "sha256": "32099515e94cfb3f2537bdb1759a5318c8bcb1874629c821b7ec88242446c605"
+    },
+    {
+      "bytes": 3003,
+      "path": "build/Run-IsolatedRuntimeCommand.sh",
+      "sha256": "8fbac5d00c5864a09b6595233739ce30912b2203cc977fe0a5d25cd6c199cdc0"
+    },
+    {
+      "bytes": 10843,
+      "path": "build/Run-RuntimeSmokeTests.py",
+      "sha256": "925d1975467bcd3a3f586b26e9c545671888db5d857a2911b7e491e0f8cf2b54"
+    },
+    {
+      "bytes": 28148,
+      "path": "build/Stage-UniversalRuntimeRoot.py",
+      "sha256": "829e300ceff52de5c3898dc6e0c96dc12bdbfbd2e48baf28c97e8b3dc0835f42"
+    },
+    {
+      "bytes": 27983,
+      "path": "build/Test-CompatibilityExpansionSource.py",
+      "sha256": "2e47fb83fd76055a5b9283a8c67488fa1f89c5f8ffc88ab5274606b87d845c28"
+    },
+    {
+      "bytes": 16180,
+      "path": "build/Test-DefinitiveRuntimeCompositionSource.py",
+      "sha256": "9218fbedea872988f8dac34c936ce7dcd7f13a4bd053eb55aeda9cb83414d281"
+    },
+    {
+      "bytes": 9042,
+      "path": "build/Test-RuntimeSmokeTests.py",
+      "sha256": "9ab27d41dc41cf23ef90f10ce6b416d794b4b13e9ba9683f8505f047fa80a588"
+    },
+    {
+      "bytes": 7684,
+      "path": "ports/universal-runtime/vendor.lock.json",
+      "sha256": "2f584ce90eb652e1ea91ac333da9d659683335ff9a0043c1f306e30a5d72c003"
+    }
+  ],
+  "hash_scope": "current cumulative source snapshot",
+  "purpose": "Replace the bare-chroot staged-runtime smoke harness with a deterministic private mount/PID namespace and actionable Wine diagnostics.",
+  "reported_failure": "isolated runtime smoke tests failed: runtime smoke test failed: windows-wine (failed)",
+  "schema": "defenderos-windows-wine-isolated-smoke-patch-v1",
+  "security_model": {
+    "cleanup_trap_required": true,
+    "disposable_home_xdg_wine_prefix": true,
+    "final_image_smoke_state_forbidden": true,
+    "host_loader_environment_removed": true,
+    "host_root_refused": true,
+    "isolated_dev_shm": "tmpfs, 16 MiB, nosuid,nodev,noexec",
+    "minimal_device_projection": [
+      "/dev/null",
+      "/dev/zero",
+      "/dev/random",
+      "/dev/urandom"
+    ],
+    "mount_propagation_private": true,
+    "private_pid_namespace": true,
+    "private_procfs": true,
+    "wine_loader_wineserver_ntdll_completeness_required": true,
+    "wine_version_signature_required": true
+  },
+  "superseded_by": "UNIVERSAL-RUNTIME-PORTABLE-CASE-NAMESPACE-PATCH-MANIFEST.json",
+  "validation": {
+    "android_symlink_policy": true,
+    "boot_splash_retained": true,
+    "compatibility_components": 14,
+    "darling_symlink_policy": true,
+    "defender_basic_source_contracts": true,
+    "definitive_source_checks": 30,
+    "full_windows_wsl2_qemu_build_executed_here": false,
+    "kernel_source_contracts": 15,
+    "launcher_aliases": 26,
+    "private_namespace_integration_executed_here": false,
+    "private_namespace_integration_mandatory_in_wsl_preflight": true,
+    "private_namespace_integration_reason": "CAP_SYS_ADMIN is not available in this container",
+    "process_roles": 27,
+    "runtime_composition_regression": true,
+    "runtime_smoke_unit_regressions": true,
+    "static_namespace_probe_compilation": true
+  }
+}

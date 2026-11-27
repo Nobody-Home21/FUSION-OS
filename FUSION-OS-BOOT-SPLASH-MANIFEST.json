@@ -1,0 +1,58 @@
+{
+  "schema": "fusionos-boot-splash-implementation-v2",
+  "design_canvas": {
+    "width": 1024,
+    "height": 768,
+    "pixel_format": "RGB565"
+  },
+  "animation": {
+    "type": "three-block-indeterminate",
+    "frames": 8,
+    "direction": "left-to-right",
+    "loop": true
+  },
+  "controls": {
+    "details": [
+      "Esc",
+      "F2"
+    ],
+    "recovery": "F8"
+  },
+  "files": [
+    {
+      "path": "assets/boot/FusionSplash.png",
+      "bytes": 643631,
+      "sha256": "b1d06edeb14a5d0a573c7855d1ee3a42880962d90dfaebc30783141f5d073558"
+    },
+    {
+      "path": "assets/boot/FusionSplash.dfs",
+      "bytes": 1572896,
+      "sha256": "834f4333467cd0e2fcf7d43cd69fd465c1b771bceb48c160880e8989061243df"
+    },
+    {
+      "path": "assets/boot/FusionSplash.dfs.sha256",
+      "bytes": 83,
+      "sha256": "7eb9382da73b44f91fe4f8af956f8fa124f26bb87b0999b2627bb5a766e8c429"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderFusionRuntime.cs",
+      "bytes": 70335,
+      "sha256": "6476e52e2c201b556187b57e1255ccac0c0eb3024fbf2f43bad58571e00f6a36"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderKernel.cs",
+      "bytes": 1117245,
+      "sha256": "5934b07bd7aa24d06af18534b08457f850853c33987d25cfe4f2f01894f80b8b"
+    },
+    {
+      "path": "build/Build-FirstBoot.ps1",
+      "bytes": 35913,
+      "sha256": "707c6ea21f4b2e822c248f3d6bbc09d0817f46b4e26209809098060dac48de2a"
+    },
+    {
+      "path": "FUSION-OS-BOOT-SPLASH-IMPLEMENTATION.md",
+      "bytes": 1478,
+      "sha256": "d37d1b90b6dab0acd377255a72b23097a7c7031ea0384fe94160e4b11f03c919"
+    }
+  ]
+}

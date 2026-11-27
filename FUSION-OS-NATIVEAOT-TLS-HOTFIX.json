@@ -1,0 +1,52 @@
+{
+  "schema": "fusion-os-nativeaot-tls-hotfix-v1",
+  "project": "FUSION OS v0.62 Phase 9",
+  "error_codes": [
+    "CS0101",
+    "CS0579"
+  ],
+  "preserve_caches": true,
+  "nativeaot_windows_host_verified": false,
+  "files": [
+    {
+      "path": "src/Defender.Kernel/DefenderWin32SynchronizationRuntime.cs",
+      "size": 10773,
+      "sha256": "b18368c3453cbc060df7375c65b21f3e2d047f8b3b672ce23ce805816fa22558"
+    },
+    {
+      "path": "build/Test-FusionCSharpTypes.ps1",
+      "size": 3332,
+      "sha256": "0584e9f968f2bef023d84dde2b93a30d1d38071ede0ae65b2a6abd2fc759331f"
+    },
+    {
+      "path": "build/Test-FusionPowerShellSyntax.ps1",
+      "size": 1733,
+      "sha256": "400e06eaa25bcd1569ce591b688dca6d4c6a4530bba5f5d89801561fec1bbfec"
+    },
+    {
+      "path": "build/Build-FirstBoot.ps1",
+      "size": 36050,
+      "sha256": "89433634e4980b9a9aecfe9da730869ff52f52c68e8b719c8b49f9b6daf3b1b8"
+    },
+    {
+      "path": "build/Build-Everything.ps1",
+      "size": 38548,
+      "sha256": "071f7ea0d1998e011f1c94a518e2784cc023d24a1d0b412a6be3bd2ac1ce1e1a"
+    },
+    {
+      "path": "build/Build-IsoFast.ps1",
+      "size": 11347,
+      "sha256": "bb060f581701709fc4275616b28cf28f1dc690b19357ce6a7b536f6054fcbba8"
+    },
+    {
+      "path": "build/Test-FusionWin32TlsBuildGuard.py",
+      "size": 5972,
+      "sha256": "c885c3c8ac43e2a01082f9b1f29a6d222489f7645f5d47afc84566d215a7513c"
+    },
+    {
+      "path": "FUSION-OS-NATIVEAOT-TLS-HOTFIX.md",
+      "size": 3930,
+      "sha256": "63b4c993ae4d3d1b23b447fd65a5ecd2dd11f51d24c7da95d3699ec308e44367"
+    }
+  ]
+}

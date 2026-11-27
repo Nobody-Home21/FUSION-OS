@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "component": "e2fsprogs/libext2fs",
+  "purpose": "Fusion OS isolated ext4 installer provider backend",
+  "source": "https://kernel.org/pub/linux/kernel/people/tytso/e2fsprogs/",
+  "version": "REQUIRED_AT_CERTIFICATION_TIME",
+  "archiveSha256": "REQUIRED_AT_CERTIFICATION_TIME",
+  "patchSeriesSha256": "REQUIRED_AT_CERTIFICATION_TIME",
+  "resolved": false,
+  "policy": "The build refuses release readiness while resolved is false or any digest is missing.",
+  "requiredFeatures": [
+    "64bit",
+    "metadata_csum",
+    "extents",
+    "dir_index",
+    "journal_create",
+    "journal_replay",
+    "orphan_recovery",
+    "read_write_interoperability",
+    "flush_barriers"
+  ]
+}

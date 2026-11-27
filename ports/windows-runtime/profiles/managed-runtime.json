@@ -1,0 +1,1 @@
+{"abi":4,"service_abi":1,"providers":["coreclr","mono","managed-desktop"],"capabilities":["coreclr","mono","full-bcl","net-framework","winforms","wpf"],"hosts":["hostfxr/nethost","Mono embedding API","Wine Mono"],"fallback":"diagnostic ECMA-335 console IL only","policy":"WinForms and WPF bits require an integrated isolated desktop service"}

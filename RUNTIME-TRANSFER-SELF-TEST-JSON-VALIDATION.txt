@@ -1,0 +1,20 @@
+Runtime transfer self-test JSON contract validation
+Date: 2026-07-31
+
+PASS: Bash syntax validation for Preflight-UniversalRuntimeComposition.sh
+PASS: Python compilation for all modified Python source files
+PASS: Test-UniversalRuntimeTransfer.py exits 0
+PASS: Captured stdout parses as one JSON document
+PASS: JSON schema is defenderos-universal-runtime-transfer-regression-v1
+PASS: All five transfer regression checks are true
+PASS: Human-readable diagnostics are emitted on stderr
+PASS: Runtime analysis publication regression passes
+PASS: Compatibility expansion source validation passes
+PASS: Definitive runtime-composition source validation passes (33 checks)
+PASS: All non-namespace JSON preflight producers parse as JSON
+
+Environment limitation:
+The isolated runtime smoke integration probe could not execute in the packaging
+container because unshare(CLONE_NEWNS/CLONE_NEWPID) is prohibited. The user's
+WSL build already passed that probe and proceeded to the transfer self-test,
+which is the corrected failure boundary.

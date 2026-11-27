@@ -1,0 +1,107 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <AssemblyName>DefenderKernel</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoStdLib>true</NoStdLib>
+    <NoConfig>true</NoConfig>
+    <RuntimeMetadataVersion>v4.0.30319</RuntimeMetadataVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <IlcSystemModule>DefenderKernel</IlcSystemModule>
+    <EntryPointSymbol>DefenderKernelEntry</EntryPointSymbol>
+    <LinkerSubsystem>NATIVE</LinkerSubsystem>
+    <PublishAot>true</PublishAot>
+    <SelfContained>true</SelfContained>
+    <StripSymbols>false</StripSymbols>
+    <IlcUseEnvironmentalTools>true</IlcUseEnvironmentalTools>
+    <NoWarn>$(NoWarn);CS0649;CS0169</NoWarn>
+  </PropertyGroup>
+  <Target Name="CustomizeReferences" BeforeTargets="BeforeCompile" AfterTargets="FindReferenceAssembliesForReferences">
+    <ItemGroup>
+      <ReferencePathWithRefAssemblies Remove="@(ReferencePathWithRefAssemblies)" />
+      <ReferencePath Remove="@(ReferencePath)" />
+    </ItemGroup>
+  </Target>
+  <Target Name="RemoveHostConfigurationOptions" BeforeTargets="WriteIlcRspFileForCompilation" DependsOnTargets="PrepareForILLink">
+    <ItemGroup><RuntimeHostConfigurationOption Remove="@(RuntimeHostConfigurationOption)" /></ItemGroup>
+  </Target>
+  <!--
+    NativeAOT/RyuJIT emits a small number of MSVC ABI dependencies even for
+    this NoStdLib freestanding image. Build-FirstBoot.ps1 compiles this CRT-free
+    shim before publish; NativeAOT consumes the resulting object directly.
+  -->
+  <PropertyGroup>
+    <KernelNativeRuntimeObject>$(MSBuildProjectDirectory)\obj\native\KernelNativeRuntime.obj</KernelNativeRuntimeObject>
+    <KernelStackProbeObject>$(MSBuildProjectDirectory)\obj\native\KernelStackProbe.obj</KernelStackProbeObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <NativeLibrary Include="$(KernelNativeRuntimeObject)">
+      <DefenderFreestandingRuntime>true</DefenderFreestandingRuntime>
+    </NativeLibrary>
+    <NativeLibrary Include="$(KernelStackProbeObject)">
+      <DefenderFreestandingRuntime>true</DefenderFreestandingRuntime>
+    </NativeLibrary>
+  </ItemGroup>
+
+  <!--
+    The stock .NET 7 Windows NativeAOT targets always append bootstrapper,
+    WorkstationGC, globalization/compression, Windows SDK, and UCRT inputs.
+    Defender.Kernel supplies its own system module, entry point, transition
+    exports, allocator, and CRT-free ABI shim, so those hosted-process inputs
+    are both invalid and conflicting. Remove only the target-injected native
+    libraries after SetupOSSpecificProps has materialized the link arguments.
+  -->
+  <Target Name="ConfigureFreestandingNativeLink"
+          AfterTargets="SetupOSSpecificProps"
+          BeforeTargets="LinkNative">
+    <ItemGroup>
+      <_DefenderHostedNativeLibrary
+          Include="@(NativeLibrary)"
+          Condition="'%(NativeLibrary.DefenderFreestandingRuntime)' != 'true'" />
+      <_DefenderHostedSdkLibrary Include="@(SdkNativeLibrary)" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <LinkerArg Remove="@(_DefenderHostedNativeLibrary->'&quot;%(Identity)&quot;')" />
+      <LinkerArg Remove="@(_DefenderHostedSdkLibrary->'&quot;%(Identity)&quot;')" />
+      <NativeLibrary Remove="@(_DefenderHostedNativeLibrary)" />
+      <SdkNativeLibrary Remove="@(_DefenderHostedSdkLibrary)" />
+      <NetCoreAppNativeLibrary Remove="@(NetCoreAppNativeLibrary)" />
+      <DirectPInvoke Remove="@(DirectPInvoke)" />
+      <DirectPInvokeList Remove="@(DirectPInvokeList)" />
+      <LinkerArg Remove="/NODEFAULTLIB:libucrt.lib" />
+      <LinkerArg Remove="/DEFAULTLIB:ucrt.lib" />
+      <LinkerArg Include="/NODEFAULTLIB" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <_DefenderUnexpectedFreestandingNativeLibrary
+          Include="@(NativeLibrary)"
+          Exclude="$(KernelNativeRuntimeObject);$(KernelStackProbeObject)" />
+    </ItemGroup>
+
+    <Error Condition="'@(_DefenderUnexpectedFreestandingNativeLibrary)' != ''"
+           Text="The freestanding kernel link contains unexpected NativeAOT runtime libraries." />
+    <Error Condition="'@(SdkNativeLibrary)' != ''"
+           Text="The freestanding kernel link contains unexpected Windows SDK import libraries." />
+    <Error Condition="'@(DirectPInvoke)' != '' or '@(DirectPInvokeList)' != ''"
+           Text="The freestanding kernel compilation contains unexpected hosted OS P/Invoke mappings." />
+    <Error Condition="'@(NativeLibrary)' == ''"
+           Text="The Defender.Kernel freestanding native runtime objects were removed from the link." />
+    <Error Condition="$([System.String]::Copy('@(LinkerArg)').Contains('Runtime.WorkstationGC'))"
+           Text="Hosted NativeAOT WorkstationGC remained in the freestanding kernel link." />
+    <Error Condition="$([System.String]::Copy('@(LinkerArg)').Contains('bootstrapper'))"
+           Text="Hosted NativeAOT bootstrapper remained in the freestanding kernel link." />
+  </Target>
+  <Target Name="RequireFreestandingNativeRuntimeObjects" BeforeTargets="LinkNative">
+    <Error Condition="!Exists('$(KernelNativeRuntimeObject)')"
+           Text="The Defender.Kernel CRT-free NativeAOT ABI shim is missing. Run build\Build-FirstBoot.ps1 instead of publishing Defender.Kernel directly." />
+    <Error Condition="!Exists('$(KernelStackProbeObject)')"
+           Text="The Defender.Kernel x64 NativeAOT stack-probe object is missing. Run build\Build-FirstBoot.ps1 instead of publishing Defender.Kernel directly." />
+  </Target>
+
+</Project>

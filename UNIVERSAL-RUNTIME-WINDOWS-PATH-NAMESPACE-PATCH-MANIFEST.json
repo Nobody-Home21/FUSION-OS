@@ -1,0 +1,143 @@
+{
+  "base_archive": "DefenderOS_v062_DEFENDER_BASIC_STUDIO_COMPLETE_PORTABLE_DIRECTORY_NAMESPACE_FIXED.zip",
+  "base_archive_sha256": "a67ed0f5058990a4fa9b9ca3570737440226877828594d967df433a5e459e8b8",
+  "failure_path": "SYSTEM/RUNTIME/LINUX/usr/libexec/darling/usr/share/man/man3/App::Cpan.3pm",
+  "files": [
+    {
+      "bytes": 18865,
+      "path": "BUILD-EVERYTHING.md",
+      "sha256": "059389a9a7f95ea000bb0b4145c1c85f027c287cd162b8d437eb856e4282b194"
+    },
+    {
+      "bytes": 6568,
+      "path": "BUILD_ALL_CHANGE_MANIFEST.md",
+      "sha256": "2d742504d67f5fc01df581d8ffc9c7b469ec4053b88555c3bfd8b366c5e29833"
+    },
+    {
+      "bytes": 8547,
+      "path": "DEFENDEROS-0.61-DEFINITIVE-RUNTIME-COMPOSITION.md",
+      "sha256": "5f7c37938ff2d2b08bc87c8edb4a66dbe19048a5da263152a9291b9b15eb7adf"
+    },
+    {
+      "bytes": 9225,
+      "path": "RUNTIME-COMPOSITION-CUMULATIVE-CHANGE-MANIFEST.md",
+      "sha256": "725c9ad08951088f79834e5b89f599602354e6fc60adbf636fb74cb948592513"
+    },
+    {
+      "bytes": 1993,
+      "path": "UNIVERSAL-RUNTIME-WINDOWS-DOCUMENTATION-MODE-HOTFIX.md",
+      "sha256": "a8c205fcc230a7f4d490b80b996bc6617eba8b5cf07246ccb3b8e10bb2392aaf"
+    },
+    {
+      "bytes": 1352,
+      "path": "UNIVERSAL-RUNTIME-WINDOWS-DOCUMENTATION-MODE-VALIDATION.txt",
+      "sha256": "809792d5fce2211a8e4ce8c5b780711306254b5ca46c83cd591fd4e316f58aea"
+    },
+    {
+      "bytes": 2964,
+      "path": "UNIVERSAL-RUNTIME-WINDOWS-PATH-NAMESPACE-HOTFIX.md",
+      "sha256": "733b833be27d7fc5bb5a8b0229bc0efbf6e2d18d02cea3a9aa5836eae4d3d787"
+    },
+    {
+      "bytes": 1868,
+      "path": "UNIVERSAL-RUNTIME-WINDOWS-PATH-NAMESPACE-VALIDATION.txt",
+      "sha256": "29a804d66d01a92d9a5d344dd3259d0d8c867a9ab52c7664da067b12e46e0c0b"
+    },
+    {
+      "bytes": 29116,
+      "path": "build/Build-Everything.ps1",
+      "sha256": "fb7dbd264ad3c586ae569264d39cf9f6cc9087240cbe4410a39a96ce34d9d552"
+    },
+    {
+      "bytes": 2536,
+      "path": "build/Preflight-UniversalRuntimeComposition.sh",
+      "sha256": "32099515e94cfb3f2537bdb1759a5318c8bcb1874629c821b7ec88242446c605"
+    },
+    {
+      "bytes": 96272,
+      "path": "build/RuntimeComposition.py",
+      "sha256": "7af5cb928636684e03d70a6a15319124bd45f926d000b619fa609086859bcaa6"
+    },
+    {
+      "bytes": 28148,
+      "path": "build/Stage-UniversalRuntimeRoot.py",
+      "sha256": "829e300ceff52de5c3898dc6e0c96dc12bdbfbd2e48baf28c97e8b3dc0835f42"
+    },
+    {
+      "bytes": 27983,
+      "path": "build/Test-CompatibilityExpansionSource.py",
+      "sha256": "2e47fb83fd76055a5b9283a8c67488fa1f89c5f8ffc88ab5274606b87d845c28"
+    },
+    {
+      "bytes": 16180,
+      "path": "build/Test-DefinitiveRuntimeCompositionSource.py",
+      "sha256": "9218fbedea872988f8dac34c936ce7dcd7f13a4bd053eb55aeda9cb83414d281"
+    },
+    {
+      "bytes": 12254,
+      "path": "build/Test-WindowsPortablePathNamespace.py",
+      "sha256": "a6f559ff1ffa94ec68e4c5528ff9979048e22b55b2a1232aa1d21b25079a4c87"
+    },
+    {
+      "bytes": 20950,
+      "path": "build/Transfer-UniversalRuntimeImage.py",
+      "sha256": "c72d5eabc776252f03955756daa5d8107fb0ecba72c36c6407140bdbe63105ff"
+    },
+    {
+      "bytes": 11987,
+      "path": "build/UniversalRuntimeIntegrity.ps1",
+      "sha256": "eede86a5c6a9788e04c83be065a5fde5aaa23cbee9a4ba269171dc4f7acf1e1c"
+    },
+    {
+      "bytes": 6507,
+      "path": "build/WindowsPathPolicy.py",
+      "sha256": "fde31e1f634e3685ea1316c504bae5be01f2cbf130f522e91b91a444918cd1b5"
+    },
+    {
+      "bytes": 7684,
+      "path": "ports/universal-runtime/vendor.lock.json",
+      "sha256": "2f584ce90eb652e1ea91ac333da9d659683335ff9a0043c1f306e30a5d72c003"
+    }
+  ],
+  "normalized_path": "SYSTEM/RUNTIME/LINUX/usr/libexec/darling/usr/share/man/man3/App~3A~3ACpan.3pm",
+  "schema": "defenderos-windows-path-namespace-patch-v2",
+  "security_controls": [
+    "normalization-before-staging",
+    "reversible-utf8-byte-escaping",
+    "reserved-dos-device-name-rejection",
+    "trailing-dot-space-rejection",
+    "escape-marker-collision-prevention",
+    "executable-and-operational-paths-fail-closed",
+    "independent-stage-transfer-and-windows-verification",
+    "documentation-path-and-signature-classification",
+    "normalized-documentation-execute-bits-removed",
+    "original-and-normalized-mode-provenance",
+    "full-darling-manpage-corpus-regression"
+  ],
+  "validation": {
+    "app_cpan_colon_path_normalized": true,
+    "binary_executable_signatures_in_documentation_rejected": true,
+    "compatibility_components": 14,
+    "darling_executable_bit_manpage_corpus_1617_normalized": true,
+    "definitive_source_checks": 32,
+    "duplicate_failure_diagnostics_eliminated": true,
+    "embedded_manifest_entries_verified": 170,
+    "escape_marker_collision_prevented": true,
+    "forbidden_character_corpus_normalized": true,
+    "full_windows_wsl2_qemu_build_executed_here": false,
+    "json_files_parsed": 30,
+    "kernel_source_contracts": 15,
+    "launcher_aliases": 26,
+    "normalized_documentation_execute_bits_removed": true,
+    "normalized_manifest_transfer_verification": true,
+    "process_roles": 27,
+    "python_modules_compiled": 31,
+    "reserved_device_name_normalized": true,
+    "reversible_win32_component_escaping": true,
+    "shell_scripts_parsed": 17,
+    "staged_windows_path_namespace_safe": true,
+    "trailing_dot_space_normalized": true,
+    "unsafe_executable_path_rejected": true,
+    "windows_path_descriptor_integrity": true
+  }
+}

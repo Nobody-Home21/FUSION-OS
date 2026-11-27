@@ -1,0 +1,163 @@
+Fusion OS portable case namespace v2 validation
+================================================
+
+PASS: Python compile
+PASS: shell syntax
+PASS: parsed 28 JSON files
+Android runtime symlink policy passed.
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/bunzip2 -> /usr/bin/bzip2 (darling-optional-bzip2-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/bzcat -> /usr/bin/bzip2 (darling-optional-bzip2-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/cupsdisable -> /usr/bin/cupsaccept (darling-optional-cups-admin-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/cupsenable -> /usr/bin/cupsaccept (darling-optional-cups-admin-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/cupsreject -> /usr/bin/cupsaccept (darling-optional-cups-admin-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/erb -> /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/bin/erb (darling-optional-ruby-framework-tool-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/gem -> /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/bin/gem (darling-optional-ruby-framework-tool-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/irb -> /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/bin/irb (darling-optional-ruby-framework-tool-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/rake -> /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/bin/rake (darling-optional-ruby-framework-tool-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/rdoc -> /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/bin/rdoc (darling-optional-ruby-framework-tool-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/ri -> /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/bin/ri (darling-optional-ruby-framework-tool-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/ruby -> /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/bin/ruby (darling-optional-ruby-framework-tool-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/testrb -> /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/bin/testrb (darling-optional-ruby-framework-tool-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/zcmp -> /usr/bin/zdiff (darling-optional-zdiff-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/bin/zmore -> /usr/bin/zless (darling-optional-zless-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/cron -> /var/at (darling-optional-at-spool-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/libcom_err.dylib -> /System/Library/Frameworks/Kerberos.framework/Kerberos (darling-optional-kerberos-framework-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/libdes425.dylib -> /System/Library/Frameworks/Kerberos.framework/Kerberos (darling-optional-kerberos-framework-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/libgssapi_krb5.dylib -> /System/Library/Frameworks/Kerberos.framework/Kerberos (darling-optional-kerberos-framework-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/libk5crypto.dylib -> /System/Library/Frameworks/Kerberos.framework/Kerberos (darling-optional-kerberos-framework-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/libkrb4.dylib -> /System/Library/Frameworks/Kerberos.framework/Kerberos (darling-optional-kerberos-framework-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/libkrb5.dylib -> /System/Library/Frameworks/Kerberos.framework/Kerberos (darling-optional-kerberos-framework-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/libkrb524.dylib -> /System/Library/Frameworks/Kerberos.framework/Kerberos (darling-optional-kerberos-framework-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/libkrb5support.dylib -> /System/Library/Frameworks/Kerberos.framework/Kerberos (darling-optional-kerberos-framework-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/sasl2/libcrammd5.2.so -> /usr/lib/libcrammd5.2.so (darling-optional-sasl-plugin-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/lib/sasl2/libgssapiv2.2.so -> /usr/lib/libgssapiv2.2.so (darling-optional-sasl-plugin-alias-provider-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/share/man/man1/less.1 -> /usr/share/man/man1/less/less.nro (darling-optional-manpage-source-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/share/man/man1/lessecho.1 -> /usr/share/man/man1/less/lessecho.nro (darling-optional-manpage-source-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/share/man/man1/more.1 -> less.1 (darling-optional-manpage-source-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/share/man/man1/post-grohtml.1 -> /usr/share/man/man1/grohtml.1 (darling-optional-manpage-source-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/share/man/man1/pre-grohtml.1 -> /usr/share/man/man1/grohtml.1 (darling-optional-manpage-source-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/share/man/man7/mdoc.7 -> /usr/share/man/man7/groff_mdoc.7 (darling-optional-manpage-source-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/share/man/man1/more.1 -> less.1 (darling-optional-manpage-source-absent)
+Pruned optional Darling runtime symlink: /usr/libexec/darling/usr/share/man/man1/more.1 -> less.1 (darling-optional-manpage-source-absent)
+Darling runtime symlink policy passed.
+{
+  "checks": {
+    "failure_diagnostics_preserved": true,
+    "host_loader_environment_removed": true,
+    "host_root_refused": true,
+    "minimal_device_projection": true,
+    "namespace_cleanup": true,
+    "private_namespace_command": true,
+    "private_proc_mount": true,
+    "runner_launch_error_preserved": true,
+    "wine_companion_executable_required": true,
+    "wine_companion_required": true,
+    "wine_environment_deterministic": true,
+    "wine_runtime_tree_required": true,
+    "wine_version_probe_passes": true
+  },
+  "schema": "defenderos-runtime-smoke-regression-v1"
+}
+stale-destination-length-repaired
+source-manifest-drift-detected
+windows-casefold-collision-rejected
+failed-transfer-preserves-committed-destination
+transactional-export-report-written
+universal runtime transfer policy passed
+{
+  "checks": {
+    "all_alternate_payloads_preserved": true,
+    "descriptor_integrity": true,
+    "deterministic_visible_spelling": true,
+    "exact_seven_collision_corpus": true,
+    "staged_namespace_casefold_unique": true,
+    "unsafe_configuration_collision_rejected": true
+  },
+  "schema": "defenderos-portable-case-vault-regression-v1",
+  "variant_count": 7
+}
+{
+  "android_apex_ebpf_path_gate": true,
+  "android_ebpf_data_classification": true,
+  "android_ebpf_elf64_gate": true,
+  "android_ebpf_filename_independent_gate": true,
+  "android_ebpf_path_gate": true,
+  "android_ebpf_relocatable_gate": true,
+  "android_ebpf_resolved_path_gate": true,
+  "collision_rejection": true,
+  "darwin_aggregate_elf_architecture_preflight": true,
+  "darwin_aggregate_symlink_preflight": true,
+  "darwin_binding_base_allowlist": true,
+  "darwin_binding_literal_target_gate": true,
+  "darwin_binding_path_allowlist": true,
+  "darwin_complete_upstream_binding_set": true,
+  "darwin_emulated_drive_binding_deferred": true,
+  "darwin_framework_terminal_canonicalization": true,
+  "darwin_i386_linux_multilib_dependency": true,
+  "darwin_i386_mldr32_classification": true,
+  "darwin_i386_path_gate": true,
+  "darwin_internal_symlink_materialization": true,
+  "darwin_multi_hop_optional_alias_resolution": true,
+  "darwin_optional_alias_set_omitted": true,
+  "darwin_partially_normalized_cache_repair": true,
+  "darwin_prefix_absolute_resolution": true,
+  "darwin_symlink_free_staging": true,
+  "darwin_system_root_binding_deferred": true,
+  "darwin_virtual_root_mapping": true,
+  "deduplications": 8,
+  "edges": 8,
+  "files": 10,
+  "foreign_shared_abi_rejection": true,
+  "non_darwin_root_link_rejection": true,
+  "plugins": 3,
+  "portable_android_media_case_canonicalization": true,
+  "portable_android_media_case_corpus": 7,
+  "portable_android_media_case_variant_vault": true,
+  "portable_case_collision_fail_closed": true,
+  "schema": "defenderos-runtime-composition-test-v1",
+  "shared_linux_libc_resolution": true,
+  "transactional_commit": true,
+  "unsupported_android_cpu_rejection": true
+}
+Fusion OS 0.61 source validation passed.
+Components: 14
+Launcher aliases: 26
+Process roles: 27
+{
+  "checks": {
+    "android_ebpf_asset_policy": true,
+    "certification_gate_available": true,
+    "darwin_i386_host_elf_policy": true,
+    "darwin_optional_alias_policy": true,
+    "darwin_root_namespace_symlink_policy": true,
+    "darwin_runtime_binding_symlink_policy": true,
+    "darwin_terminal_canonicalization_policy": true,
+    "deduplication_provenance": true,
+    "isolated_runtime_smoke_namespace_policy": true,
+    "isolated_stage_closure_removed": true,
+    "lazy_dependency_fallback_index": true,
+    "loader_lists_dependencies": true,
+    "loader_verification_active": true,
+    "multi_root_planner_active": true,
+    "plugin_elf_scan_active": true,
+    "policy_multi_root_gate": true,
+    "policy_non_host_elf_gate": true,
+    "policy_plugin_gate": true,
+    "policy_schema_6": true,
+    "portable_case_variant_vault_policy": true,
+    "portable_runtime_case_namespace_policy": true,
+    "provider_packaging_explicit": true,
+    "reproducibility_gate_available": true,
+    "reproducible_root_provenance": true,
+    "root_ownership_gate": true,
+    "soname_provider_inventory": true,
+    "transactional_runtime_export_integrity_policy": true,
+    "transactional_staging_active": true,
+    "universal_stage_runs_before_provider_builds": true
+  },
+  "schema": "defenderos-definitive-composition-source-v1"
+}
+kernel compatibility source contracts passed: 15
+Fusion Basic source contracts passed.
+PASS: no source symbolic links
+NOTE: full Windows-hosted WSL2/QEMU build not executable in this container.

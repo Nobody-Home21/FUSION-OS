@@ -1,0 +1,30 @@
+Fusion OS Darling package-coherence and multi-hop alias validation
+Date: 2026-07-30
+
+PASS: 25 build and tools Python modules compile
+PASS: all 16 build shell scripts parse with bash -n
+PASS: all 23 project JSON files parse
+PASS: Android runtime symlink policy regression
+PASS: exact 32-link Darling optional-alias policy
+PASS: production more.1 -> less.1 -> less/less.nro chain
+PASS: exact first-hop and canonical terminal-target enforcement
+PASS: two-phase immutable-graph audit
+PASS: failed Darling audits leave the source tree unchanged
+PASS: complete mutation set is verified before pruning starts
+PASS: prefix-absolute Darling resolution does not use host Path.resolve semantics
+PASS: provider-present and provider-object-kind regressions
+PASS: loop, prefix-escape, root-link, altered-target, and aggregate-defect rejection
+PASS: normalize-existing CLI and durable normalization provenance
+PASS: runtime-composition preflight and staging regression
+PASS: all 32 optional aliases omitted with provenance when providers are absent
+PASS: final staged image remains symlink-free
+PASS: Android eBPF .o, .bpf, APEX, ELF64, ET_REL, path, and architecture gates
+PASS: Fusion OS 0.61 source validation
+PASS: 14 component contracts
+PASS: 26 launcher aliases
+PASS: 27 process roles
+PASS: definitive runtime-composition source checks
+PASS: 15 kernel compatibility source contracts
+
+RESULT: all available source, normalization, policy, composition, staging, and parser validations passed.
+LIMITATION: a full Windows-hosted WSL2/QEMU production build cannot run in this Linux sandbox because the dedicated Fusion OS WSL distribution and production runtime archives are not available.

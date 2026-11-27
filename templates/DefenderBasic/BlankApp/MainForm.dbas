@@ -1,0 +1,5 @@
+Option Explicit On
+Option Safe On
+
+Sub MainForm_Load()
+End Sub

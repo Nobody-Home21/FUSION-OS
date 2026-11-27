@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "milestone": "v0.46-installer-filesystem-platform-foundation",
+  "project": "Limine",
+  "repository": "https://github.com/Limine-Bootloader/Limine.git",
+  "ref": "v12.5.0",
+  "license": "BSD-2-Clause",
+  "usage": "External hybrid BIOS/UEFI boot compatibility layer; source is staged separately and is not linked into Defender.Kernel.",
+  "activationGates": [
+    "signed release or verified source commit",
+    "reproducible host build",
+    "BIOS and UEFI boot matrix",
+    "measured kernel hash handoff",
+    "rollback and recovery readiness"
+  ]
+}

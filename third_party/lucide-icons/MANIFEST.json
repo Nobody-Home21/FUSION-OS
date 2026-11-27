@@ -1,0 +1,199 @@
+{
+  "library": "Lucide",
+  "version": "1.25.0",
+  "source": "https://github.com/lucide-icons/lucide",
+  "license": "ISC; selected Feather-derived icons additionally MIT",
+  "rendering": "24x24 SVG -> 4x oversampled alpha -> Lanczos -> 2-bit packed masks",
+  "icons": [
+    {
+      "name": "terminal",
+      "enum": "Terminal",
+      "sha256": "4dcda503eab52e25eb89ef10882036d8993e395d47da54bc5c450dcf4367b035"
+    },
+    {
+      "name": "monitor",
+      "enum": "Monitor",
+      "sha256": "096eb8cce5bf88f415b1430f127651086c8a49a37f1fa2abd25a8019b8c04b83"
+    },
+    {
+      "name": "info",
+      "enum": "Info",
+      "sha256": "3d0447616b12fa824d24287e246368f57c157ec877ab2eb44bfe3d229a817be8"
+    },
+    {
+      "name": "settings",
+      "enum": "Settings",
+      "sha256": "57f38b4930c2d05068dd9b8089ce9e836c11c6f2ac1806c63d6ced41689cc0bb"
+    },
+    {
+      "name": "folder",
+      "enum": "Folder",
+      "sha256": "eac6c63496c68a0d1a5898d03220fdb063058fa050245eaca759dcd5fa07e55a"
+    },
+    {
+      "name": "user-round",
+      "enum": "UserRound",
+      "sha256": "7eebb7df8bd91487cec822145f6610faf4f67528d6d34ee20793c9f00879b67b"
+    },
+    {
+      "name": "hard-drive",
+      "enum": "HardDrive",
+      "sha256": "b8f0718415361ea10d53a668a3388351d63af5615405ed20d8bd94e8dd4ea08a"
+    },
+    {
+      "name": "image",
+      "enum": "Image",
+      "sha256": "d46e175572838c1eceac8811c8597fef6d93042943d155f26774ee48c87c70b6"
+    },
+    {
+      "name": "music",
+      "enum": "Music",
+      "sha256": "25d72005128b6fd930d133c4d75e625b0c7b2b0bd01ace787ca90f7ff4ada604"
+    },
+    {
+      "name": "package",
+      "enum": "Package",
+      "sha256": "0962bf42b9663b76e13d32806e5207118ec76fac1901ba6dfc88c800a379f983"
+    },
+    {
+      "name": "type",
+      "enum": "Type",
+      "sha256": "f113ca319ea9c06e131e84295202234c08ee83cddd4280e5ae6903e521fd792b"
+    },
+    {
+      "name": "file-text",
+      "enum": "FileText",
+      "sha256": "00af78681a1ca4b9e2193a7b00a49bf30cde5b12074507ccbb8efef97ee108c4"
+    },
+    {
+      "name": "palette",
+      "enum": "Palette",
+      "sha256": "1e9130882e22730fc5368fedea91e7cb33df11ac8306db1073bd3c1bea243fab"
+    },
+    {
+      "name": "clock-3",
+      "enum": "Clock3",
+      "sha256": "210268a33271db235cd3e8c3b133c43d93eda6ef02dde103c0d5608e53adecc1"
+    },
+    {
+      "name": "mouse-pointer-2",
+      "enum": "MousePointer2",
+      "sha256": "8376120c9590482bee5220a7e8ff403a957b81ee2f4c38ce28394de254a453dc"
+    },
+    {
+      "name": "keyboard",
+      "enum": "Keyboard",
+      "sha256": "b29c0f5a37419a0490fe5d30f11f1ce200b78aa9e92118093652a0a6414cb515"
+    },
+    {
+      "name": "accessibility",
+      "enum": "Accessibility",
+      "sha256": "6954ebf5436663a85c78e2f2bec7ab25818f2c89625435ae6fdaf22cde542185"
+    },
+    {
+      "name": "volume-2",
+      "enum": "Volume2",
+      "sha256": "8109050946492594ca47d7078996a7f929a82b4fcba0a7a9fd010be8256f0f21"
+    },
+    {
+      "name": "network",
+      "enum": "Network",
+      "sha256": "56009f1b402316c976a390f71b5f7336620cfac5f940a65c017d249d0a6c95b2"
+    },
+    {
+      "name": "shield-check",
+      "enum": "ShieldCheck",
+      "sha256": "5dcb68d66d97b410b554eb6607f619311e50d92b2396109cbe44a74d7acd130c"
+    },
+    {
+      "name": "app-window",
+      "enum": "AppWindow",
+      "sha256": "dd5c198b0cd8bf8d2321bbb5f51b2ef9432937aab58269307f0eca96bed3c11f"
+    },
+    {
+      "name": "globe-2",
+      "enum": "Globe2",
+      "sha256": "b792ccee6713fb22d0474aaaf722d4cebd46f2784c2b0f395c5232a4df256de2"
+    },
+    {
+      "name": "search",
+      "enum": "Search",
+      "sha256": "9c24b8aca7afe0824d649726c4d3c8d1ed4c1255d693fcdbe2fb32a840a41d50"
+    },
+    {
+      "name": "bell",
+      "enum": "Bell",
+      "sha256": "63fd6b2fc931d59f17f646d313621674ac26427f98f27d1d1c279212f5fced7b"
+    },
+    {
+      "name": "wifi",
+      "enum": "Wifi",
+      "sha256": "465e62819b431ba18ed2abd3c076fb88b42cfabd6816c1dba9426460df7be0e9"
+    },
+    {
+      "name": "lock-keyhole",
+      "enum": "LockKeyhole",
+      "sha256": "e77d8efcd2402d6720573764f2e0b9e20536499d25e698e2d7b2ba95246ddf6f"
+    },
+    {
+      "name": "power",
+      "enum": "Power",
+      "sha256": "0567024c89298897a0212dc347de51dc50ced7471a6bae700887f607e527fd41"
+    },
+    {
+      "name": "house",
+      "enum": "House",
+      "sha256": "963b216faac6ab56a7e90785a8d12a49b464055a17fe42788c54980b52e1ba75"
+    },
+    {
+      "name": "trash-2",
+      "enum": "Trash2",
+      "sha256": "06ef9e295c1d7de042de3f1dadc7c60857bae111fd872cdadb2fd53d2bb1f303"
+    },
+    {
+      "name": "file-symlink",
+      "enum": "FileSymlink",
+      "sha256": "d7e8c7b0f8f3a9815fdcf3fdff327d1c371d5ed462efc93b5672c844dfcfef15"
+    },
+    {
+      "name": "folder-down",
+      "enum": "FolderDown",
+      "sha256": "8b9c7cfd144adb92aa52710d15a3140da093ccbcb6914f9ea71562c512dd0ca4"
+    },
+    {
+      "name": "folder-image",
+      "enum": "FolderImage",
+      "sha256": "9ae91950d3991d546c05f5c1fe93ce334a5bbd767a40451ea38955f175b54cb8"
+    },
+    {
+      "name": "folder-music",
+      "enum": "FolderMusic",
+      "sha256": "431bb30cd55d2cf9a57d94d65be9dfb9e8f08c1838671e15be6a59de530cbe81"
+    },
+    {
+      "name": "gamepad-2",
+      "enum": "Gamepad2",
+      "sha256": "d1bac8a946eef0a10691c96d65971cb4bfa6e12aa02f92942f6a66d739a97a92"
+    },
+    {
+      "name": "folder-cog",
+      "enum": "FolderCog",
+      "sha256": "018f31a2693e535e180bb25513aa2962d5b0e3ede1d1d229f23ef21453f6064a"
+    },
+    {
+      "name": "cpu",
+      "enum": "Cpu",
+      "sha256": "575274f0c990a4a80dffce5583c85dd0942a2c8d59ed591a03b09375f5f2c30a"
+    },
+    {
+      "name": "circuit-board",
+      "enum": "CircuitBoard",
+      "sha256": "847c04cf85117ac724b2a0ce64b3076b23d03675566faa3f0bfe80a27c0ef3aa"
+    },
+    {
+      "name": "calendar-days",
+      "enum": "CalendarDays",
+      "sha256": "8243202e5203fc619c6abc20fcf659aeac067abc228350cc0e4fc03355b93115"
+    }
+  ]
+}

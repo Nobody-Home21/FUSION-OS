@@ -1,0 +1,42 @@
+Fusion OS universal runtime Windows path namespace validation
+
+Exact production regression:
+  /usr/libexec/darling/usr/share/man/man3/App::Cpan.3pm
+  -> /usr/libexec/darling/usr/share/man/man3/App~3A~3ACpan.3pm
+
+Validated controls:
+  PASS app_cpan_colon_path_normalized
+  PASS reversible_win32_component_escaping
+  PASS reserved_device_name_normalized
+  PASS trailing_dot_space_normalized
+  PASS forbidden_character_corpus_normalized
+  PASS escape_marker_collision_prevented
+  PASS staged_windows_path_namespace_safe
+  PASS windows_path_descriptor_integrity
+  PASS normalized_manifest_transfer_verification
+  PASS unsafe_executable_path_rejected
+
+Regression suites executed:
+  build/Test-WindowsPortablePathNamespace.py
+  build/Test-PortableDirectoryNamespace.py
+  build/Test-PortableCaseVariantVault.py
+  build/Test-RuntimeComposition.py
+  build/Test-UniversalRuntimeTransfer.py
+  build/Test-RuntimeSmokeTests.py
+  build/Test-CompatibilityExpansionSource.py
+  build/Test-DefinitiveRuntimeCompositionSource.py
+  build/Test-KernelCompatibilityContracts.py
+  build/Validate-DefenderBasic.py
+
+The complete Windows-hosted WSL2/QEMU build cannot be executed in the Linux
+validation container. The exact source-path class, staged manifest, and
+transactional-export verifier were executed with the corrected policy.
+
+Cumulative production corpus validation
+---------------------------------------
+PASS - parsed 1,617 unique invalid Darling manpage paths from build-everything-20260731-021937.log
+PASS - reproduced upstream executable permission bits with mode 0755
+PASS - normalized all 1,617 names without data loss
+PASS - removed execute bits from all normalized documentation
+PASS - preserved executable-signature rejection for shebang, PE, Mach-O, and ELF content
+PASS - eliminated duplicate unchanged-path diagnostics (3,234 -> 1,617 root causes if policy must reject)

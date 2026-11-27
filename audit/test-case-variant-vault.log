@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "all_alternate_payloads_preserved": true,
+    "descriptor_integrity": true,
+    "deterministic_visible_spelling": true,
+    "exact_seven_collision_corpus": true,
+    "staged_namespace_casefold_unique": true,
+    "unsafe_configuration_collision_rejected": true
+  },
+  "schema": "defenderos-portable-case-vault-regression-v1",
+  "variant_count": 7
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "fusionos-compiler-hotfix-manifest-v1",
+  "base_archive": "FusionOS_v062_Phase9_NativeAOT_TLS_Corrected_Source.zip",
+  "changes": [
+    {
+      "path": "src/Defender.Kernel/BlockCowSnapshot.cs",
+      "sha256": "c59454217a5c2f4380b9a99c978e7b6a4685df348a9d1374d4cc0f14078db9a3",
+      "size_bytes": 12054,
+      "original_sha256": "396c23a7509c9311a307687cc5f32a8275660dd9c439e478189412c69548e5cc"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderWin32DynamicLibraryRuntime.cs",
+      "sha256": "3f9dfbf6e09debba705aca4535abea378492e36e88055c3a2e6a5f559afeed83",
+      "size_bytes": 27630,
+      "original_sha256": "bd04d27bda036e83d50d553c13e53a916026afe805d5383ee92da26c0332c5ab"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderWin32FileApiRuntime.cs",
+      "sha256": "f28dacfede7e79c1f9c1f9be8347063b5fcb42da32b1890d1c01c7e996e326c3",
+      "size_bytes": 20982,
+      "original_sha256": "0e02bebd3c9a8c91f499b3b2b554139c85443dce66f9f7dcacb4455c8372b872"
+    },
+    {
+      "path": "src/Defender.Kernel/FileOperationsService.cs",
+      "sha256": "194b34e9a2dc1d6e30aad8447e994c58e88c04a08ebb3494a62274595ff2cae9",
+      "size_bytes": 32832,
+      "original_sha256": "83f178cbcb43191c610905f946b9837a87c499e6b2437099c0d334007b5ece4d"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderKernel.cs",
+      "sha256": "be7082502c88e71613a0ae46c4118597e36a9e78f6e1886d02bd254b46731b56",
+      "size_bytes": 1117259,
+      "original_sha256": "5934b07bd7aa24d06af18534b08457f850853c33987d25cfe4f2f01894f80b8b"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderWin32Runtime.cs",
+      "sha256": "01eb5b9eb3859ac82e187d55f9d1630bba683369ec73f2317904174f1fe72d3e",
+      "size_bytes": 155731,
+      "original_sha256": "3ad08887e3b28a4b8865a8d98ed845d0ee5d93d83224cbeed1c22d75874f67c5"
+    },
+    {
+      "path": "src/Defender.Kernel/FileJobJournal.cs",
+      "sha256": "c2b9952cabf38a1735d8000ed5f66430afa4ac9e695eebaed5ee2e576536bf69",
+      "size_bytes": 7901,
+      "original_sha256": "bb99ffcfb9ee057eae51adb1c3d8da21d16e45b590e4410570b000bf2dc993f8"
+    },
+    {
+      "path": "build/Test-FusionNativeAot12ErrorFix.py",
+      "sha256": "39c9a623418d8412d337c8e6331e8ba89e358ea214c313caac75700b85184a4c",
+      "size_bytes": 5447,
+      "original_sha256": null
+    },
+    {
+      "path": "FUSION-OS-NATIVEAOT-COMPILE-HOTFIX-20261118.md",
+      "sha256": "dc28154631da0101e88fc7882c83b80dcc662d21ac81a9856483ac58aadfb322",
+      "size_bytes": 4239,
+      "original_sha256": null
+    }
+  ],
+  "source_only": true,
+  "includes_build_cache": false
+}

@@ -1,0 +1,122 @@
+{
+  "project": "FUSION OS v0.62",
+  "milestone": "Phase 10 compressed-runtime authoring and ISO integration",
+  "baseline": "Latest Phase 9 source including UEFI handoff and zero-copy ISO repair",
+  "patch_type": "non-destructive overlay; preserve artifacts and existing build cache",
+  "files": [
+    {
+      "path": "BUILD-ISO-COMPACT.cmd",
+      "size": 278,
+      "sha256": "fede04ca6db012a90036110bb69137663c295b30a968e75613a543ffaf440a9e",
+      "action": "added"
+    },
+    {
+      "path": "FUSION-OS-PHASE10-COMPACT-ISO.md",
+      "size": 8111,
+      "sha256": "183568dd4ae29d9f95aa106fd34c50a3e2490c2da96f0e66d88207da49417908",
+      "action": "added"
+    },
+    {
+      "path": "INCREMENTAL-ISO-BUILD.md",
+      "size": 8835,
+      "sha256": "b322a744da02b458d249a449220bbfedf54c0d0bcbb6f6cf9d29c000c392b3da",
+      "action": "modified"
+    },
+    {
+      "path": "build/Build-Ext4InstallerProvider.sh",
+      "size": 2447,
+      "sha256": "4a3f40a0615d77273129ed85b99a4e90365252cac0fe6f1fb477482d4fdc6d8b",
+      "action": "modified"
+    },
+    {
+      "path": "build/Build-IsoFast.ps1",
+      "size": 15696,
+      "sha256": "cd59df392f37c3b50de066d18a613cf085f79861be3eafd882af70ccfd7cb312",
+      "action": "modified"
+    },
+    {
+      "path": "build/Compose-FusionIsoManifest.py",
+      "size": 5993,
+      "sha256": "51b73ac437aeaa4f159d91af59c498a1dc77a7310d790072a9ef40000c2cc7f2",
+      "action": "modified"
+    },
+    {
+      "path": "build/FusionCompactPayload.py",
+      "size": 14648,
+      "sha256": "d30ea5e0e016ed5b2e14473f690422963d4f4dc93f7934f75263980e29b2f6d1",
+      "action": "added"
+    },
+    {
+      "path": "build/Invoke-OneClickIso.ps1",
+      "size": 1247,
+      "sha256": "34c09027201ef76957a9c74a029da7245a4fecfabc0fad82bf5f47f545177be0",
+      "action": "modified"
+    },
+    {
+      "path": "build/New-DefenderBootableIso.sh",
+      "size": 26752,
+      "sha256": "ba49ae3061405eb3428fa5bab81b389c364c0a21668d21a25930a7f0a8561d7d",
+      "action": "modified"
+    },
+    {
+      "path": "build/Test-FusionCompactPayload.py",
+      "size": 14088,
+      "sha256": "7f134153ae75c290f3683b672720df3f9e17d18849f5988bc1ba8885543bdf3c",
+      "action": "added"
+    },
+    {
+      "path": "build/Test-FusionRuntimeProviderABI.c",
+      "size": 2483,
+      "sha256": "9fdf56557959510d1a071a02b7be2cbca30254e7125f3dd1c0342726bc7bd265",
+      "action": "added"
+    },
+    {
+      "path": "build/Verify-FusionCompact.sh",
+      "size": 858,
+      "sha256": "5ac07919ee45ab86cbf5ce1499ae6084372d695e31c1b85e3e5631fafe33883d",
+      "action": "added"
+    },
+    {
+      "path": "build/Verify-FusionIsoCompact.py",
+      "size": 9515,
+      "sha256": "6a74d94897fc9b4818e37e75e9906e89c14991fc4c6cb5650075bfb1d58c323f",
+      "action": "added"
+    },
+    {
+      "path": "ports/ext4-installer/include/defender_installer_provider.h",
+      "size": 3221,
+      "sha256": "6342f78d5c955b155c61e7ab2a837c94cc7f93fea205e6d844fee8587409949e",
+      "action": "modified"
+    },
+    {
+      "path": "ports/ext4-installer/src/fusion_runtime_payload_adapter.c",
+      "size": 1712,
+      "sha256": "8518360d88197e4469ab39ce67793427b0dbbc89becc564d277bbb3f90a7394a",
+      "action": "added"
+    },
+    {
+      "path": "src/Defender.Kernel/CertifiedExt4InstallerRuntime.cs",
+      "size": 39100,
+      "sha256": "0e1eaff816aafc4c1dc167677ce1279e2a9dfc1ccec085f8f622fc06ec7dfe8e",
+      "action": "modified"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderInstallerRuntime.cs",
+      "size": 24234,
+      "sha256": "76027288e87f605b7328c2eb1a284987f0d72e2fb1be3eb2ce617b9443c00397",
+      "action": "modified"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderKernel.cs",
+      "size": 1120344,
+      "sha256": "7f3b5b8d6a7be300485a18d12ec44cbee09952722456d44550a5679f08bb83e6",
+      "action": "modified"
+    }
+  ],
+  "limitations": [
+    "Native guest SquashFS/Zstd extractor not implemented or attested",
+    "Certified ext4/FAT disk writer not implemented or registered",
+    "Windows/WSL real large-runtime compact ISO build and guest boot not verified",
+    "Compact ISO is opt-in; default full installer unchanged"
+  ]
+}

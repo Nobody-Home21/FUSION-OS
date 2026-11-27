@@ -1,0 +1,837 @@
+{
+  "schema": "fusionos-phase8-overlay-v1",
+  "product": "FUSION OS",
+  "slogan": "OPERATING SYSTEMS",
+  "base": "DefenderOS Phase 7 (compatible source overlay; no cache deletion)",
+  "entrypoint": "BUILD-ISO-ONECLICK.cmd",
+  "source_files_changed": 164,
+  "legacy_files_superseded_but_not_deleted_by_overlay": [
+    "assets/boot/DefenderSplash.png",
+    "assets/boot/DefenderSplash.dfs",
+    "assets/boot/DefenderSplash.dfs.sha256",
+    "DEFENDEROS-BOOT-SPLASH-IMPLEMENTATION.md",
+    "DEFENDEROS-BOOT-SPLASH-MANIFEST.json"
+  ],
+  "files": [
+    {
+      "path": "ANDROID-EBPF-ELF-HOTFIX.md",
+      "bytes": 2502,
+      "sha256": "0e720590660bf611aa885d34bdd8d00c54c173afdb8965a759265a0ed3d44418"
+    },
+    {
+      "path": "ANDROID-OPTIONAL-PARTITION-SYMLINK-HOTFIX.md",
+      "bytes": 941,
+      "sha256": "28b148cf2f81b4521b4329199f1d24bf462819e938061c5403f3db319de206e2"
+    },
+    {
+      "path": "ANDROID-RUNTIME-SYMLINK-HOTFIX.md",
+      "bytes": 892,
+      "sha256": "bcede4d81ad59f8061ecad15ae82f471f315ef0751f8f7ba3fb96798e546f47a"
+    },
+    {
+      "path": "BUILD-EVERYTHING.md",
+      "bytes": 19878,
+      "sha256": "b4b59f5d9433312cb1bf046c7a7e481dcaf284c293b606469c180988ef5e5fc8"
+    },
+    {
+      "path": "BUILD-ISO-ONECLICK.cmd",
+      "bytes": 328,
+      "sha256": "0105dcf21458c87fbc88bd65679920287294f46382cebf10cbf989b23cca28d3"
+    },
+    {
+      "path": "BUILD_ALL_CHANGE_MANIFEST.md",
+      "bytes": 8997,
+      "sha256": "bf78751ed76512f6f5843f7330feef96d0204dc8a53096564b61df79f00d9bdd"
+    },
+    {
+      "path": "DARLING-I386-ELF-HOTFIX.md",
+      "bytes": 1343,
+      "sha256": "48ae39a38af126c7c6f944ebff49384f20d19c79c6631bd025adebeb5db53a26"
+    },
+    {
+      "path": "DARLING-I386-ELF-VALIDATION.txt",
+      "bytes": 1940,
+      "sha256": "d078713a42939348ba4280c67f3da1757d826b7c643097be7e0eb6805f669d57"
+    },
+    {
+      "path": "DARLING-RUNTIME-SYMLINK-POLICY-HOTFIX.md",
+      "bytes": 3162,
+      "sha256": "5b120558270a26e6161017b37e508024de787ef40076a0d0a993d475d806f46c"
+    },
+    {
+      "path": "DARLING-RUNTIME-SYMLINK-POLICY-VALIDATION.txt",
+      "bytes": 1675,
+      "sha256": "4dcca197113a577692b2520c4ec923ce1dd0c35b0c85f67b1b11bb41501a5bd4"
+    },
+    {
+      "path": "DARLING-SERVER-LAYOUT-HOTFIX.md",
+      "bytes": 1510,
+      "sha256": "b60c7e757c0e7dc891c09ef86cb56e1c8b83247cacde292eab389e86fb4aeb90"
+    },
+    {
+      "path": "DARLING-TERMINAL-CANONICALIZATION-VALIDATION.txt",
+      "bytes": 8949,
+      "sha256": "85fa2183107f762adb0847c3c7f48fdaffc6a27d10bbd7017e4b2a9c8437d344"
+    },
+    {
+      "path": "DEFENDER-BASIC-STUDIO.md",
+      "bytes": 6180,
+      "sha256": "d4c9d9b2bff877d072fbd3db0a4f970621e71e0547e089cd2e79fcdb9b825ed6"
+    },
+    {
+      "path": "DEFENDEROS-0.61-COMPATIBILITY-EXPANSION.md",
+      "bytes": 6353,
+      "sha256": "34ee1a2a57b29ab65faa73110130bb34951fadd56222b0b643930784fc182cb1"
+    },
+    {
+      "path": "DEFENDEROS-0.61-DEFINITIVE-RUNTIME-COMPOSITION.md",
+      "bytes": 8545,
+      "sha256": "f207e966bb549b5ed8a508969b25a87cae55d47d3089608fd56b5c93728b3688"
+    },
+    {
+      "path": "DEFENDEROS-0.62-DEFENDER-BASIC-STUDIO.md",
+      "bytes": 1575,
+      "sha256": "46674048f5cdcabfd162e58dea58856f5374d3a7c80850002bed2788f2d097d0"
+    },
+    {
+      "path": "DEFENDEROS_V062_DEEP_AUDIT_AND_MODERNIZATION.md",
+      "bytes": 25307,
+      "sha256": "4ad548049eba3d9dd4d2a25b07fdf6e1149622269b6386fd4c8022c079f4ca82"
+    },
+    {
+      "path": "DEFENDEROS_V062_PHASE2_IMPLEMENTATION.md",
+      "bytes": 11377,
+      "sha256": "e104d9a9a30cef02d405b9cf6aca717ea448de6f3f8db557a7d1f4a49d84ecd8"
+    },
+    {
+      "path": "DEFENDEROS_V062_PHASE3_IMPLEMENTATION.md",
+      "bytes": 9196,
+      "sha256": "375d26dd197186993c29e50445b978b6a83a9810b4137200b21df0716399ee48"
+    },
+    {
+      "path": "DEFENDEROS_V062_PHASE4_IMPLEMENTATION.md",
+      "bytes": 9261,
+      "sha256": "ba5f6046cd6de2743cec91685bb60c7f4047264c77213c3404d3b8af301b0ff4"
+    },
+    {
+      "path": "DEFENDEROS_V062_PHASE5_IMPLEMENTATION.md",
+      "bytes": 10110,
+      "sha256": "facea1ed12250eddaa533df5732b02a9f3b4d7ec50a880aa54d04414bf8b1ad2"
+    },
+    {
+      "path": "DEFENDEROS_V062_PHASE6_IMPLEMENTATION.md",
+      "bytes": 6151,
+      "sha256": "06fae24df9f137329ff38c4b04224770c10a3284eaca747f641f83c77e1ea087"
+    },
+    {
+      "path": "DEFENDEROS_V062_VIRTUALBOX_VMWARE_SUPPORT.md",
+      "bytes": 6639,
+      "sha256": "9f8c710f7f47afb7128887123417a515df3cc203159e872b0586bb9018f807ae"
+    },
+    {
+      "path": "FUSION-OS-BOOT-SPLASH-IMPLEMENTATION.md",
+      "bytes": 1478,
+      "sha256": "d37d1b90b6dab0acd377255a72b23097a7c7031ea0384fe94160e4b11f03c919"
+    },
+    {
+      "path": "FUSION-OS-BOOT-SPLASH-MANIFEST.json",
+      "bytes": 1577,
+      "sha256": "a6a62303bd1ac710709fe395e102ac8aa171758b029fc9d5f1a28217f8e15b09"
+    },
+    {
+      "path": "FUSION-OS-PHASE8-IMPLEMENTATION.md",
+      "bytes": 6227,
+      "sha256": "9af0fa182b1a8ed0de6bf3b6a3ce7fd2617edde14fe6ccbddff90f12346d8a0e"
+    },
+    {
+      "path": "FusionOS.sln",
+      "bytes": 4714,
+      "sha256": "1ac64e1ca17ed6d9f5ef83c06f9eaa92ba32bbdbff3a68d638918690c2992b66"
+    },
+    {
+      "path": "INCREMENTAL-ISO-BUILD.md",
+      "bytes": 7674,
+      "sha256": "c3938bccdb2a14512528e6cc22549efa44290993fdceee7dfd54d7315ebacbb2"
+    },
+    {
+      "path": "NO-DOCKER-BUILD.md",
+      "bytes": 1349,
+      "sha256": "f96b73d61d51f0efa2952e69712386b742aa94d77b84162a6260918acd9266a1"
+    },
+    {
+      "path": "OPTIONAL-AV-FIRMWARE-IMPLEMENTATION.md",
+      "bytes": 7925,
+      "sha256": "cf687ce907dc7ec39db67b27f6c80d23421ce9f02efca37810047c4c4354150d"
+    },
+    {
+      "path": "PHASE7_WINDOWS_NATIVE_INSTALLER_JADE.md",
+      "bytes": 9511,
+      "sha256": "716fff11c2ea8448b542c493f982a9eb63624aad2e34901207793006beb5d294"
+    },
+    {
+      "path": "RUNTIME-COMPOSITION-CUMULATIVE-CHANGE-MANIFEST.md",
+      "bytes": 9779,
+      "sha256": "d7b7bb9b529a9dcf9db9db005ce53419557f19500bb408e5a21d2a3f63da7b78"
+    },
+    {
+      "path": "RUNTIME-COMPOSITION-REPORT-PERSISTENCE-VALIDATION.txt",
+      "bytes": 942,
+      "sha256": "850151d011dddaa9a2a1500f9ba7124cbd4aee39faea47773b6c662f21871793"
+    },
+    {
+      "path": "START-DEFENDER-BASIC-STUDIO.cmd",
+      "bytes": 352,
+      "sha256": "fbf2fc661f5b0b7637e9e39b2f00c095cdabf7b39801bfbf5ea8ab26268a2b18"
+    },
+    {
+      "path": "UNIVERSAL-RUNTIME-CROSS-FILESYSTEM-INTEGRITY-HOTFIX.md",
+      "bytes": 2779,
+      "sha256": "1d3a5464d31b4c99efb61ee4627ec3e24b5b73f71282dde9ab455376125260c7"
+    },
+    {
+      "path": "UNIVERSAL-RUNTIME-CROSS-FILESYSTEM-INTEGRITY-VALIDATION.txt",
+      "bytes": 1281,
+      "sha256": "bff3760ebe3d4425145511ebc1a8f1dc1f57cb5302e4b6f8726f79c574451574"
+    },
+    {
+      "path": "UNIVERSAL-RUNTIME-PORTABLE-CASE-NAMESPACE-HOTFIX.md",
+      "bytes": 2502,
+      "sha256": "498ae4dbf32a9ab670441083ed72e73bf39d7f729621c5f76b597d329e2f10a7"
+    },
+    {
+      "path": "UNIVERSAL-RUNTIME-PORTABLE-CASE-NAMESPACE-VALIDATION.txt",
+      "bytes": 10771,
+      "sha256": "677781800277c674152fdd15b882d90f374d4997d1b65f244359dc8d5589c0fc"
+    },
+    {
+      "path": "UNIVERSAL-RUNTIME-PORTABLE-DIRECTORY-NAMESPACE-VALIDATION.txt",
+      "bytes": 12069,
+      "sha256": "b338e7744c0d72e7f8b1d955dfc03cee99aee0d4acfa25a19af23d1b76b42e2c"
+    },
+    {
+      "path": "UNIVERSAL-RUNTIME-WINDOWS-DOCUMENTATION-MODE-VALIDATION.txt",
+      "bytes": 1351,
+      "sha256": "ba4a81643c0f2b888c67bd729ba2e9d14e11933787f5aa14b795d0209deaa73d"
+    },
+    {
+      "path": "UNIVERSAL-RUNTIME-WINDOWS-PATH-NAMESPACE-VALIDATION.txt",
+      "bytes": 1867,
+      "sha256": "172509783162ea56b3974513a98cd55b3bf3652353499e2c3eea4a186ad33539"
+    },
+    {
+      "path": "USBIP-PACKAGE-HOTFIX.md",
+      "bytes": 905,
+      "sha256": "d00c1402f2d407a7ed8417fda3f14acce53d743466493ea0c16e8450dd7ed763"
+    },
+    {
+      "path": "WINDOWS-NATIVE-EXECUTION-CORE.md",
+      "bytes": 8181,
+      "sha256": "0799a13a38f4b822acf468786f04d91d48e7177553c611affbc5a10047af2716"
+    },
+    {
+      "path": "WINDOWS-WINE-ISOLATED-SMOKE-HOTFIX.md",
+      "bytes": 2945,
+      "sha256": "96f9047f3ca1ccba78e1f440f2b6e477d2766e35df7e30c33030627f6de4c9a7"
+    },
+    {
+      "path": "WINDOWS-WINE-ISOLATED-SMOKE-VALIDATION.txt",
+      "bytes": 2301,
+      "sha256": "3ae7b4adb376312af5e8edd001921bf60c964dd4bf526f0175e438e643fda412"
+    },
+    {
+      "path": "WSL-ASYNC-STREAM-HOTFIX.md",
+      "bytes": 870,
+      "sha256": "2923924807b6f41fd4f77996f0e2a2903acdb91f76cfe2aaccbebf9861c39495"
+    },
+    {
+      "path": "WSL-EMPTY-STREAM-HOTFIX.md",
+      "bytes": 1168,
+      "sha256": "119bbfff8f858668e077902aacd646dcb5eb091ae82b949e46a907ad50155623"
+    },
+    {
+      "path": "WSL-MISSING-BACKING-DISK-HOTFIX.md",
+      "bytes": 1220,
+      "sha256": "0fe7d12665913794861172414f81dba4c74401769a17b46baba0cd09e305936f"
+    },
+    {
+      "path": "WSL-PROCESS-RESULT-HOTFIX.md",
+      "bytes": 643,
+      "sha256": "8a53321f5bdd8838cd3bba29221b8d729a86af2b987b82cc1434449ce7145bcc"
+    },
+    {
+      "path": "WSL-PROCESS-RESULT-VALIDATION.txt",
+      "bytes": 664,
+      "sha256": "6171dfd7be84ed12fdd691a0eaf1b4ec64a90404f48f86bdb1b2f303ed6bd023"
+    },
+    {
+      "path": "WSL-TRANSPORT-FIX.md",
+      "bytes": 3076,
+      "sha256": "9b765004c1b02e5e2d9ae401a0c25862c5e252d9377bb2606fe77216779e4144"
+    },
+    {
+      "path": "WSL-TRANSPORT-REGRESSION-HOTFIX.md",
+      "bytes": 857,
+      "sha256": "fb14f16d7c4bcdaca05c0103705653dc0414db8461de11da5f027158f753d6ee"
+    },
+    {
+      "path": "assets/boot/FusionSplash.dfs",
+      "bytes": 1572896,
+      "sha256": "834f4333467cd0e2fcf7d43cd69fd465c1b771bceb48c160880e8989061243df"
+    },
+    {
+      "path": "assets/boot/FusionSplash.dfs.sha256",
+      "bytes": 83,
+      "sha256": "7eb9382da73b44f91fe4f8af956f8fa124f26bb87b0999b2627bb5a766e8c429"
+    },
+    {
+      "path": "assets/boot/FusionSplash.png",
+      "bytes": 643631,
+      "sha256": "b1d06edeb14a5d0a573c7855d1ee3a42880962d90dfaebc30783141f5d073558"
+    },
+    {
+      "path": "audit/windows-native-core-tests.json",
+      "bytes": 1327,
+      "sha256": "ddcf54333c2292866f16b8f27e425f209e8763a0101eb35b4769c8c9c951ff29"
+    },
+    {
+      "path": "build/Build-Browser.ps1",
+      "bytes": 4849,
+      "sha256": "353de22f6a9952dbd2532b3797b3b6df324afb96ccda3f61c4b34031746525ce"
+    },
+    {
+      "path": "build/Build-DefenderBasic.ps1",
+      "bytes": 11014,
+      "sha256": "74dbdbdd1da08622d6ebf9abaab6980bdb4959fc87b2f196d423461319e5b13b"
+    },
+    {
+      "path": "build/Build-DefenderBasicNative.sh",
+      "bytes": 2648,
+      "sha256": "9dd3e7ced21cd53fcc40c3d5c5f878b0d5269046478e4839ae70492521d5d8da"
+    },
+    {
+      "path": "build/Build-Everything.ps1",
+      "bytes": 38406,
+      "sha256": "0e8728cbde7be3fb51674ef2e53cae09275ee5471f2ca8078a5d864518154e5f"
+    },
+    {
+      "path": "build/Build-FirmwareProfile.ps1",
+      "bytes": 7896,
+      "sha256": "1b5ad632ca4fa44ce6daf71000b3750b7cc83de5860c38b100b080694f872feb"
+    },
+    {
+      "path": "build/Build-FirstBoot.ps1",
+      "bytes": 35913,
+      "sha256": "707c6ea21f4b2e822c248f3d6bbc09d0817f46b4e26209809098060dac48de2a"
+    },
+    {
+      "path": "build/Build-IsoFast.ps1",
+      "bytes": 11205,
+      "sha256": "0af87fc6a244c3fb88316e424fea04e64e7793f4aa0e1bb8c39c48d2cb1459ad"
+    },
+    {
+      "path": "build/Build-MacRuntimeProviders.sh",
+      "bytes": 5727,
+      "sha256": "121e9b1fa4f0e2d4b1fc044d268d156c4ebde1e490aa393cec69c4c7259d8ebc"
+    },
+    {
+      "path": "build/Build-OptionalAvRuntime.ps1",
+      "bytes": 5879,
+      "sha256": "09df931d83236dbf5403329ecb0298879b07748decbd143139b9005398bf132a"
+    },
+    {
+      "path": "build/Build-WindowsRuntimeProviders.sh",
+      "bytes": 6566,
+      "sha256": "225dc33b1215caac7ee367abcae6d14cdebe83fd8ab043282e4b3c75f10982c5"
+    },
+    {
+      "path": "build/BuildCacheFingerprint.ps1",
+      "bytes": 6529,
+      "sha256": "e4a63841843fa0c734f474af01625d045993ef2d402be0bd037bdb1b395e1696"
+    },
+    {
+      "path": "build/Clean.ps1",
+      "bytes": 605,
+      "sha256": "0dac895bd98b01a8a584acbc987af93068cfbc691ff298c61d6df0057b9cc66a"
+    },
+    {
+      "path": "build/Create-DefenderVM.py",
+      "bytes": 11847,
+      "sha256": "d1085736731a8d87da86a0cb6280b4b0e5c952aec65c0f47cf96c9313de3f760"
+    },
+    {
+      "path": "build/Create-Vhdx.ps1",
+      "bytes": 42468,
+      "sha256": "8ea232f1ce881d349231eb5f7bf5847cb90f003fbd495e5290bad160c5aa24f6"
+    },
+    {
+      "path": "build/DefenderBasicPayloadIntegrity.ps1",
+      "bytes": 4770,
+      "sha256": "7a4ef042dc6f40a68a4c3058d50176a3e414a1b82874e74a40b8fd0019f4a8d0"
+    },
+    {
+      "path": "build/Ensure-DefenderIsoSigner.ps1",
+      "bytes": 5247,
+      "sha256": "09b8bf3d0b8fc98d730a8a6a3fd3b3adf03aa86e62499660c79ca044eb532266"
+    },
+    {
+      "path": "build/Expand-DefenderDisk.ps1",
+      "bytes": 14657,
+      "sha256": "3f651442c0ab3c94a46389e5e5d16268e7df378660d2e6ef401d7e21aac9fed2"
+    },
+    {
+      "path": "build/Format-DefenderDisk.ps1",
+      "bytes": 1527,
+      "sha256": "8114ab9d6a189cd13f743c223c7e78c1dbc0b13ee21065ae3ebbb7c4b12b4fdf"
+    },
+    {
+      "path": "build/Install-DefenderOS.ps1",
+      "bytes": 10111,
+      "sha256": "4473c29034764f6c1edc53ba9d3a91831a87804441963d80541ef837e7107a76"
+    },
+    {
+      "path": "build/InstalledImageIntegrity.ps1",
+      "bytes": 7879,
+      "sha256": "82732549d39ed41e7d01b8e7d4a8d3697e924ebee3942def344da5ed499d780e"
+    },
+    {
+      "path": "build/Invoke-OneClickIso.ps1",
+      "bytes": 969,
+      "sha256": "48b468f1dc9c8b960cf1ba7a163b2478c24238086f5747ec6107fc4949734dcb"
+    },
+    {
+      "path": "build/Mark-DefenderExecutable.ps1",
+      "bytes": 2937,
+      "sha256": "7f0a65eeb486c0a5c069e629409c865e8e5f6b68b7656973fcdf6880a899340b"
+    },
+    {
+      "path": "build/New-DefenderBootableIso.sh",
+      "bytes": 16451,
+      "sha256": "7168bd86d4ee0d66d2ccbbf513cbce7e5394767036314cf1e91cafe3498c895a"
+    },
+    {
+      "path": "build/New-DefenderInstallImage.sh",
+      "bytes": 6212,
+      "sha256": "fec640851feeb3b60e658afab8785839014205d4eebcd9930c4a919aabdeff3d"
+    },
+    {
+      "path": "build/New-DefenderPackage.ps1",
+      "bytes": 4661,
+      "sha256": "ba4370c465b837a4816d8745fcebb3e97c2bdc7fa77d8539c5c26794572a4fd8"
+    },
+    {
+      "path": "build/New-DefenderRuntimeSigningKey.ps1",
+      "bytes": 1764,
+      "sha256": "fcea7c8cc4e0b304301a9ef45b172af3338e810fca72d153306f09727a2ee89b"
+    },
+    {
+      "path": "build/Package-MacRuntimeProviders.py",
+      "bytes": 8864,
+      "sha256": "66fee36a93ddc3e2ac6cfecf7251e84b85580b138fdcdaf9457e9e1493e945bf"
+    },
+    {
+      "path": "build/Package-WindowsRuntimeProviders.py",
+      "bytes": 8532,
+      "sha256": "99a6e88b4dff2125d8c2ed63f4a54c641f478c9f90c3117ea4cc1ccc6505d1d8"
+    },
+    {
+      "path": "build/Preflight-UniversalRuntimeComposition.sh",
+      "bytes": 4917,
+      "sha256": "61b87195a9b8ba5f84057aea6c9e07bc0268c462a927b730cd623357712ad048"
+    },
+    {
+      "path": "build/Register-DefenderBasicStudio.ps1",
+      "bytes": 1994,
+      "sha256": "8b6a7f301cf5de3710dcf99397b529e9b3dc72cb8d1d6b49839e37c7bce29022"
+    },
+    {
+      "path": "build/Repair-DefenderWslBuildEnvironment.ps1",
+      "bytes": 1262,
+      "sha256": "563b27f925b810b4aaf0a597f3d529a9513dbca2abe754bb7ab0c7ea2184f49f"
+    },
+    {
+      "path": "build/Run-DefenderInstallThenDisk.sh",
+      "bytes": 1984,
+      "sha256": "c9326e788d9dd937dc758b298156f7f6d45ce05d297d77f714e9defa70831bca"
+    },
+    {
+      "path": "build/Run-Qemu-Browser.ps1",
+      "bytes": 381,
+      "sha256": "224cb4780276d49a9b19a73d8ecb337e8f1f4225320fe09b859670b347896409"
+    },
+    {
+      "path": "build/Run-Qemu-Shell.ps1",
+      "bytes": 6173,
+      "sha256": "4a93271751ba918e6440455da3edf4a6ca4e67f8f2b30976e921dcec7a7bb076"
+    },
+    {
+      "path": "build/Run-Qemu.ps1",
+      "bytes": 16314,
+      "sha256": "2a96e5f712e0025f11c3f95468968c765f164ed218539386dd3d45f5488477ab"
+    },
+    {
+      "path": "build/Stage-UniversalRuntimeRoot.py",
+      "bytes": 28146,
+      "sha256": "0edad20f822af35aa820725357a55070b6ddf24a1edac07e3454c64400457a4e"
+    },
+    {
+      "path": "build/Test-CompatibilityExpansion.ps1",
+      "bytes": 1910,
+      "sha256": "57bac3e1677017d6dd019e06c7555363ad6148366a2bdc9ec0d676adba62f81b"
+    },
+    {
+      "path": "build/Test-CompatibilityExpansionSource.py",
+      "bytes": 29631,
+      "sha256": "8638051610afb5299806a5e7b1e835537a71e6277702d675fe59098dfca9c6f3"
+    },
+    {
+      "path": "build/Test-CompleteRuntimeComposition.ps1",
+      "bytes": 3180,
+      "sha256": "6eb039d3b35e6b5b31c6dc8e0023eb283ae2e07ae0ae17957a2f50d4e53b296d"
+    },
+    {
+      "path": "build/Test-DefenderBuildPrerequisites.ps1",
+      "bytes": 19893,
+      "sha256": "fbb38233751537d23f50f230884d2d59b4991cb695032b71758683dd02963f01"
+    },
+    {
+      "path": "build/Test-DefenderRuntimeCertification.ps1",
+      "bytes": 3366,
+      "sha256": "cdecddefc71af1240feb928af7f4ebd2a66a07f6d848347418f190cfc8e65c58"
+    },
+    {
+      "path": "build/Test-FusionIsoStaging.py",
+      "bytes": 6844,
+      "sha256": "de88a30d037f49c62c0fa91a42bd7872b9befa2fe332d98e7cbbf8d9f79efa71"
+    },
+    {
+      "path": "build/Test-Phase7InstallerNative.py",
+      "bytes": 8515,
+      "sha256": "62fcdb00866c0335adb1eb95acf68cf8d74a681b9791c3afb3a34b008aed7061"
+    },
+    {
+      "path": "build/Test-VMwareVirtualBoxProfiles.py",
+      "bytes": 6141,
+      "sha256": "193fe1be98700e5db816dd3244795ed50d9bfe102125a6e9ea3471da49bb8ffe"
+    },
+    {
+      "path": "build/Test-WSLScriptTransport.ps1",
+      "bytes": 5862,
+      "sha256": "a5a79d603ee4b47e0ec575ceb87431de2038fc200097a451cbfcce1f04ecf4ab"
+    },
+    {
+      "path": "build/Test-WindowsNativeCore.py",
+      "bytes": 5811,
+      "sha256": "b967e1d1cf10a5c1a35a3fa4b5745b9c279d6536fc92982039423745d07aafaa"
+    },
+    {
+      "path": "build/Update-InstalledSystem.ps1",
+      "bytes": 40265,
+      "sha256": "690d9dcec9bb22706e2b0ea47f742a31d0eeb356bffad0d1a3999d1ed07eddba"
+    },
+    {
+      "path": "build/Validate-DefenderBasic.py",
+      "bytes": 7908,
+      "sha256": "4decf35c092d884d0ab6678493e9a96c9bd1d9be10eac47f863756925eb582e4"
+    },
+    {
+      "path": "build/Verify-FusionOS.sh",
+      "bytes": 173,
+      "sha256": "df3d6b5cf1a5e9f2bf80d60752a26320dafd2fba17cbc60c97bf5554e59f0994"
+    },
+    {
+      "path": "build/Verify-FusionSplash.ps1",
+      "bytes": 2633,
+      "sha256": "7cc41ba28850d3fc85edab3b06c5824c492ec7d11129eb54362863f2ada0faf1"
+    },
+    {
+      "path": "build/WSLBuildCommon.ps1",
+      "bytes": 36494,
+      "sha256": "131861f6ccfa8ea649aa0d1e9836476a13e1ca87721102d601b9040f8af62853"
+    },
+    {
+      "path": "build/Write-InstalledImageAttestation.ps1",
+      "bytes": 14282,
+      "sha256": "37943a8406d5737258e065442a117d2cb2a6dac09a472821f0898b162327c5a3"
+    },
+    {
+      "path": "build/qmp/defenderos_qmp.py",
+      "bytes": 2859,
+      "sha256": "260933949272e29251703459bdf13c00b43ebc64adf6f78bb7b924462259fb80"
+    },
+    {
+      "path": "build/runtime_package_common.py",
+      "bytes": 17491,
+      "sha256": "f20b1f1f6cf3cd5327038aac20f8bf83adc80c791656c9a40441e2014550e26a"
+    },
+    {
+      "path": "ports/defender-basic-native/src/basic_studio.c",
+      "bytes": 2579,
+      "sha256": "a3e4a526d4bc33ab5395eb167b0aebdad59bb1bdd2228ea47a9e3e97141a886c"
+    },
+    {
+      "path": "ports/defender-basic-native/src/hello_defender_basic.c",
+      "bytes": 686,
+      "sha256": "b9503c129137f7fade811c5297c011dca99398365b352f8e5a386450ee61523a"
+    },
+    {
+      "path": "ports/defender-basic-runtime/src/defender_basic_runtime.c",
+      "bytes": 35240,
+      "sha256": "71e97c812d259fa6e9d9bb6db203c70ec5599843daea806fe34bd45e0d553e58"
+    },
+    {
+      "path": "ports/ext4-installer/E2FSPROGS_SOURCE_LOCK.json",
+      "bytes": 695,
+      "sha256": "e87bd5a10e440d9922e8911b0b9c9c1afc5bb738742eb0e8b3e4fd343b903781"
+    },
+    {
+      "path": "ports/mesa/MESA_SOURCE_LOCK.json",
+      "bytes": 597,
+      "sha256": "b6f2702ad2c3194471af7ed8ade77ad6b1c28ac1d444080a266d6eb8fa9ed8a4"
+    },
+    {
+      "path": "ports/mesa/defenderos-cross.ini",
+      "bytes": 315,
+      "sha256": "fd3cb5cc95ab29f4b14fef6ade06391c3a5f62e401173f9236410c9574645ed3"
+    },
+    {
+      "path": "ports/native-apps/dig.c",
+      "bytes": 691,
+      "sha256": "86d2ded3f17450c11702cad4f19dd7837b7d62e8470eefb88036f7abd2c86303"
+    },
+    {
+      "path": "ports/prebuilt/network-tools/native-applications.json",
+      "bytes": 1763,
+      "sha256": "a1a996ebf7da0846b79b198cc16bccb0b7d9d9284ab109bb8d629c34bba8ac9f"
+    },
+    {
+      "path": "ports/scripts/Build-AvRuntime.sh",
+      "bytes": 9730,
+      "sha256": "ebc446b8a12487ca5766ca9b881221ee13601bb753e6a7bc3d12c69e451e6a3c"
+    },
+    {
+      "path": "ports/scripts/Build-AvRuntimeFromLock.sh",
+      "bytes": 7214,
+      "sha256": "28ae6628bd27ef13b55d0fbb06283eb7dac40b2e35228794e780d4e877396d73"
+    },
+    {
+      "path": "ports/scripts/Build-NativeApplications.sh",
+      "bytes": 3079,
+      "sha256": "0f2e3453a2bd0ac4673e50df171cba64b5e747ce1fca7bd6814ca78cad724ca1"
+    },
+    {
+      "path": "ports/scripts/Validate-DefenderElf.py",
+      "bytes": 3423,
+      "sha256": "e97d3b19e35e7d9124def7592077988dd5f5a5cae624fb7d9695319ad54c89b6"
+    },
+    {
+      "path": "ports/universal-runtime/service/defender_universal_launcher.c",
+      "bytes": 17898,
+      "sha256": "c829b4d7a60455a7056fcf0f2b0d38058659e63ef5ad00270ae2375a0c31d034"
+    },
+    {
+      "path": "ports/universal-runtime/vendor.lock.json",
+      "bytes": 7682,
+      "sha256": "34cb747f8134f9e4251f33209cff746a73b856d88d258516c88ec1b6a74cceb0"
+    },
+    {
+      "path": "sdk/README.md",
+      "bytes": 4540,
+      "sha256": "e1175c7ab82681cf48faef7df2e5a252eff5cbfd76c53091660ecbc2e865673d"
+    },
+    {
+      "path": "src/Defender.Boot/DefenderBoot.cs",
+      "bytes": 34912,
+      "sha256": "3a17bdd56290fcab9f9a9e9da454c2202906fdf712b0dac1295631068b2df574"
+    },
+    {
+      "path": "src/Defender.Boot/EarlyMicrocodeLoader.cs",
+      "bytes": 33920,
+      "sha256": "86518a6a72b145c0a2264bde16ec06e0a9a16ff6f18fb4c30dd8825b7843880b"
+    },
+    {
+      "path": "src/Defender.Boot/KernelLoader.cs",
+      "bytes": 26927,
+      "sha256": "26dd658e6db26a6c25c1b93fe3c4bf8d7207f916aa9c1deb65fc1a8051bb93a7"
+    },
+    {
+      "path": "src/Defender.Kernel/BrowserNetworkRuntime.cs",
+      "bytes": 34329,
+      "sha256": "cfb9a2530c7b0a1fd6908d1cc7af1fe930554a2a712bd95a28bce7bbe5cf70f0"
+    },
+    {
+      "path": "src/Defender.Kernel/BrowserPlatformRuntime.cs",
+      "bytes": 28009,
+      "sha256": "e2cfd466bf64bfbf393849e54cf77315b9250fefc5ad3aaf8bc1931ba13e49fe"
+    },
+    {
+      "path": "src/Defender.Kernel/CertifiedExt4InstallerRuntime.cs",
+      "bytes": 35382,
+      "sha256": "484d294652eafcc627f2690b469969a142d041c8f66ef5c0fb619685c24c8bae"
+    },
+    {
+      "path": "src/Defender.Kernel/ChromiumCompatibility.cs",
+      "bytes": 122578,
+      "sha256": "023d510773d0403d69e1583118531419238b9737cdc30a574c92ba5424a58d7f"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderFusionRuntime.cs",
+      "bytes": 67194,
+      "sha256": "c2ee9fabcca16ef9868cf3a87d52fb587b507fdf9c48d9a721692053fdef18d7"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderKernel.cs",
+      "bytes": 1112560,
+      "sha256": "aed050fc25ebedb296e8169890569dc8ac536ae84a79e8c20f748ae59eaef5f5"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderWin32CoreApiRuntime.cs",
+      "bytes": 9821,
+      "sha256": "37090862a44c49b61656e3983ba9e4c1b69f35514d7460187adeda365bf735dc"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderWin32Runtime.cs",
+      "bytes": 152092,
+      "sha256": "0113e8c0229774be16d23faadc0a1cb6f521783e70fcae9ec8528228dd110250"
+    },
+    {
+      "path": "src/Defender.Kernel/DeviceStorageManagement.cs",
+      "bytes": 102207,
+      "sha256": "ec9e2bbeccc759cf7392ce87c879c92abbd43c270fea5024fc6b0e2338fb3995"
+    },
+    {
+      "path": "src/Defender.Kernel/LinuxRuntimeCompatibility.cs",
+      "bytes": 130982,
+      "sha256": "62d983437e90eb05f86c6c145d3df68dc54ca6fde684aa9329aef68dbfed0a89"
+    },
+    {
+      "path": "src/Defender.Kernel/NetworkStack.cs",
+      "bytes": 145349,
+      "sha256": "cf7852a9a5d39d70399b602b9c077e6036b01f6e64ac0f803c15d2cfb29e90a5"
+    },
+    {
+      "path": "src/Defender.Kernel/PlatformServices.cs",
+      "bytes": 155013,
+      "sha256": "8ae477ce6cadbf280e89b4483ddf1f5ae42baff74b62af02bc89f10c7623add1"
+    },
+    {
+      "path": "src/Defender.Kernel/SystemHealthReport.cs",
+      "bytes": 6049,
+      "sha256": "2d435503a00df1b4c4738240a15e0aafe574deb53302a4dca52527aa041b5d0b"
+    },
+    {
+      "path": "src/Defender.Kernel/SystemIdentityRuntime.cs",
+      "bytes": 13684,
+      "sha256": "37d60826d18eba68a455a02cfb08aee31f8810b4b6edcfb7832a68621358fe02"
+    },
+    {
+      "path": "src/Defender.Kernel/UserProfileRuntime.cs",
+      "bytes": 30389,
+      "sha256": "a2778838cde0416c7931cb039a01e0261ee72526d28aecd13e59dafd8bb706e0"
+    },
+    {
+      "path": "src/Defender.Kernel/WindowsRegistryHiveRuntime.cs",
+      "bytes": 24197,
+      "sha256": "ca1b2bda299f15a9cbe83914bcaa2c4f0ea6083e665a04e64941719d09621e50"
+    },
+    {
+      "path": "src/Defender.Kernel/WritableFileSystemProviders.cs",
+      "bytes": 12426,
+      "sha256": "077402a22319b79c81f1a24a38f23f045e161af082b475cf73b4083b1222ffee"
+    },
+    {
+      "path": "templates/DefenderBasic/BlankApp/BlankApp.dbproj",
+      "bytes": 534,
+      "sha256": "e20d9e5a8fe085afe7d216f9ae3fece5e63912522439f76e165f9a28260ad5ad"
+    },
+    {
+      "path": "templates/DefenderBasic/HelloApp/HelloApp.dbproj",
+      "bytes": 1498,
+      "sha256": "dab8d44a620d6c0b9de13dbb2fc7db5f5d142f3bbd6eb7f3b20193074afbb9e9"
+    },
+    {
+      "path": "templates/DefenderBasic/HelloApp/MainForm.dbas",
+      "bytes": 164,
+      "sha256": "dafcaa88fabf792160951c98ac6f869bf667c16a10bf082e3f0a5bdb8ec35d2d"
+    },
+    {
+      "path": "tests/native-compat/WINCORE.DLL",
+      "bytes": 2048,
+      "sha256": "a1cb0e53427de2ad979895bdcee4322c26c9716192ba4f6e06f6df806cecf785"
+    },
+    {
+      "path": "tests/native-compat/WINCORE.EXE",
+      "bytes": 4608,
+      "sha256": "44ce4458f5a0029ec00503a12cf4e8fcd688e1d3a5abb65fc2ee7ca3d27ff0fb"
+    },
+    {
+      "path": "tests/native-compat/win_smoke.exe",
+      "bytes": 3072,
+      "sha256": "5568c9990b01a276e27e7ba43e7bdfe51968a123c5db5213eb5667c08212a407"
+    },
+    {
+      "path": "tools/Defender.Basic.Compiler/Program.cs",
+      "bytes": 16090,
+      "sha256": "6f13f6285aec0aedc25c5699361402d6d508cc526d869676dba8e0862dcae9a9"
+    },
+    {
+      "path": "tools/Defender.Basic.Core/Interpreter.cs",
+      "bytes": 28269,
+      "sha256": "aeed3ee1f9ce5a5156dbbf44c954d9c7739303b16f2e14208622608e746978fa"
+    },
+    {
+      "path": "tools/Defender.Basic.Core/NativeCompiler.cs",
+      "bytes": 41623,
+      "sha256": "af96922f686d3880afe0f1d66368ed23a4c99073956c71285ea55b4e4e5c1e51"
+    },
+    {
+      "path": "tools/Defender.Basic.Core/Parser.cs",
+      "bytes": 21624,
+      "sha256": "cbd89f7d17b89ed34912d11d68619d6286857b28489634fc84346c0dc0bddf89"
+    },
+    {
+      "path": "tools/Defender.Basic.Core/ProjectSystem.cs",
+      "bytes": 13571,
+      "sha256": "ced93c918eb4cd2b863c3f1833266faad0bd23cdcb1ab3455d0e8d57de4d04dd"
+    },
+    {
+      "path": "tools/Defender.Basic.Core/Semantics.cs",
+      "bytes": 23312,
+      "sha256": "a82ce824de27386f70e66884532602519ec387bddd0f9d90297789d1cae9fc48"
+    },
+    {
+      "path": "tools/Defender.Basic.Studio/NewProjectDialog.cs",
+      "bytes": 3920,
+      "sha256": "b89561da363b4c347e5d357f6b08bb1d2df0208de5f8857c254c2387977b4966"
+    },
+    {
+      "path": "tools/Defender.Basic.Studio/PreviewForm.cs",
+      "bytes": 10448,
+      "sha256": "d2a2b1b6d9364ee789b6a7a137db6244ac94a3cff475291f03041a821ca7586b"
+    },
+    {
+      "path": "tools/Defender.Basic.Studio/Program.cs",
+      "bytes": 577,
+      "sha256": "78771b496659d87c47ce54129bf1f6755bceb9aeaef8c568e3116f9f624b5b44"
+    },
+    {
+      "path": "tools/Defender.Basic.Studio/StudioMainForm.cs",
+      "bytes": 35793,
+      "sha256": "bc0c07c632f5a991c0ed3b5e649826c3f8acb0cbcdf422e1c208f0f8c9281480"
+    },
+    {
+      "path": "tools/defender_app_sdk.py",
+      "bytes": 16633,
+      "sha256": "7f6a9ebd4fd931ac751636b52d3afc84bd444a340f282699c897176bf0943833"
+    },
+    {
+      "path": "tools/generate_defender_icon_atlas.py",
+      "bytes": 15629,
+      "sha256": "7c83a34ea1374d5a024b5a43ea7b00e944f4d322ce4d22e181f5853f1ab0a0e8"
+    },
+    {
+      "path": "tools/update_trusted_roots.py",
+      "bytes": 3351,
+      "sha256": "bfcb4f2a83c2df043dfc556b491147c7a09a6c122d2cd01ab31ec7baf2f1eb6a"
+    }
+  ]
+}

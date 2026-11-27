@@ -1,0 +1,1 @@
+{"abi":4,"service_abi":1,"providers":["qemu-tcg","fex"],"capabilities":["x86","x64","arm32","thumb2","arm64","external-dlls"],"sandbox":{"w_x":true,"cfi":true,"syscall_filter":true,"namespace":true},"fallback":"bounded built-in interpreters"}

@@ -1,0 +1,99 @@
+{
+  "schema": "fusionos-phase9-native-longhorn-v1",
+  "base": "FUSION OS v0.62 Phase 8",
+  "target": "FUSION OS v0.62 Phase 9",
+  "scope": "Win64 PE32+ API contract and interactive Longhorn-inspired shell",
+  "validation": {
+    "phase9_offline_source_and_pe_checks": 47,
+    "phase5_phase6_phase7_regressions": "passed",
+    "incremental_iso_source_checks": "9 passed",
+    "iso_splash_staging": "passed using controlled authoring tool substitutes",
+    "windows_nativeaot_compile": "not executed",
+    "uefi_vm_boot": "not executed",
+    "real_in_guest_pe_execution": "not executed"
+  },
+  "changed_baseline_file_count": 10,
+  "new_file_count": 6,
+  "files": [
+    {
+      "path": "FUSION-OS-BOOT-SPLASH-MANIFEST.json",
+      "bytes": 1577,
+      "sha256": "c1d3d15a7ff4584d8b6f8adbd197df03039965a1dffc302568d2cd72e701a2f5"
+    },
+    {
+      "path": "FUSION-OS-PHASE9-WINDOWS-NATIVE-GLASS.md",
+      "bytes": 4816,
+      "sha256": "c39ab3dad96da4232f63f2bf3b28df71f0152423eb0e2995aedae11826a67a98"
+    },
+    {
+      "path": "audit/phase9-fusion-native.json",
+      "bytes": 2389,
+      "sha256": "ec7d07baedf81265cdbf0bd985a19e7af08f010cfc5bb613bcf6605617f8a229"
+    },
+    {
+      "path": "build/Test-Phase9FusionNative.py",
+      "bytes": 5726,
+      "sha256": "f8ad5fe1d5bbbeae3cee191f554749833ac243367164c87c28e8750123f9d384"
+    },
+    {
+      "path": "build/Verify-FusionOS.sh",
+      "bytes": 214,
+      "sha256": "4e70d3eda8eecb75fb81a0da649aa9cb037da208a55983a37b46ff24a1ac84f3"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderFusionRuntime.cs",
+      "bytes": 70335,
+      "sha256": "6476e52e2c201b556187b57e1255ccac0c0eb3024fbf2f43bad58571e00f6a36"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderIconAtlas.Generated.cs",
+      "bytes": 106807,
+      "sha256": "fa0723d89891038ed96bdbec5fdaf2decf997411bd84d7a928c70c172700ff52"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderKernel.cs",
+      "bytes": 1117245,
+      "sha256": "5934b07bd7aa24d06af18534b08457f850853c33987d25cfe4f2f01894f80b8b"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderWin32CoreApiRuntime.cs",
+      "bytes": 9888,
+      "sha256": "d03dabc0bed311d51e6efaafb2ba93add5b69f33d772666bad28da1dd8ea1ea4"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderWin32FileApiRuntime.cs",
+      "bytes": 20976,
+      "sha256": "0e02bebd3c9a8c91f499b3b2b554139c85443dce66f9f7dcacb4455c8372b872"
+    },
+    {
+      "path": "src/Defender.Kernel/DefenderWin32Runtime.cs",
+      "bytes": 155581,
+      "sha256": "3ad08887e3b28a4b8865a8d98ed845d0ee5d93d83224cbeed1c22d75874f67c5"
+    },
+    {
+      "path": "tests/native-compat/WINFILE.EXE",
+      "bytes": 3584,
+      "sha256": "afb075c830daa35064fc0a4f14418948b938f88dce03439050a537f3aa3b56ac"
+    },
+    {
+      "path": "tests/native-compat/kernel32_native.def",
+      "bytes": 855,
+      "sha256": "933c3c6d70e9c913b42e079847926e4e8639dfb40751fd8859c38fb0f2f239a0"
+    },
+    {
+      "path": "tests/native-compat/ntdll_native.def",
+      "bytes": 125,
+      "sha256": "ac8c892b6872f8475a558cf756104725d3f5dc97b9d463dd6903acb212dd3a0e"
+    },
+    {
+      "path": "tests/native-compat/ole32_native.def",
+      "bytes": 84,
+      "sha256": "1fbadf4e39263caf2f108d923c276a48f70524d932c6200e5d48f2d9bc1036b4"
+    },
+    {
+      "path": "tests/native-compat/windows_file64_smoke.c",
+      "bytes": 3178,
+      "sha256": "c4b602617f770e99c0a3d6f949912d05fa159a5d9219b44feda5c35591ac47be"
+    }
+  ]
+}

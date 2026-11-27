@@ -1,0 +1,13 @@
+LIBRARY KERNEL32.DLL
+EXPORTS
+    ExitProcess
+    CreateFileA
+    WriteFile
+    ReadFile
+    CloseHandle
+    GetFileSize
+    SetFilePointer
+    CreateDirectoryA
+    RemoveDirectoryA
+    DeleteFileA
+    GetFileAttributesA

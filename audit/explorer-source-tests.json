@@ -1,0 +1,28 @@
+{
+  "type": "static_source_contract_only",
+  "passes": 21,
+  "total": 21,
+  "checks": {
+    "capacity_increased_from_32": true,
+    "per_window_navigation_history": true,
+    "editable_rename_dialog": true,
+    "new_folder_dialog": true,
+    "address_bar_navigation": true,
+    "directory_find": true,
+    "scrolling_and_selection": true,
+    "three_actual_view_modes": true,
+    "file_keybindings": true,
+    "selection_restoration": true,
+    "recycle_bin_delete_protected": true,
+    "current_theme_colors": true,
+    "small_window_no_folder_view_overlap": true,
+    "package_actions_only_for_package_types": true,
+    "directory_truncation_reports_error": true,
+    "invalid_fat_chain_fails_closed": true,
+    "recursive_delete_fails_closed": true,
+    "recursive_copy_fails_closed": true,
+    "recycle_empty_batches": true,
+    "no_invalid_single_backslash_char_literals": true,
+    "explicit_list_limit": true
+  }
+}

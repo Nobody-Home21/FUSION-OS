@@ -1,0 +1,31 @@
+Fusion OS universal runtime Windows documentation-mode validation
+=================================================================
+
+Production input
+----------------
+Uploaded build log: build-everything-20260731-021937.log
+Reported defects: 3,234
+Unique affected Darling manpage paths: 1,617
+Common source tree: /usr/libexec/darling/usr/share/man/man3
+
+Root cause reproduced
+---------------------
+The affected files were modeled with mode 0755. The earlier policy rejected
+those files before reversible Win32 component encoding because it equated any
+execute bit with executable content.
+
+Executed validation
+-------------------
+PASS - App::Cpan.3pm becomes App~3A~3ACpan.3pm
+PASS - exact 1,617-path set extracted from the uploaded production log
+PASS - all 1,617 production paths normalize in one aggregate pass
+PASS - all 1,617 payloads remain present
+PASS - all 1,617 provenance records are emitted
+PASS - no normalized path contains :: or another Win32 defect
+PASS - normalized documentation execute bits are removed
+PASS - shebang payload in share/man remains rejected
+PASS - PE/MZ payload in share/man remains rejected
+PASS - Mach-O payload in share/man remains rejected
+PASS - unsafe operational /usr/bin path remains rejected
+PASS - duplicate failure diagnostics eliminated
+PASS - normalized manifest passes transactional export verification

@@ -1,0 +1,38 @@
+Fusion OS Darling i386 ELF validation
+=========================================
+
+Reported failure reproduced conceptually:
+  unsupported ELF architecture 'Intel 80386' (e_machine=3)
+  darwin-root:/usr/libexec/darling/usr/libexec/darling/mldr32
+
+Implemented policy:
+  - ELF32 + EM_386 is admitted as host-i386 only in recognized Darling prefixes.
+  - Linux i386 dependencies are admitted only in explicit multilib paths.
+  - Android and unrelated runtime roots remain fail-closed for i386.
+  - Requester/interpreter/library architecture mismatches are fatal.
+  - Unsupported runtime ELF architectures are aggregated by preflight.
+
+Executed validation:
+  PASS Python compilation for all build/tools modules.
+  PASS bash -n for all build/tools shell scripts.
+  PASS all project JSON parsing.
+  PASS Android runtime symlink policy.
+  PASS Darling runtime symlink and package-coherence policy.
+  PASS exact mldr32 ELF32 EM_386 classification as host-i386.
+  PASS approved Linux /lib32 dependency classification as host-i386.
+  PASS rejection of i386 under unapproved Darwin paths.
+  PASS rejection of unsupported Android CPU ELF.
+  PASS two-defect aggregate ELF architecture preflight.
+  PASS architecture-matched synthetic i386 dynamic closure:
+       mldr32 -> /lib/ld-linux.so.2
+       mldr32 -> /lib32/libfoo.so.1
+  PASS compatibility source contracts: 14 components, 26 launcher aliases, 27 process roles.
+  PASS definitive runtime-composition source checks including darwin_i386_host_elf_policy.
+  PASS kernel compatibility source contracts: 15.
+  PASS existing Android eBPF and Darling terminal-canonicalization regressions.
+  PASS boot splash source and assets retained.
+
+Environment limitation:
+  A complete Windows-hosted WSL2/QEMU product build was not executed in this Linux sandbox.
+  The actual planner classification, dynamic dependency closure, policy suites, source contracts,
+  parsers, and clean archive checks were executed.

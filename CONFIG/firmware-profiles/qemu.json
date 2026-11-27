@@ -1,0 +1,17 @@
+{
+  "schema": "defenderos-firmware-profile-v1",
+  "name": "qemu",
+  "platform": "qemu-x86_64",
+  "description": "QEMU/KVM development profile. The virtual platform requires no bundled external device firmware or host CPU microcode payload.",
+  "requiresExternalFirmware": false,
+  "source": {
+    "id": "built-in:qemu",
+    "pin": "none"
+  },
+  "files": [],
+  "earlyMicrocode": {
+    "enabled": false,
+    "generation": 0,
+    "entries": []
+  }
+}

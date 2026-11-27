@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "milestone": "v0.48-graphics-api-acceleration-readiness",
+  "sources": [
+    {
+      "name": "Mesa",
+      "version": "26.1.5",
+      "archive": "mesa-26.1.5.tar.xz",
+      "sha256": "79e421c7ce18cd9e790b8375920325779f10798630bf30e0b22f1a21c8617122",
+      "license": "MIT and component licenses",
+      "purpose": ["OpenGL", "OpenGL ES", "Vulkan", "Gallium", "llvmpipe", "lavapipe", "virgl"]
+    },
+    {
+      "name": "ANGLE",
+      "versionPolicy": "resolved by pinned Chromium 150.0.7871.128 DEPS",
+      "chromiumCommit": "81891e5ca708047763816c778216799ef14c66cb",
+      "license": "BSD-3-Clause",
+      "purpose": ["EGL", "OpenGL ES", "Vulkan translation", "Direct3D 11 translation"]
+    },
+    {
+      "name": "Vulkan-Headers",
+      "version": "1.4.353",
+      "license": "Apache-2.0",
+      "purpose": ["Vulkan ABI and registry"]
+    },
+    {
+      "name": "DirectX-Headers",
+      "version": "1.619.4",
+      "license": "MIT",
+      "purpose": ["D3D12 ABI reference only"]
+    },
+    {
+      "name": "VK-GL-CTS",
+      "versions": {
+        "vulkan": "vulkan-cts-1.4.5.5",
+        "opengl": "opengl-cts-4.6.8.0",
+        "opengles": "opengl-es-cts-3.2.14.0"
+      },
+      "license": "Apache-2.0",
+      "purpose": ["conformance source and feature-list pin"]
+    }
+  ],
+  "activationPolicy": {
+    "networkFetchDuringGuestBoot": false,
+    "unverifiedSourceAccepted": false,
+    "hardwareAccelerationFromPciDetection": false,
+    "conformanceClaimWithoutCTS": false
+  }
+}

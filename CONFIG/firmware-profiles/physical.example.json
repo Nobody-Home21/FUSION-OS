@@ -1,0 +1,46 @@
+{
+  "schema": "defenderos-firmware-profile-v1",
+  "name": "physical-example",
+  "platform": "physical-x86_64",
+  "description": "Example only. Copy this file, replace every placeholder, and use explicit SHA-256 pins for each approved redistributable firmware payload.",
+  "requiresExternalFirmware": true,
+  "source": {
+    "id": "approved-vendor-firmware-release",
+    "pin": "REPLACE_WITH_APPROVED_SOURCE_RELEASE_OR_TREE_PIN"
+  },
+  "files": [
+    {
+      "source": "vendor/network/example-nic.bin",
+      "destination": "EXAMPLENIC.BIN",
+      "class": "network",
+      "sha256": "REPLACE_WITH_64_HEX_SHA256",
+      "license": "REPLACE_WITH_REDISTRIBUTABLE_LICENSE_REFERENCE",
+      "provenance": "REPLACE_WITH_VENDOR_DOWNLOAD_OR_PACKAGE_REFERENCE",
+      "devices": [
+        {
+          "vendorId": "0x1234",
+          "deviceId": "0x5678",
+          "minimumRevision": 0
+        }
+      ]
+    }
+  ],
+  "earlyMicrocode": {
+    "enabled": true,
+    "generation": 1,
+    "rootCertificateSha256": "REPLACE_WITH_DER_CERTIFICATE_SHA256",
+    "entries": [
+      {
+        "vendor": "intel",
+        "cpuSignature": "0x000906EA",
+        "platformMask": "0x22",
+        "revision": "0xF8",
+        "source": "vendor/microcode/intel-06-9e-0a.bin",
+        "destination": "EFI/DEFENDER/FIRMWARE/intel/06-9e-0a.bin",
+        "sha256": "REPLACE_WITH_64_HEX_SHA256",
+        "license": "REPLACE_WITH_REDISTRIBUTABLE_LICENSE_REFERENCE",
+        "provenance": "REPLACE_WITH_VENDOR_DOWNLOAD_OR_PACKAGE_REFERENCE"
+      }
+    ]
+  }
+}

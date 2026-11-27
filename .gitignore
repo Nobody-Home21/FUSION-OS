@@ -1,0 +1,14 @@
+.vs/
+.dotnet/
+artifacts/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Per-install symmetric package authentication material. Never commit or ship it.
+CONFIG/TRUSTKEY.BIN
+artifacts/DefenderOS-TrustKey.bin
+artifacts/*/runtime-signing-key.bin
+
+.cache/

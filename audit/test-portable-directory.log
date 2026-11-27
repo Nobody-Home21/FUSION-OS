@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "cmap_directory_case_merge": true,
+    "differing_child_variant_vaulted": true,
+    "directory_subtree_content_preserved": true,
+    "portable_directory_descriptor_integrity": true,
+    "portable_directory_key_stable": true,
+    "staged_directory_namespace_casefold_unique": true,
+    "unsafe_executable_directory_collision_rejected": true
+  },
+  "schema": "defenderos-portable-directory-namespace-regression-v1"
+}

@@ -1,0 +1,223 @@
+{
+  "components": [
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "samba",
+      "required_executables": [
+        "/usr/sbin/smbd",
+        "/usr/bin/smbclient"
+      ],
+      "source_url": "https://gitlab.com/samba-team/samba",
+      "upstream_projects": [
+        "Samba"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "nfs",
+      "required_executables": [
+        "/usr/bin/ganesha.nfsd",
+        "/usr/bin/nfs-ls",
+        "/usr/bin/nfs-cat",
+        "/usr/bin/nfs-cp"
+      ],
+      "source_url": "https://github.com/nfs-ganesha/nfs-ganesha; https://github.com/sahlberg/libnfs",
+      "upstream_projects": [
+        "NFS-Ganesha",
+        "libnfs"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "netatalk",
+      "required_executables": [
+        "/usr/sbin/atalkd",
+        "/usr/sbin/afpd"
+      ],
+      "source_url": "https://github.com/Netatalk/netatalk",
+      "upstream_projects": [
+        "Netatalk"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "ftp",
+      "required_executables": [
+        "/usr/sbin/vsftpd",
+        "/usr/bin/curl"
+      ],
+      "source_url": "https://security.appspot.com/vsftpd.html; https://github.com/curl/curl",
+      "upstream_projects": [
+        "vsftpd",
+        "curl"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "printing",
+      "required_executables": [
+        "/usr/sbin/cupsd",
+        "/usr/sbin/ippeveprinter",
+        "/usr/bin/lp",
+        "/usr/bin/lpstat"
+      ],
+      "source_url": "https://github.com/OpenPrinting/cups",
+      "upstream_projects": [
+        "OpenPrinting CUPS"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "desktop",
+      "required_executables": [
+        "/usr/bin/weston",
+        "/usr/bin/Xwayland"
+      ],
+      "source_url": "https://gitlab.freedesktop.org/wayland/weston; https://gitlab.freedesktop.org/xorg/xserver",
+      "upstream_projects": [
+        "Weston",
+        "XWayland"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "gpu",
+      "required_executables": [
+        "/usr/bin/vulkaninfo",
+        "/usr/bin/glxinfo"
+      ],
+      "source_url": "https://github.com/KhronosGroup/Vulkan-Tools; https://gitlab.freedesktop.org/mesa/mesa",
+      "upstream_projects": [
+        "Vulkan Tools",
+        "Mesa"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "audio",
+      "required_executables": [
+        "/usr/bin/pipewire",
+        "/usr/bin/wpctl",
+        "/usr/bin/pw-cat"
+      ],
+      "source_url": "https://gitlab.freedesktop.org/pipewire/pipewire",
+      "upstream_projects": [
+        "PipeWire"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "camera",
+      "required_executables": [
+        "/usr/bin/wireplumber",
+        "/usr/bin/v4l2-ctl"
+      ],
+      "source_url": "https://gitlab.freedesktop.org/pipewire/wireplumber; https://git.linuxtv.org/v4l-utils.git",
+      "upstream_projects": [
+        "WirePlumber",
+        "v4l-utils"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "usb",
+      "required_executables": [
+        "/usr/sbin/usbguard-daemon",
+        "/usr/bin/lsusb"
+      ],
+      "source_url": "https://github.com/USBGuard/usbguard; https://github.com/gregkh/usbutils",
+      "upstream_projects": [
+        "USBGuard",
+        "usbutils"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "enterprise",
+      "required_executables": [
+        "/usr/sbin/sssd",
+        "/usr/sbin/realm",
+        "/usr/bin/kinit",
+        "/usr/sbin/adcli",
+        "/usr/bin/wbinfo"
+      ],
+      "source_url": "https://github.com/SSSD/sssd; https://gitlab.freedesktop.org/realmd/realmd; https://github.com/krb5/krb5; https://gitlab.freedesktop.org/realmd/adcli; https://gitlab.com/samba-team/samba",
+      "upstream_projects": [
+        "SSSD",
+        "realmd",
+        "MIT Kerberos",
+        "adcli",
+        "Samba Winbind"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "name": "windows",
+      "required_executables": [
+        "/usr/lib/x86_64-linux-gnu/wine/wine",
+        "/usr/lib/x86_64-linux-gnu/wine/wineserver"
+      ],
+      "source_url": "https://gitlab.winehq.org/wine/wine",
+      "upstream_projects": [
+        "Wine"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "default_acquisition": "OCI registry artifact redroid/redroid:16.0.0_64only-latest resolved to an immutable linux/amd64 manifest digest by the direct Fusion OS OCI client",
+      "name": "android",
+      "required_executables": [
+        "/system/bin/init",
+        "/system/bin/servicemanager",
+        "/system/bin/app_process64",
+        "/system/bin/dalvikvm64",
+        "/system/bin/cmd",
+        "/system/bin/am"
+      ],
+      "source_url": "https://github.com/remote-android/redroid-doc; https://android.googlesource.com/platform/manifest",
+      "upstream_projects": [
+        "Android Open Source Project (ART/Bionic/Binder userspace)"
+      ]
+    },
+    {
+      "artifact_identity": "runtime-manifest-sha256",
+      "default_acquisition": "GitHub release v0.1.20260608 asset debs_20260608.zip with SHA-256 verification",
+      "name": "darwin",
+      "required_executables": [
+        "/usr/bin/darling",
+        "/usr/libexec/darling/darlingserver"
+      ],
+      "source_url": "https://github.com/darlinghq/darling/releases",
+      "upstream_projects": [
+        "Darling"
+      ]
+    }
+  ],
+  "policy": "Fusion OS 0.61 composes host runtimes through a deterministic multi-root ELF graph with transactional staging, architecture-matched x86-64 and controlled Darling i386 dependency closure, aggregate ELF-architecture preflight, plug-in closure, loader verification, atomic Android Bionic/APEX handling, explicit inventory of approved non-host eBPF ET_REL assets, and a symlink-free Darling live-prefix binding inventory, prefix-absolute link resolution, and an exact optional-alias omission inventory, manifest-driven cross-filesystem export, and destination re-verification, and deterministic portable case-namespace normalization before Windows export, including deterministic case-insensitive directory-component merging for approved static-resource trees.",
+  "release_requirements": {
+    "container_engine_forbidden": true,
+    "darling_i386_host_elf_inventory_required": true,
+    "darling_optional_link_inventory_required": true,
+    "darling_runtime_binding_inventory_required": true,
+    "dependency_closure_required": true,
+    "downloaded_dependency_lock_required": true,
+    "immutable_runtime_manifest": true,
+    "isolated_runtime_smoke_namespace_required": true,
+    "loader_verification_required": true,
+    "multi_root_dependency_graph_required": true,
+    "non_host_elf_asset_inventory_required": true,
+    "plugin_elf_closure_required": true,
+    "portable_case_namespace_required": true,
+    "portable_case_variant_vault_required": true,
+    "portable_directory_namespace_required": true,
+    "runtime_root_source_record_required": true,
+    "source_and_license_review_required_by_release_owner": true,
+    "symbolic_links_forbidden_in_fat_image": true,
+    "transactional_runtime_export_required": true,
+    "transactional_runtime_staging_required": true,
+    "unmanifested_files_forbidden": true,
+    "windows_documentation_mode_normalization_required": true,
+    "windows_path_namespace_required": true
+  },
+  "schema": 6
+}

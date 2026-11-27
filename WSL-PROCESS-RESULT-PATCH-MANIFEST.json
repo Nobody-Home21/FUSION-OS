@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "bytes": 387,
+      "path": "VERIFY-WSL-EMPTY-STREAM.cmd",
+      "sha256": "3521a0370328100f87af82784b8ba16097f92106ee17960f58971238a9dbc524"
+    },
+    {
+      "bytes": 387,
+      "path": "VERIFY-WSL-PROCESS-RESULT.cmd",
+      "sha256": "3521a0370328100f87af82784b8ba16097f92106ee17960f58971238a9dbc524"
+    },
+    {
+      "bytes": 653,
+      "path": "WSL-PROCESS-RESULT-HOTFIX.md",
+      "sha256": "c9765660011dd0cedbdea6d25d016a50fc43a3f306219f9da1a21b5895b4d483"
+    },
+    {
+      "bytes": 29116,
+      "path": "build/Build-Everything.ps1",
+      "sha256": "fb7dbd264ad3c586ae569264d39cf9f6cc9087240cbe4410a39a96ce34d9d552"
+    },
+    {
+      "bytes": 6005,
+      "path": "build/Test-WSLScriptTransport.ps1",
+      "sha256": "eb4830215319f57dd967b4314ddb89639a2b057912693cb68eecc39189b55354"
+    },
+    {
+      "bytes": 37329,
+      "path": "build/WSLBuildCommon.ps1",
+      "sha256": "96fe438787fdfc6237709cb9c8581fc59fdff99d34dae38feb3d6ee843ab3f29"
+    }
+  ],
+  "hash_scope": "current cumulative source snapshot",
+  "hotfix": "WSL process-result contract v5",
+  "product": "DefenderOS 0.61",
+  "schema": 1,
+  "superseded_by": "UNIVERSAL-RUNTIME-CROSS-FILESYSTEM-INTEGRITY-PATCH-MANIFEST.json",
+  "transportMode": "staged-script-utf8-lf-v5-single-result",
+  "transportVersion": 5
+}

@@ -1,0 +1,42 @@
+Fusion OS Windows/Wine isolated smoke-test validation
+=======================================================
+
+Reported stage:
+  Runtime graph analysis and loader verification passed.
+  Mandatory staged-root smoke failed at windows-wine.
+
+Implemented correction:
+  - Replaced bare-chroot smoke execution with a private mount/PID namespace.
+  - Added private procfs, minimal device projection, and isolated /dev/shm.
+  - Added deterministic, non-inherited smoke environment.
+  - Added disposable HOME/XDG/Wine prefix state with cleanup.
+  - Added Wine loader, wineserver, ntdll.so, and ntdll.dll completeness gates.
+  - Added detailed failure output and runtime-smoke-tests-v2 report schema.
+  - Added a compiled static namespace integration probe before runtime staging.
+  - Added util-linux and explicit unshare/mount/umount/chroot/readlink prerequisites.
+  - Added /tmp and /var/tmp mode 01777 in the staged Linux runtime.
+
+Executed validation in this engineering environment:
+  PASS runtime smoke controller Python compilation.
+  PASS isolated namespace runner bash syntax.
+  PASS runtime smoke unit/regression checks.
+  PASS deterministic environment and host loader-variable removal.
+  PASS Wine companion and ntdll provider completeness regressions.
+  PASS Wine version-output and nonzero-exit diagnostic regressions.
+  PASS root-path refusal, cleanup, procfs, device, and shared-memory source checks.
+  PASS static namespace C probe compilation with -static -Wall -Wextra -Werror.
+  PASS Fusion OS compatibility source contracts.
+  PASS definitive runtime-composition source contracts, including
+       isolated_runtime_smoke_namespace_policy.
+  PASS existing Android eBPF, Darling symlink, terminal-canonicalization,
+       Darling i386, and runtime-composition regression suites.
+  PASS all build/tools Python modules compiled.
+  PASS all build shell scripts parsed with bash -n.
+  PASS all project JSON files parsed.
+
+Environment limitation:
+  This container does not grant CAP_SYS_ADMIN, so it cannot execute the private
+  mount namespace integration probe or the complete Windows-hosted WSL2/QEMU
+  product build. The integration probe is wired into Build-Everything.ps1 and
+  the WSL runtime preflight, where the build already runs as root in the
+  dedicated Fusion OS WSL2 distribution.

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "format": "Fusion OS ELF64 OSABI 0xDF ABI 1",
+  "target": "x86_64-unknown-none-elf",
+  "compiler": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)",
+  "linker": "LLD 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0) (compatible with GNU linkers)",
+  "applications": [
+    {
+      "file": "curl.elf",
+      "role": "network",
+      "bytes": 8392,
+      "sha256": "77362b5caad36d9c77accab6753fd7e6a1e5e3173e8c3dd6bf93dec68f125b80"
+    },
+    {
+      "file": "dig.elf",
+      "role": "network",
+      "bytes": 5616,
+      "sha256": "2b05121d675a9a1270ffb52cfa132dd18f477896a9b36472726aa11dd6035dfb"
+    },
+    {
+      "file": "ifconfig.elf",
+      "role": "network",
+      "bytes": 6608,
+      "sha256": "c4a7cb729713e947928c8a7b47736bada2ebd7b19c550a3ea1aa368df0496678"
+    },
+    {
+      "file": "media-status.elf",
+      "role": "media",
+      "bytes": 6528,
+      "sha256": "c1e1c5741751b100328eaaa355d4ae6a85a005818c3b4bb5d69488a3ac5c8eb2"
+    },
+    {
+      "file": "mediainfo.elf",
+      "role": "media",
+      "bytes": 6112,
+      "sha256": "b842cc2497dc19709ac9004a448c29f358f04106cb42bab37c1f15e71ce4e513"
+    },
+    {
+      "file": "netstat.elf",
+      "role": "network",
+      "bytes": 6824,
+      "sha256": "e1f3fdc34f56a8712adf4e1c43bf46d8074dfbc056ebd7fc9cd2d235ceb30f20"
+    },
+    {
+      "file": "route.elf",
+      "role": "network",
+      "bytes": 6968,
+      "sha256": "a97677cb58db81ac5b69c6fb7ea526c7ccbeeea8aa343cbc1472f3fdc92febab"
+    },
+    {
+      "file": "ssh-status.elf",
+      "role": "ssh",
+      "bytes": 5840,
+      "sha256": "d3476306473d91645a3ebc52f6d561beff7046f7ed0d3e82c3a883570fe0c62c"
+    }
+  ]
+}

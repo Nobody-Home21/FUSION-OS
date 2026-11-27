@@ -1,0 +1,21 @@
+{
+  "schema": "defenderos-av-source-lock-v1",
+  "ffmpeg": {
+    "version": "8.1.2",
+    "archive": "ffmpeg-8.1.2.tar.xz",
+    "url": "https://ffmpeg.org/releases/ffmpeg-8.1.2.tar.xz",
+    "sha256": "464beb5e7bf0c311e68b45ae2f04e9cc2af88851abb4082231742a74d97b524c",
+    "expectedRoot": "ffmpeg-8.1.2"
+  },
+  "provider": {
+    "abi": 1,
+    "role": "MediaCodecService",
+    "containers": ["WAV", "Ogg", "WebM/Matroska", "MOV/MP4"],
+    "decoders": ["PCM U8/S16", "Vorbis", "VP8", "VP9", "H.264", "AAC"],
+    "network": false,
+    "encoders": false,
+    "muxers": false,
+    "devices": false,
+    "threads": 1
+  }
+}

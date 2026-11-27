@@ -1,0 +1,46 @@
+{
+  "title": "FUSION OS v0.62 NoGC NativeAOT RhpAssignRef linker hotfix",
+  "build": "2026-11-19",
+  "base_package": "FusionOS_v062_Installer_StorageBoot_Corrected_Full_Source.zip",
+  "root": "existing FUSION OS source root (keep folder name)",
+  "new_native_runtime_symbols": [],
+  "modified_or_added": [
+    {
+      "path": "src/Defender.Kernel/DefenderKernel.cs",
+      "bytes": 1123900,
+      "sha256": "04bd85d3beb2a35f8722edc536dc3f43e1f3d41869d6d31710cbe332e1a8b9ee",
+      "previous_sha256": "bd4d6ab08196294b0f0f4f30433371d26d6388153e64c935f8a168cc7718f77b"
+    },
+    {
+      "path": "src/Defender.Kernel/DeviceStorageManagement.cs",
+      "bytes": 107140,
+      "sha256": "dad61917b983d4cc06066e2719fa31cd0b8cae2048eb6541f051f34effb4487c",
+      "previous_sha256": "6c596109a12a026a6ee0c6b7753c604668e66efbb6c1cd8d453dcfe2efbdf612"
+    },
+    {
+      "path": "build/Test-FusionCSharpTypes.ps1",
+      "bytes": 8319,
+      "sha256": "e30fe26e966f417ce08ac4430edb86bc137b410026925fe17f588adf11ec05ab",
+      "previous_sha256": "2f627762671e379b11f6caed18594437470100765f314e49a88ced82cfcc2d8d"
+    },
+    {
+      "path": "build/Test-FusionInstallerStorageBoot.py",
+      "bytes": 5235,
+      "sha256": "0ddd01d01747c02c5d554e3eb148f53fc4c2ca7c06b5833977f930edbdf8e659",
+      "previous_sha256": "403bbbec8b2aaa492760c42777db73a6d4fab04e6602a29c0bf0329763bcb018"
+    },
+    {
+      "path": "build/Test-FusionNoGcWriteBarrier.py",
+      "bytes": 6085,
+      "sha256": "2638c7422b552b8711222f710a362b199eb12a0601c319c9bd8c0a3ce605fd81",
+      "new_file": true
+    },
+    {
+      "path": "FUSION-OS-NATIVEAOT-RHPASSIGNREF-HOTFIX-20261119.md",
+      "bytes": 4333,
+      "sha256": "0ba8751004be7a58b29036d4cd9342407646edcf484f031ee397c5dee8767c18",
+      "new_file": true
+    }
+  ],
+  "windows_nativeaot_status": "not tested in the current environment"
+}

@@ -1,0 +1,19 @@
+Fusion OS 0.61 WSL process-result hotfix validation
+
+Transport version: 5
+Transport mode: staged-script-utf8-lf-v5-single-result
+Production source files: 403
+Production source bytes: 17157484
+Source tree SHA-256: d6c249ddb37926a422e9c6c5f12c0fc8ead070b3a719949b21ffb48a6d22a263
+
+Validated:
+- Fusion OS 0.61 source contract
+- JSON parsing
+- Python compilation
+- XML/MSBuild parsing
+- Bash syntax
+- Changed PowerShell lexical structure
+- Empty stdout/stderr compatibility retained
+- Typed process-result object includes ExitCode, Output, StandardOutput, StandardError
+- Pipeline pollution rejection regression added
+- No Docker/container build dependency introduced

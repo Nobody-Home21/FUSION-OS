@@ -1,0 +1,24 @@
+{
+  "builderSha256": "0d1510ef4464919e5d5bb90b77ae076e80bd01ee79d31a279679c37589389e94",
+  "description": "QEMU/KVM development profile. The virtual platform requires no bundled external device firmware or host CPU microcode payload.",
+  "earlyMicrocode": {
+    "artifacts": [],
+    "catalogSha256": "",
+    "enabled": false,
+    "entries": 0,
+    "generation": 0,
+    "rootCertificateSha256": "",
+    "signatureSha256": ""
+  },
+  "files": [],
+  "platform": "qemu-x86_64",
+  "profile": "qemu",
+  "profileSha256": "47b95bcbb27ecd43544dd8d15d49ef758c32c2a5b0b425094888da62c57282e8",
+  "requiresExternalFirmware": false,
+  "schema": "defenderos-firmware-catalog-v2",
+  "selectionSha256": "395c028eccf4276ad339c3ecf94141cd9976fa3de21ad11e2fdadcf2f8319a80",
+  "source": {
+    "id": "built-in:qemu",
+    "pin": "none"
+  }
+}

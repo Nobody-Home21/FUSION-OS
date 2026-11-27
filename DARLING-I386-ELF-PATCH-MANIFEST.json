@@ -1,0 +1,95 @@
+{
+  "base_archive": "DefenderOS_v062_DEFENDER_BASIC_STUDIO_COMPLETE_BOOT_SPLASH_IMPLEMENTED.zip",
+  "base_archive_sha256": "35843880e9e332f5347b651ee5e444fe7a3f82b44e8671ac91c206c490445259",
+  "files": [
+    {
+      "bytes": 1345,
+      "path": "DARLING-I386-ELF-HOTFIX.md",
+      "sha256": "677c87800efb6abca8d9d118f1742f0602cd3e3d5913648a5933ca47e6b33820"
+    },
+    {
+      "bytes": 1941,
+      "path": "DARLING-I386-ELF-VALIDATION.txt",
+      "sha256": "63b179fb657295b77db635d977cfd4ecf4deb8e93297083666ffe81f968fb1d4"
+    },
+    {
+      "bytes": 9225,
+      "path": "RUNTIME-COMPOSITION-CUMULATIVE-CHANGE-MANIFEST.md",
+      "sha256": "725c9ad08951088f79834e5b89f599602354e6fc60adbf636fb74cb948592513"
+    },
+    {
+      "bytes": 24277,
+      "path": "build/Install-DarlingRuntime.py",
+      "sha256": "6ee46210a02ea493b2ab5545f1b7f525db41a39b0778565fe043bd92d5694730"
+    },
+    {
+      "bytes": 96272,
+      "path": "build/RuntimeComposition.py",
+      "sha256": "7af5cb928636684e03d70a6a15319124bd45f926d000b619fa609086859bcaa6"
+    },
+    {
+      "bytes": 28148,
+      "path": "build/Stage-UniversalRuntimeRoot.py",
+      "sha256": "829e300ceff52de5c3898dc6e0c96dc12bdbfbd2e48baf28c97e8b3dc0835f42"
+    },
+    {
+      "bytes": 27983,
+      "path": "build/Test-CompatibilityExpansionSource.py",
+      "sha256": "2e47fb83fd76055a5b9283a8c67488fa1f89c5f8ffc88ab5274606b87d845c28"
+    },
+    {
+      "bytes": 21468,
+      "path": "build/Test-DarlingRuntimeSymlinkPolicy.py",
+      "sha256": "2d3a064580bb6512b1c8833137b11ce448a604548ba224babad515ca8dafca5b"
+    },
+    {
+      "bytes": 16180,
+      "path": "build/Test-DefinitiveRuntimeCompositionSource.py",
+      "sha256": "9218fbedea872988f8dac34c936ce7dcd7f13a4bd053eb55aeda9cb83414d281"
+    },
+    {
+      "bytes": 35554,
+      "path": "build/Test-RuntimeComposition.py",
+      "sha256": "5d3eaa486e587766646f1cea268ebfc0e9e50fd686d063738133182d0a86afd7"
+    },
+    {
+      "bytes": 7684,
+      "path": "ports/universal-runtime/vendor.lock.json",
+      "sha256": "2f584ce90eb652e1ea91ac333da9d659683335ff9a0043c1f306e30a5d72c003"
+    }
+  ],
+  "hash_scope": "current cumulative source snapshot",
+  "purpose": "Controlled Darling i386 host-ELF admission with architecture-matched multilib dependency closure and aggregate ELF architecture preflight.",
+  "reported_failure": "unsupported ELF architecture 'Intel 80386' (e_machine=3) in darwin-root:/usr/libexec/darling/usr/libexec/darling/mldr32",
+  "schema": "defenderos-darling-i386-elf-patch-v1",
+  "security_model": {
+    "android_i386_rejected": true,
+    "defenderos_host_architecture_remains_x86_64": true,
+    "final_image_symbolic_links_forbidden": true,
+    "i386_limited_to_darling_and_linux_multilib_trees": true,
+    "non_host_elf_inventory_excludes_host_i386": true,
+    "requester_dependency_abi_match_required": true,
+    "shared_linux_i386_abi_owned_by_linux_root": true,
+    "unsupported_architectures_aggregated_in_preflight": true
+  },
+  "superseded_by": "UNIVERSAL-RUNTIME-PORTABLE-CASE-NAMESPACE-PATCH-MANIFEST.json",
+  "validation": {
+    "aggregate_elf_architecture_preflight_regression": true,
+    "android_symlink_policy": true,
+    "boot_splash_retained": true,
+    "compatibility_components": 14,
+    "darling_mldr32_elf32_em386_regression": true,
+    "darling_symlink_policy": true,
+    "definitive_source_checks": 30,
+    "full_windows_wsl2_qemu_build_executed_here": false,
+    "kernel_source_contracts": 15,
+    "launcher_aliases": 26,
+    "linux_i386_multilib_dependency_regression": true,
+    "process_roles": 27,
+    "project_json_files_parsed_before_patch_manifest": 24,
+    "python_modules_compiled": 30,
+    "runtime_composition_regression": true,
+    "shell_scripts_parsed": 17,
+    "synthetic_dynamic_i386_interpreter_and_needed_closure": true
+  }
+}

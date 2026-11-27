@@ -1,0 +1,22 @@
+PASS: capacity_increased_from_32
+PASS: per_window_navigation_history
+PASS: editable_rename_dialog
+PASS: new_folder_dialog
+PASS: address_bar_navigation
+PASS: directory_find
+PASS: scrolling_and_selection
+PASS: three_actual_view_modes
+PASS: file_keybindings
+PASS: selection_restoration
+PASS: recycle_bin_delete_protected
+PASS: current_theme_colors
+PASS: small_window_no_folder_view_overlap
+PASS: package_actions_only_for_package_types
+PASS: directory_truncation_reports_error
+PASS: invalid_fat_chain_fails_closed
+PASS: recursive_delete_fails_closed
+PASS: recursive_copy_fails_closed
+PASS: recycle_empty_batches
+PASS: no_invalid_single_backslash_char_literals
+PASS: explicit_list_limit
+Static source contracts: 21/21

@@ -1,0 +1,10 @@
+{
+  "schema": "defenderos-trusted-roots-v1",
+  "sourcePackage": "curl-ca-bundle",
+  "sourceVersion": "mozilla-2026-05-14",
+  "sourceRevision": "bagder/ca-bundle@90eb835",
+  "certificateCount": 121,
+  "length": 189462,
+  "sha256": "bf656bd819619c7285dafa956a442940ce04c1fc69ec0efe5b2779bd86a26dfc",
+  "failClosed": true
+}

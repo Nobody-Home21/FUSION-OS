@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "policy": "Every production source must be immutable and independently digest-verified before packaging.",
+  "sources": [
+    {"name":"darling","version":"v0.1.20260608","url":"https://github.com/darlinghq/darling/archive/refs/tags/v0.1.20260608.tar.gz","sha256":"REQUIRED_AT_FETCH"},
+    {"name":"gnustep-base","version":"1.31.1","url":"https://github.com/gnustep/libs-base/archive/refs/tags/base-1_31_1.tar.gz","sha256":"REQUIRED_AT_FETCH"},
+    {"name":"gnustep-gui","version":"0.32.0","url":"https://github.com/gnustep/libs-gui/archive/refs/tags/gui-0_32_0.tar.gz","sha256":"REQUIRED_AT_FETCH"},
+    {"name":"libobjc2","version":"2.2.1","url":"https://github.com/gnustep/libobjc2/archive/refs/tags/v2.2.1.tar.gz","sha256":"REQUIRED_AT_FETCH"},
+    {"name":"apple-dyld","version":"dyld-1378","url":"https://github.com/apple-oss-distributions/dyld/archive/refs/tags/dyld-1378.tar.gz","sha256":"REQUIRED_AT_FETCH"},
+    {"name":"apple-xnu","version":"xnu-12377.81.4","url":"https://github.com/apple-oss-distributions/xnu/archive/refs/tags/xnu-12377.81.4.tar.gz","sha256":"REQUIRED_AT_FETCH"},
+    {"name":"swift","version":"swift-6.2.3-RELEASE","url":"https://github.com/swiftlang/swift/archive/refs/tags/swift-6.2.3-RELEASE.tar.gz","sha256":"REQUIRED_AT_FETCH"},
+    {"name":"apfs-fuse","version":"immutable-revision-required","url":"https://github.com/sgan81/apfs-fuse.git","revision":"REQUIRED_AT_FETCH"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "project": "Mesa 3D Graphics Library",
+  "version": "26.1.5",
+  "releaseDate": "2026-07-15",
+  "archive": "https://archive.mesa3d.org/mesa-26.1.5.tar.xz",
+  "sha256": "79e421c7ce18cd9e790b8375920325779f10798630bf30e0b22f1a21c8617122",
+  "status": "source-locked-not-vendored-or-built",
+  "requiredBeforeActivation": [
+    "verify archive SHA-256 before extraction",
+    "apply reviewed Fusion OS platform patches",
+    "cross-build in the Fusion OS toolchain",
+    "sign the isolated provider image",
+    "run headless OpenGL, OpenGL ES, and Vulkan CTS bootstrap subsets"
+  ]
+}
